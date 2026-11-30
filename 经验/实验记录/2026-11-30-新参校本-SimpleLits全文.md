@@ -32,3 +32,20 @@
 pip install opencc-python-reimplemented
 python3 tools/build_simplelits_ref.py <zfl_mbj_ocr.txt> <输出目录>
 ```
+
+## 2026-11-30 更正：做成独立的第二个参校本，不合并（Sheldon 定）
+
+cv 现已支持 `references:` 列多个参校本。为了能分别量正确率，**两本并列、互不掺**：
+- 参校本二 = `zfl_simplelits.txt`（SimpleLits 只做 s2t 转繁，不回填 OCR 字形，不取 OCR 字）。已放项目文件 `mbj/98y6h42f41-staging/corpus/zfl_simplelits.txt`，脚本同步输出。
+- 前面的 `merged_ref.txt` 只留作对照，不上线。
+
+册 yaml／book_defaults 里加（还没推中心库，推前先 `guji db sync`，由「迭代」线程或用户定）：
+
+```yaml
+references:
+  - {file: zfl_mbj_ocr.txt,   quality: best,   label: 明別集叢刊本 OCR 清理稿, line_is_column: false}
+  - {file: zfl_simplelits.txt, quality: good,  label: SimpleLits 全文（簡轉繁）, line_is_column: false}
+```
+（`quality` 档位名我没核对 cv 当前取值，上线前以 guji-manager 规格为准。）
+
+之后分别量：两本各自与人裁金标、与网站待审结果比一致率，再决定 `reference_trust` 与权重。已知差别：S 缺 `?` 占位处，异体被抹平；OCR 常把生僻字认成常用字。

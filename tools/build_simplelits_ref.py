@@ -4,7 +4,8 @@
 依赖：pip install opencc-python-reimplemented
 输出：
   simplelits_s.txt    简体原文（只留汉字，一段一行，章名独占一行以 # 开头）
-  merged_ref.txt      新参校本（S 转繁体；与 OCR 简体折叠后一致处回填 OCR 字形以保异体；
+  zfl_simplelits.txt  独立参校本：只做 S→繁转换，不掺 OCR（2026-11-30 Sheldon：多个参校本并列，保持独立才能分别算正确率）
+  merged_ref.txt      （可选，对照用）合成稿（S 转繁体；与 OCR 简体折叠后一致处回填 OCR 字形以保异体；
                       1:1 真异字取 S；已巳己三字取 OCR）
   conflicts.tsv       被替换的 1:1 真异字：全局序号、章、OCR 字、S 字、上下文
   stats.json          对齐数字
@@ -77,5 +78,9 @@ open(os.path.join(outdir, 'simplelits_s.txt'), 'w', encoding='utf8').write('\n'.
 with open(os.path.join(outdir, 'conflicts.tsv'), 'w', encoding='utf8') as f:
     f.write('idx\tchapter\tocr\tmerged(S)\tcontext\n')
     for r in conf: f.write('\t'.join(map(str, r)) + '\n')
+ind = [s2t.convert(h) for i, h in lines if h != '#']
+open(os.path.join(outdir, 'zfl_simplelits.txt'), 'w', encoding='utf8').write(
+    '# 朱楓林集十卷 參校本二：SimpleLits（傳碩公版書，底本美國國會圖書館藏萬曆本）簡體全文，OpenCC s2t 轉繁，不與 OCR 參校本混合。不分行（line_is_column: false）；只留漢字，一段一行；原文 ? 占位處已丟。\n'
+    + '\n'.join(ind) + '\n')
 json.dump(stats, open(os.path.join(outdir, 'stats.json'), 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(stats, ensure_ascii=False, indent=1))
