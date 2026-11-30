@@ -1,0 +1,10 @@
+name: zfl-nohuman-1
+books: ["1"]
+snapshot: /home/user/98y6h42f41-zhu-feng-lin-ji/products
+from: align_ref
+to: seed_admit
+pages: all
+book_params: keep
+match: exact
+eval: {use_human_verdicts: false}
+variants: {B: {params: {}}}

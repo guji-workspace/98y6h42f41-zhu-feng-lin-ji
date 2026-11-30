@@ -1,0 +1,483 @@
+vol	cell	pending_reason	big	sub	key	owner	fix	conc	cause	kind	ref	top	tok	detail
+001	8:1:8	lib_missing	R	R2	駮/駿	GM2	human	零散	G	body	駿	駮	replace_align,駮/駿	own_zero_borrow_has:駿
+001	8:2:14	lib_missing	R	R2	親/詭	GM2	human	零散	G	body	詭	親	replace_align,親/詭	own_zero_borrow_has:詭
+001	8:3:5	lib_missing	R	R2	標/櫟	GM2	human	零散	G	body	櫟	標	replace_align,標/櫟	all_zero:櫟
+001	8:6:14	group_abstain	Z	Z1	men	CV4	auto	零散	C	body		闕	group_flow_abstain	men:lift
+001	12:8:6	variant_pair	R	R2	衛/衛	GM2	human	零散	G	body	衛	衞	human_unbound,衛/衛	衛/衞
+001	13:6:4	group_demoted	Z	Z2	dt	CV4	decide	零散	C	body	大	大	group_flow_disagree	dt:review
+001	19:4:11	ref_gap	Z	Z4	wm	CV4	auto	零散	C	body		末	iron_vs_ctx,near_form	
+001	25:1:9	ref_gap	S	S6		CV2	auto	零散	A9	body		末	shadow_veto	
+001	27:1:4	ref_gap	S	S6		CV2	auto	零散	A9	body		酉	none	
+001	29:4:12	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	30:6:5	variant_pair	R	R2	回/回	GM2	human	零散	G	body	回	囘	human_unbound,回/回	囘/回
+001	35:7:11	ref_gap	S	S6		CV2	auto	零散	A9	body		四	none	
+001	37:3:10	ref_gap	S	S6		CV2	auto	零散	A9	body		淶	context_lib_dissent	
+001	38:2:16	ref_ocr_diff	R	R1	宏/宐	GM2	human	零散	E	body	宏	宐	context_vs_ref,replace_align,宐/宏	宏>宐
+001	38:4:1	variant_pair	R	R2	密/密	GM2	human	零散	G	body	密	宻	human_unbound,密/密	宻/密
+001	38:4:8	variant_pair	M	M2	華/蕐	CV4	decide	零散	B	body	華	蕐	iron_vs_ref,replace_align,蕐/華	華/蕐
+001	38:4:17	lib_missing	R	R2	銷/鏘	GM2	human	零散	G	body	銷	鏘	replace_align,鏘/銷	all_zero:銷
+001	38:5:2	variant_pair	M	M2	場/塲	CV4	decide	零散	B	body	場	塲	iron_vs_ref,replace_align,塲/場	場/塲
+001	38:8:12	ref_ocr_diff	R	R2	夷/耆	GM2	human	零散	G	body	耆	夷	replace_align,夷/耆	耆>夷
+001	38:8:13	ref_ocr_diff	R	R2	箋/老	GM2	human	零散	G	body	老	箋	replace_align,箋/老	老>箋
+001	38:9:3	lib_sparse_dissent	R	R1	育/靑	GM2	human	零散	E	body	育	靑	context_vs_ref,replace_align,靑/育	育>靑
+001	38:9:18	ref_ocr_diff	R	R1	如/郊	GM2	human	零散	E	body	如	郊	context_vs_ref,replace_align,郊/如	如>郊
+001	39:1:4	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	39:2:3	group_abstain	Z	Z1	men	CV4	auto	零散	C	body	闕	開	group_flow_abstain,replace_align	men:lift
+001	39:6:8	ref_ocr_diff	R	R1	宏/宐	GM2	human	零散	E	body	宏	宐	iron_vs_ref,replace_align,宐/宏	宏>宐
+001	40:4:5	lib_sparse_dissent	R	R1	哲/耆	GM2	human	零散	E	body	哲	耆	context_vs_ref,replace_align,耆/哲	哲>耆
+001	40:7:10	ref_ocr_diff	R	R2	者/耆	GM2	human	零散	G	body	者	耆	replace_align,耆/者	者>耆
+001	40:9:7	ref_ocr_diff	R	R1	宏/宐	GM2	human	零散	E	body	宏	宐	context_vs_ref,replace_align,宐/宏	宏>宐
+001	41:1:15	ref_gap	S	S6		CV2	auto	零散	A9	body		目	none	
+001	41:4:9	ref_ocr_diff	R	R1	宐/空	GM2	human	零散	E	body	空	宐	iron_vs_ref,replace_align,宐/空	空>宐
+001	41:4:20	ref_ocr_diff	R	R2	師/節	GM2	human	零散	G	body	節	師	replace_align,師/節	節>師
+001	41:9:7	lib_missing	R	R2	款/歛	GM2	human	零散	G	body	款	歛	replace_align,歛/款	own_zero_borrow_has:款
+001	42:5:20	lib_sparse_dissent	R	R2	值/衛	GM2	human	零散	G	body	衛	值	replace_align,值/衛	衛>值
+001	42:6:11	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	42:6:20	ref_ocr_diff	R	R2	東/衆	GM2	human	零散	G	body	東	衆	replace_align,衆/東	東>衆
+001	42:9:4	ref_ocr_diff	R	R2	輔/輸	GM2	human	零散	G	body	輔	輸	replace_align,輸/輔	輔>輸
+001	43:1:2	group_abstain	Z	Z1	chuo	CV4	auto	零散	C	body		適	group_flow_abstain,near_form	chuo:lift
+001	43:1:15	lib_missing	R	R2	翫/韜	GM2	human	零散	G	body	翫	韜	replace_align,韜/翫	own_zero_borrow_has:翫
+001	43:2:11	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	43:3:6	near_form_guard	Z	Z4	wm	CV4	auto	零散	C	body	未	末	near_form,replace_align	未/末
+001	43:4:1	ref_ocr_diff	R	R2	吳/哭	GM2	human	零散	G	body	吳	哭	replace_align,哭/吳	吳>哭
+001	43:7:3	lib_missing	R	R2	蝢/頓	GM2	human	零散	G	body	頓	蝢	replace_align,蝢/頓	own_zero_borrow_has:頓
+001	43:7:17	variant_pair	M	M2	着/著	CV4	decide	零散	B	body	著	着	replace_align,着/著	着/著
+001	44:6:5	ref_ocr_diff	R	R2	督/觀	GM2	human	零散	G	body	督	觀	replace_align,觀/督	督>觀
+001	44:6:7	lib_sparse_dissent	R	R2	佐/值	GM2	human	零散	G	body	佐	值	replace_align,值/佐	佐>值
+001	44:7:4	ref_ocr_diff	R	R2	决/矣	GM2	human	零散	G	body	矣	决	replace_align,决/矣	矣>决
+001	44:7:5	group_abstain	Z	Z1	dt	CV4	auto	零散	C	body		大	group_flow_abstain,near_form	dt:lift
+001	44:7:18	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	44:8:7	ref_ocr_diff	R	R1	涉/訪	GM2	human	零散	E	body	涉	訪	context_vs_ref,replace_align,訪/涉	涉>訪
+001	44:9:7	lib_sparse_dissent	R	R2	同/岡	GM2	human	零散	G	body	岡	同	replace_align,同/岡	岡>同
+001	44:9:18	lib_sparse_dissent	R	R2	右/石	GM2	human	零散	G	body	石	右	replace_align,右/石	石>右
+001	45:1:3	lib_sparse_dissent	R	R2	啓/奮	GM2	human	零散	G	body	啓	奮	replace_align,奮/啓	啓>奮
+001	46:1:15	seg_defect	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		圍	ctx_garble_shape	clipped
+001	46:5:17	lib_missing	R	R1	勲/黜	GM2	human	零散	E	body	黜	勲	iron_vs_ref,replace_align,勲/黜	own_zero_borrow_has:黜
+001	46:8:6	lib_missing	R	R2	冀/曩	GM2	human	零散	G	body	冀	曩	replace_align,曩/冀	own_zero_borrow_has:冀
+001	47:1:20	seg_defect	L	L1	兵	CV3	auto	零散	F	body	兵	遥	context_vs_ref,replace_align,兵	bleed
+001	47:3:18	variant_pair	M	M2	華/蕐	CV4	decide	零散	B	body	華	蕐	iron_vs_ref,replace_align,蕐/華	華/蕐
+001	47:6:7	group_abstain	Z	Z1	sui	CV4	auto	零散	C	body	歲	戲	context_vs_ref,group_flow_abstain,replace_align	sui:lift
+001	47:8:10	ref_ocr_diff	R	R1	留/軍	GM2	human	零散	E	body	留	軍	context_vs_ref,replace_align,軍/留	留>軍
+001	48:4:3	ref_ocr_diff	R	R2	乎/孚	GM2	human	零散	G	body	乎	孚	replace_align,孚/乎	乎>孚
+001	48:6:12	ref_ocr_diff	R	R2	建/逮	GM2	human	零散	G	body	建	逮	replace_align,逮/建	建>逮
+001	48:7:1	lib_missing	R	R2	事/擎	GM2	human	零散	G	body	擎	事	replace_align,事/擎	all_zero:擎
+001	49:3:6	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	49:4:6	lib_sparse_dissent	R	R2	尢/尤	GM2	human	零散	G	body	尤	尢	replace_align,尢/尤	尤>尢
+001	49:4:16	lib_missing	R	R2	譖/韜	GM2	human	零散	G	body	譖	韜	replace_align,韜/譖	own_zero_borrow_has:譖
+001	49:8:17	ref_ocr_diff	R	R1	信/鄂	GM2	human	零散	E	body	信	鄂	context_vs_ref,replace_align,鄂/信	信>鄂
+001	50:3:3	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	50:3:4	ref_ocr_diff	R	R1	宏/宐	GM2	human	零散	E	body	宏	宐	context_vs_ref,iron_vs_ref,replace_align,宐/宏	宏>宐
+001	50:5:3	ref_ocr_diff	R	R2	祖/繼	GM2	human	零散	G	body	繼	祖	replace_align,祖/繼	繼>祖
+001	50:6:1	lib_missing	R	R2	沐/沫	GM2	human	零散	G	body	沫	沐	replace_align,沐/沫	own_zero_borrow_has:沫
+001	50:6:19	lib_missing	M	M2	侍/恃	CV4	decide	零散	B	body	恃	侍	replace_align,侍/恃	own_zero_borrow_has:恃
+001	50:7:3	variant_pair	M	M2	决/決	CV4	decide	零散	B	body	決	决	iron_vs_ref,replace_align,决/決	决/決
+001	51:6:6	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	51:6:8	lib_sparse_dissent	R	R2	尢/尤	GM2	human	零散	G	body	尤	尢	replace_align,尢/尤	尤>尢
+001	51:6:12	lib_missing	R	R2	樊/獎	GM2	human	零散	G	body	獎	樊	replace_align,樊/獎	own_zero_borrow_has:獎
+001	51:8:1	lib_sparse_dissent	R	R1	肌/肱	GM2	human	零散	E	body	肱	肌	context_vs_ref,replace_align,肌/肱	肱>肌
+001	51:8:19	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	context_vs_ref,replace_align,勲/勳	勲/勳
+001	52:2:1	ref_ocr_diff	R	R2	公/瓜	GM2	human	零散	G	body	公	瓜	replace_align,瓜/公	公>瓜
+001	52:8:12	ref_ocr_diff	R	R2	廼/題	GM2	human	零散	G	body	題	廼	replace_align,廼/題	題>廼
+001	52:8:16	variant_pair	M	M2	華/蕐	CV4	decide	零散	B	body	華	蕐	iron_vs_ref,replace_align,蕐/華	華/蕐
+001	52:9:7	lib_missing	R	R2	僚/猱	GM2	human	零散	G	body	猱	僚	replace_align,僚/猱	all_zero:猱
+001	53:1:14	near_form_guard	Z	Z4	em	CV4	auto	零散	C	body	面	而	near_form,replace_align	而/面
+001	53:3:20	ref_ocr_diff	R	R2	今/余	GM2	human	零散	G	body	余	今	replace_align,今/余	余>今
+001	53:5:8	seg_defect	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		格	ctx_garble_shape,seg_defect	clipped
+001	53:7:11	ref_ocr_diff	R	R2	服/股	GM2	human	零散	G	body	服	股	replace_align,股/服	服>股
+001	53:7:12	ref_ocr_diff	R	R2	朕/肱	GM2	human	零散	G	body	朕	肱	replace_align,肱/朕	朕>肱
+001	53:8:10	ref_gap	S	S6		CV2	auto	零散	A9	body		登	none	
+001	53:9:9	lib_missing	R	R2	鈐/鈴	GM2	human	零散	G	body	鈴	鈐	replace_align,鈐/鈴	all_zero:鈴
+001	53:9:14	lib_missing	R	R2	敎/穀	GM2	human	零散	G	body	敎	穀	replace_align,穀/敎	all_zero:敎
+001	53:9:20	ref_gap	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		衰	ctx_garble_shape	
+001	54:1:3	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	54:2:17	ref_ocr_diff	R	R2	勝/勢	GM2	human	零散	G	body	勢	勝	replace_align,勝/勢	勢>勝
+001	54:3:6	lib_sparse_dissent	Z	Z4	?	CV4	auto	零散	C	body	闔	閫	near_form,replace_align	闔>閫
+001	54:3:19	lib_missing	R	R2	懾/駭	GM2	human	零散	G	body	駭	懾	replace_align,懾/駭	all_zero:駭
+001	54:4:3	lib_sparse_dissent	R	R2	歙/歛	GM2	human	零散	G	body	歛	歙	replace_align,歙/歛	歛>歙
+001	54:5:15	lib_missing	R	R2	惇/懷	GM2	human	零散	G	body	惇	懷	replace_align,懷/惇	own_zero_borrow_has:惇
+001	54:5:18	lib_missing	R	R2	庫/瘼	GM2	human	零散	G	body	瘼	庫	replace_align,庫/瘼	all_zero:瘼
+001	54:6:2	ref_ocr_diff	R	R1	宐/空	GM2	human	零散	E	body	空	宐	context_vs_ref,iron_vs_ref,replace_align,宐/空	空>宐
+001	54:6:3	lib_missing	R	R2	縻/膺	GM2	human	零散	G	body	縻	膺	replace_align,膺/縻	own_zero_borrow_has:縻
+001	54:6:6	ref_gap	S	S6		CV2	auto	零散	A9	body		綺	none	
+001	54:6:7	ref_gap	S	S6		CV2	auto	零散	A9	body		繆	none	
+001	55:1:19	ref_ocr_diff	R	R1	宐/室	GM2	human	零散	E	body	室	宐	context_vs_ref,iron_vs_ref,replace_align,宐/室	室>宐
+001	55:9:2	ref_ocr_diff	R	R1	登/釐	GM2	human	零散	E	body	登	釐	context_vs_ref,replace_align,釐/登	登>釐
+001	56:1:2	lib_missing	R	R2	惲/澤	GM2	human	零散	G	body	惲	澤	replace_align,澤/惲	own_zero_borrow_has:惲
+001	56:3:18	lib_sparse_dissent	R	R1	赫/輔	GM2	human	零散	E	body	赫	輔	context_vs_ref,replace_align,輔/赫	赫>輔
+001	56:4:18	group_abstain	Z	Z1	kou	CV4	auto	零散	C	body	國	圖	group_flow_abstain,near_form,replace_align	kou:lift
+001	57:2:13	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	57:3:16	ref_ocr_diff	R	R2	學/譽	GM2	human	零散	G	body	學	譽	replace_align,譽/學	學>譽
+001	57:5:17	variant_pair	M	M2	往/徃	CV4	decide	零散	B	body	往	徃	iron_vs_ref,replace_align,徃/往	往/徃
+001	58:1:20	lib_sparse_dissent	R	R1	永/筮	GM2	human	零散	E	body	永	筮	context_vs_ref,replace_align,筮/永	永>筮
+001	58:3:4	ref_ocr_diff	R	R2	書/曹	GM2	human	零散	G	body	書	曹	replace_align,曹/書	書>曹
+001	58:3:7	ref_gap	S	S6		CV2	auto	零散	A9	body		秦	none	
+001	58:4:4	lib_missing	L	L1	熙	CV3	auto	零散	F	body	熙	庸	context_vs_ref,replace_align,熙	own_zero_borrow_has:熙
+001	58:4:12	variant_pair	M	M2	决/決	CV4	decide	零散	B	body	決	决	iron_vs_ref,replace_align,决/決	决/決
+001	58:8:16	lib_missing	L	L1	黨	CV3	auto	零散	F	body	黨	鬻	context_vs_ref,replace_align,黨	own_zero_borrow_has:黨
+001	59:3:12	variant_pair	R	R2	健/健	GM2	human	零散	G	body	健	徤	human_unbound,健/健	健/徤
+001	59:3:19	lib_missing	R	R2	專/粵	GM2	human	零散	G	body	粵	專	replace_align,專/粵	all_zero:粵
+001	59:4:5	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	59:4:19	variant_pair	M	M2	俊/駿	CV4	decide	零散	B	body	駿	俊	replace_align,俊/駿	俊/駿
+001	59:6:16	lib_sparse_dissent	R	R1	輪/韜	GM2	human	零散	E	body	韜	輪	context_vs_ref,replace_align,輪/韜	韜>輪
+001	59:7:1	lib_sparse_dissent	R	R2	百/衛	GM2	human	零散	G	body	衛	百	replace_align,百/衛	衛>百
+001	59:7:11	ref_ocr_diff	R	R2	章/鞏	GM2	human	零散	G	body	章	鞏	replace_align,鞏/章	章>鞏
+001	59:7:18	lib_sparse_dissent	R	R2	爵/爾	GM2	human	零散	G	body	爵	爾	replace_align,爾/爵	爵>爾
+001	60:2:18	ref_ocr_diff	R	R2	時/騎	GM2	human	零散	G	body	時	騎	replace_align,騎/時	時>騎
+001	60:2:19	lib_missing	R	R2	付/射	GM2	human	零散	G	body	付	射	replace_align,射/付	own_zero_borrow_has:付
+001	60:3:19	ref_gap	S	S6		CV2	auto	零散	A9	body		闡	group_flow_ref_missing	
+001	60:4:19	ref_gap	S	S6		CV2	auto	零散	A9	body		額	none	
+001	60:4:20	ref_gap	S	S6		CV2	auto	零散	A9	body		其	none	
+001	60:7:14	ref_ocr_diff	R	R2	愜/懷	GM2	human	零散	G	body	懷	愜	replace_align,愜/懷	懷>愜
+001	60:8:5	variant_pair	M	M2	衛/衞	CV4	decide	零散	B	body	衛	衞	replace_align,衞/衛	衛/衞
+001	60:9:7	lib_unrecognized	L	L1	開	CV3	auto	零散	F	body	開	國	context_vs_ref,replace_align,開	lib_diff:開
+001	60:9:8	ref_ocr_diff	R	R2	於/翰	GM2	human	零散	G	body	於	翰	replace_align,翰/於	於>翰
+001	60:9:14	variant_pair	M	M2	衛/衞	CV4	decide	零散	B	body	衛	衞	replace_align,衞/衛	衛/衞
+001	60:9:15	ref_ocr_diff	R	R1	宐/空	GM2	human	零散	E	body	空	宐	context_vs_ref,iron_vs_ref,replace_align,宐/空	空>宐
+001	61:4:14	ref_ocr_diff	R	R2	蒙/襲	GM2	human	零散	G	body	蒙	襲	replace_align,襲/蒙	蒙>襲
+001	61:4:15	ref_ocr_diff	R	R2	爵/簡	GM2	human	零散	G	body	簡	爵	replace_align,爵/簡	簡>爵
+001	61:5:8	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	61:8:6	ref_ocr_diff	R	R2	樂/禦	GM2	human	零散	G	body	禦	樂	replace_align,樂/禦	禦>樂
+001	61:9:12	lib_sparse_dissent	R	R2	據/攄	GM2	human	零散	G	body	據	攄	replace_align,攄/據	據>攄
+001	61:9:20	ref_gap	S	S6		CV2	auto	零散	A9	body		喉	none	
+001	62:3:1	lib_sparse_dissent	R	R2	昆/毘	GM2	human	零散	G	body	昆	毘	replace_align,毘/昆	昆>毘
+001	62:3:5	ref_gap	S	S6		CV2	auto	零散	A9	body		亶	none	
+001	62:4:9	ref_gap	S	S6		CV2	auto	零散	A9	body		鑾	none	
+001	62:4:11	lib_sparse_dissent	R	R2	基/暴	GM2	human	零散	G	body	基	暴	replace_align,暴/基	基>暴
+001	62:6:2	ref_gap	S	S6		CV2	auto	零散	A9	body		奪	none	
+001	62:6:3	ref_gap	S	S6		CV2	auto	零散	A9	body		其	none	
+001	62:6:4	ref_gap	S	S6		CV2	auto	零散	A9	body		滁	none	
+001	62:6:20	lib_missing	L	L1	獎	CV3	auto	零散	F	body	獎	益	context_vs_ref,replace_align,獎	own_zero_borrow_has:獎
+001	62:8:7	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	63:1:3	lib_missing	R	R2	技/校	GM2	human	零散	G	body	技	校	replace_align,校/技	own_zero_borrow_has:技
+001	63:1:16	lib_missing	R	R2	料/科	GM2	human	零散	G	body	料	科	replace_align,科/料	own_zero_borrow_has:料
+001	63:6:8	group_abstain	Z	Z1	kgc	CV4	auto	零散	C	body	寇	冠	group_flow_abstain,replace_align	kgc:lift
+001	63:6:12	lib_missing	Z	Z4	?	CV4	auto	零散	C	body	遒	遇	near_form,replace_align	own_zero_borrow_has:遒
+001	63:9:2	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	iron_vs_ref,replace_align,勲/勳	勲/勳
+001	63:9:8	ref_gap	S	S6		CV2	auto	零散	A9	body		擢	context_page_end	
+001	64:1:11	ref_ocr_diff	R	R2	語/誥	GM2	human	零散	G	body	語	誥	replace_align,誥/語	語>誥
+001	64:2:10	ref_ocr_diff	R	R2	禁/聲	GM2	human	零散	G	body	禁	聲	replace_align,聲/禁	禁>聲
+001	64:8:2	ref_ocr_diff	R	R2	嚴/巖	GM2	human	零散	G	body	嚴	巖	replace_align,巖/嚴	嚴>巖
+001	65:1:10	ref_ocr_diff	R	R2	語/誥	GM2	human	零散	G	body	語	誥	replace_align,誥/語	語>誥
+001	65:3:8	lib_missing	Z	Z4	em	CV4	auto	零散	C	body	面	固	near_form,replace_align	own_zero_borrow_has:面
+001	65:5:6	ref_ocr_diff	R	R2	儉/楊	GM2	human	零散	G	body	儉	楊	replace_align,楊/儉	儉>楊
+001	65:5:7	ref_ocr_diff	R	R1	省/者	GM2	human	零散	E	body	者	省	context_vs_ref,replace_align,省/者	者>省
+001	65:5:8	lib_sparse_dissent	R	R1	垣/頃	GM2	human	零散	E	body	頃	垣	context_vs_ref,replace_align,垣/頃	頃>垣
+001	65:5:17	group_abstain	Z	Z1	kou	CV4	auto	零散	C	body		圓	group_flow_abstain,near_form	kou:lift
+001	65:7:10	ref_ocr_diff	R	R2	蘭/龍	GM2	human	零散	G	body	龍	蘭	replace_align,蘭/龍	龍>蘭
+001	65:7:15	ref_ocr_diff	R	R1	利/科	GM2	human	零散	E	body	利	科	context_vs_ref,replace_align,科/利	利>科
+001	65:8:18	lib_missing	R	R1	刺/賴	GM2	human	零散	E	body	賴	刺	context_vs_ref,replace_align,刺/賴	own_zero_borrow_has:賴
+001	65:9:11	ref_gap	S	S6		CV2	auto	零散	A9	body		擇	none	
+001	66:1:10	ref_ocr_diff	R	R2	語/誥	GM2	human	零散	G	body	語	誥	replace_align,誥/語	語>誥
+001	66:5:8	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	66:6:3	group_abstain	Z	Z1	men	CV4	auto	零散	C	body	關	閩	group_flow_abstain,near_form,replace_align	men:lift
+001	66:6:4	group_abstain	Z	Z1	guanm	CV4	auto	零散	C	body	關	閣	group_flow_abstain,near_form,replace_align	guanm:lift
+001	66:7:3	group_abstain	Z	Z1	guanm	CV4	auto	零散	C	body	關	闢	group_flow_abstain,iron_vs_ref,replace_align	guanm:lift
+001	66:8:3	group_demoted	Z	Z2	dt	CV4	decide	零散	C	body	大	大	group_flow_disagree	dt:review
+001	66:9:15	ref_ocr_diff	R	R1	安/宐	GM2	human	零散	E	body	安	宐	context_vs_ref,iron_vs_ref,replace_align,宐/安	安>宐
+001	67:3:18	ref_ocr_diff	R	R1	宏/宐	GM2	human	零散	E	body	宏	宐	context_vs_ref,replace_align,宐/宏	宏>宐
+001	68:1:12	lib_sparse_dissent	R	R2	紅/虹	GM2	human	零散	G	body	紅	虹	replace_align,虹/紅	紅>虹
+001	68:2:17	ref_ocr_diff	R	R2	作/俊	GM2	human	零散	G	body	俊	作	replace_align,作/俊	俊>作
+001	68:2:18	lib_unrecognized	L	L1	奮	CV3	auto	零散	F	body	奮	不	context_vs_ref,replace_align,奮	lib_diff:奮
+001	68:2:19	lib_sparse_dissent	L	L1	跡	CV3	auto	零散	F	body	跡	幟	context_vs_ref,replace_align,跡	跡>幟
+001	68:3:4	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	context_vs_ref,replace_align,勲/勳	勲/勳
+001	68:3:19	ref_ocr_diff	R	R2	典/興	GM2	human	零散	G	body	典	興	replace_align,興/典	典>興
+001	69:3:18	ref_ocr_diff	R	R1	宐/宣	GM2	human	零散	E	body	宣	宐	iron_vs_ref,replace_align,宐/宣	宣>宐
+001	69:5:9	lib_sparse_dissent	Z	Z4	?	CV4	auto	零散	C	body	闕	閫	near_form,replace_align	闕>閫
+001	69:8:6	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	69:8:9	ref_ocr_diff	R	R1	守/省	GM2	human	零散	E	body	守	省	context_vs_ref,replace_align,省/守	守>省
+001	69:8:20	lib_missing	R	R2	紵/綍	GM2	human	零散	G	body	紵	綍	replace_align,綍/紵	own_zero_borrow_has:紵
+001	70:2:16	lib_missing	R	R2	殉/狗	GM2	human	零散	G	body	殉	狗	replace_align,狗/殉	own_zero_borrow_has:殉
+001	70:3:20	variant_pair	M	M2	勲/勳	CV4	decide	零散	B	body	勳	勲	replace_align,勲/勳	勲/勳
+001	70:4:5	group_abstain	Z	Z1	men	CV4	auto	零散	C	body		閱	group_flow_abstain	men:lift
+001	70:4:20	lib_sparse_dissent	R	R2	爵/爾	GM2	human	零散	G	body	爵	爾	replace_align,爾/爵	爵>爾
+001	70:5:11	lib_sparse_dissent	Z	Z4	wm	CV4	auto	零散	C	body	永	末	near_form,replace_align	永>末
+001	71:1:3	ref_ocr_diff	R	R2	懿/騖	GM2	human	零散	G	body	懿	騖	replace_align,騖/懿	懿>騖
+001	71:3:11	ref_ocr_diff	R	R1	宏/宐	GM2	human	零散	E	body	宏	宐	context_vs_ref,iron_vs_ref,replace_align,宐/宏	宏>宐
+001	72:7:16	lib_missing	R	R1	蝢/頓	GM2	human	零散	E	body	頓	蝢	context_vs_ref,replace_align,蝢/頓	own_zero_borrow_has:頓
+001	73:2:2	lib_missing	Z	Z4	?	CV4	auto	零散	C	body	閭	閫	near_form,replace_align	own_zero_borrow_has:閭
+001	73:3:13	lib_missing	R	R2	輒/阨	GM2	human	零散	G	body	阨	輒	replace_align,輒/阨	all_zero:阨
+001	73:5:18	near_form_guard	Z	Z4	wm	CV4	auto	零散	C	body	未	末	near_form,replace_align	未/末
+001	73:7:15	seg_defect	L	L1		CV3	auto	零散	F	body		十	context_tall_cell	bleed
+001	74:4:2	variant_pair	R	R2	宮/宮	GM2	human	零散	G	body	宮	宫	human_unbound,宮/宮	宫/宮
+001	74:4:13	lib_sparse_dissent	R	R1	卷/眷	GM2	human	零散	E	body	眷	卷	iron_vs_ref,replace_align,卷/眷	眷>卷
+001	74:5:15	variant_pair	R	R2	宮/宮	GM2	human	零散	G	body	宮	宫	human_unbound,宮/宮	宫/宮
+001	74:6:8	ref_ocr_diff	R	R2	順/願	GM2	human	零散	G	body	順	願	replace_align,願/順	順>願
+001	75:5:3	lib_sparse_dissent	R	R2	懼/權	GM2	human	零散	G	body	懼	權	replace_align,權/懼	懼>權
+001	75:8:10	ref_ocr_diff	R	R2	則/期	GM2	human	零散	G	body	則	期	replace_align,期/則	則>期
+001	75:9:6	ref_ocr_diff	R	R2	寧/軍	GM2	human	零散	G	body	寧	軍	replace_align,軍/寧	寧>軍
+001	76:2:15	ref_gap	S	S3		CV2	auto	零散	A5	body		牛	context_tall_cell	
+001	76:9:8	ref_gap	S	S3		CV2	auto	零散	A5	body		終	context_page_end	
+001	77:2:17	group_abstain	Z	Z1	men	CV4	auto	零散	C	body	閣	閱	context_vs_ref,group_flow_abstain,replace_align	men:lift
+001	77:3:5	ref_gap	S	S6		CV2	auto	零散	A9	body		晞	none	
+001	77:3:10	ref_gap	S	S6		CV2	auto	零散	A9	body		淶	context_lib_dissent	
+001	77:5:5	lib_missing	R	R2	潤/澗	GM2	human	零散	G	body	澗	潤	replace_align,潤/澗	all_zero:澗
+001	77:9:2	variant_pair	M	M2	華/蕐	CV4	decide	零散	B	body	華	蕐	iron_vs_ref,replace_align,蕐/華	華/蕐
+001	78:4:17	group_demoted	Z	Z2	wxs	CV4	decide	零散	C	body		戍	group_flow_disagree	wxs:review
+001	78:5:5	lib_missing	R	R2	泖/測	GM2	human	零散	G	body	泖	測	replace_align,測/泖	all_zero:泖
+001	78:5:10	lib_missing	R	R2	泖/測	GM2	human	零散	G	body	泖	測	replace_align,測/泖	all_zero:泖
+001	78:6:9	lib_missing	R	R2	泖/洞	GM2	human	零散	G	body	泖	洞	replace_align,洞/泖	all_zero:泖
+001	78:6:20	lib_missing	R	R2	泖/湖	GM2	human	零散	G	body	泖	湖	replace_align,湖/泖	all_zero:泖
+001	78:7:7	lib_missing	R	R2	泖/測	GM2	human	零散	G	body	泖	測	replace_align,測/泖	all_zero:泖
+001	78:8:8	lib_missing	R	R2	徼/稚	GM2	human	零散	G	body	徼	稚	replace_align,稚/徼	own_zero_borrow_has:徼
+001	79:1:2	ref_gap	S	S6		CV2	auto	零散	A9	body		忭	none	
+001	79:1:4	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	79:2:9	lib_missing	R	R2	測/澗	GM2	human	零散	G	body	澗	測	replace_align,測/澗	all_zero:澗
+001	79:4:8	lib_missing	R	R2	乾/軋	GM2	human	零散	G	body	軋	乾	replace_align,乾/軋	all_zero:軋
+001	79:6:2	group_abstain	Z	Z1	men	CV4	auto	零散	C	body	閭	間	group_flow_abstain,near_form,replace_align	men:lift
+001	79:6:3	lib_missing	R	R1	閩/閻	GM2	human	零散	E	body	閻	閩	iron_vs_ref,replace_align,閩/閻	own_zero_borrow_has:閻
+001	79:6:9	lib_sparse_dissent	R	R2	攬/纓	GM2	human	零散	G	body	纓	攬	replace_align,攬/纓	纓>攬
+001	79:7:13	lib_missing	R	R2	翫/詵	GM2	human	零散	G	body	詵	翫	replace_align,翫/詵	own_zero_borrow_has:詵
+001	79:7:14	ref_ocr_diff	R	R2	實/賞	GM2	human	零散	G	body	實	賞	replace_align,賞/實	實>賞
+001	80:1:2	ref_gap	S	S6		CV2	auto	零散	A9	body		彰	none	
+001	80:1:3	ref_gap	S	S6		CV2	auto	零散	A9	body		濟	none	
+001	80:1:9	lib_missing	R	R2	滿/瀾	GM2	human	零散	G	body	瀾	滿	replace_align,滿/瀾	own_zero_borrow_has:瀾
+001	80:2:18	lib_missing	R	R2	嚙/特	GM2	human	零散	G	body	嚙	特	replace_align,特/嚙	all_zero:嚙
+001	80:4:17	ref_gap	S	S6		CV2	auto	零散	A9	body		儔	none	
+001	80:4:19	lib_missing	R	R2	審/鼈	GM2	human	零散	G	body	鼈	審	replace_align,審/鼈	own_zero_borrow_has:鼈
+001	80:6:16	lib_missing	R	R2	暖/朕	GM2	human	零散	G	body	暖	朕	replace_align,朕/暖	all_zero:暖
+001	80:7:6	lib_missing	R	R2	騖/鶯	GM2	human	零散	G	body	鶯	騖	replace_align,騖/鶯	all_zero:鶯
+001	80:7:19	ref_gap	S	S6		CV2	auto	零散	A9	body		輒	none	
+001	80:8:2	ref_gap	S	S6		CV2	auto	零散	A9	body		醞	none	
+001	80:8:3	ref_gap	S	S6		CV2	auto	零散	A9	body		酒	none	
+001	80:9:19	ref_gap	S	S6		CV2	auto	零散	A9	body		鏐	none	
+001	81:1:8	lib_missing	R	R2	層/蜃	GM2	human	零散	G	body	層	蜃	replace_align,蜃/層	own_zero_borrow_has:層
+001	81:3:2	lib_missing	R	R2	冀/奠	GM2	human	零散	G	body	冀	奠	replace_align,奠/冀	own_zero_borrow_has:冀
+001	81:4:2	lib_sparse_dissent	R	R2	服/胼	GM2	human	零散	G	body	胼	服	replace_align,服/胼	胼>服
+001	81:6:2	lib_sparse_dissent	R	R2	府/肩	GM2	human	零散	G	body	肩	府	replace_align,府/肩	肩>府
+001	81:7:17	lib_sparse_dissent	R	R2	鮪/鯨	GM2	human	零散	G	body	鯨	鮪	replace_align,鮪/鯨	鯨>鮪
+001	82:4:9	lib_missing	R	R2	刑/澗	GM2	human	零散	G	body	澗	刑	replace_align,刑/澗	all_zero:澗
+001	82:4:13	lib_sparse_dissent	M	M2	籍/藉	CV4	decide	零散	B	body	籍	藉	replace_align,藉/籍	籍>藉
+001	82:6:20	seg_defect	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		厭	ctx_garble_shape	clipped
+001	82:9:18	ref_gap	Z	Z4	yt	CV4	auto	零散	C	body		圓	near_form	
+001	82:9:19	ref_gap	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		歐	ctx_garble_shape	
+001	82:9:20	ref_gap	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		誠	ctx_garble_shape	
+001	83:2:12	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	84:1:9	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	84:2:19	lib_missing	R	R2	廼/迴	GM2	human	零散	G	body	迴	廼	replace_align,廼/迴	own_zero_borrow_has:迴
+001	84:3:14	lib_sparse_dissent	Z	Z4	?	CV4	auto	零散	C	body	虞	藨	near_form,replace_align	虞>藨
+001	84:6:12	ref_ocr_diff	R	R2	堂/笙	GM2	human	零散	G	body	堂	笙	replace_align,笙/堂	堂>笙
+001	84:6:13	lib_missing	R	R2	鏘/鑼	GM2	human	零散	G	body	鑼	鏘	replace_align,鏘/鑼	all_zero:鑼
+001	84:7:9	ref_gap	S	S6		CV2	auto	整列	A9	body		麾	none	
+001	84:7:10	ref_gap	S	S6		CV2	auto	整列	A9	body		叢	none	
+001	84:7:12	lib_missing	R	R2	播/磬	GM2	human	整列	G	body	磬	播	replace_align,播/磬	own_zero_borrow_has:磬
+001	84:7:17	lib_missing	R	R2	填/頃	GM2	human	整列	G	body	填	頃	replace_align,頃/填	own_zero_borrow_has:填
+001	84:7:18	lib_missing	R	R2	篴/麓	GM2	human	整列	G	body	篴	麓	replace_align,麓/篴	all_zero:篴
+001	84:9:19	lib_missing	M	M2	柷/祝	CV4	decide	零散	B	body	祝	柷	replace_align,柷/祝	own_zero_borrow_has:祝
+001	85:4:9	lib_missing	R	R2	愼/頹	GM2	human	零散	G	body	頹	愼	replace_align,愼/頹	own_zero_borrow_has:頹
+001	85:9:13	lib_sparse_dissent	R	R2	置/豈	GM2	human	零散	G	body	豈	置	replace_align,置/豈	豈>置
+001	86:3:4	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	86:8:9	group_abstain	Z	Z1	zy	CV4	auto	零散	C	body	于	子	group_flow_abstain,replace_align	zy:joint
+001	86:9:10	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	87:2:7	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	87:2:16	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	87:4:13	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	四	near_form,replace_align	own_zero_borrow_has:曰
+001	87:6:2	lib_missing	R	R2	驚/鸞	GM2	human	零散	G	body	鸞	驚	replace_align,驚/鸞	all_zero:鸞
+001	87:9:20	ref_gap	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		隍	ctx_garble_shape	
+001	88:1:9	lib_missing	R	R2	儲/飾	GM2	human	零散	G	body	飾	儲	replace_align,儲/飾	own_zero_borrow_has:飾
+001	88:2:5	lib_sparse_dissent	R	R2	懼/耀	GM2	human	零散	G	body	耀	懼	replace_align,懼/耀	耀>懼
+001	88:2:11	ref_ocr_diff	R	R2	思/患	GM2	human	零散	G	body	思	患	replace_align,患/思	思>患
+001	88:3:5	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	田	near_form,replace_align	own_zero_borrow_has:曰
+001	88:7:18	hard_pair	Z	Z1	ry	CV4	auto	零散	C	body	曰	日	group_flow_abstain,near_form,replace_align	日/曰
+001	88:8:19	lib_sparse_dissent	R	R2	案/秉	GM2	human	零散	G	body	案	秉	replace_align,秉/案	案>秉
+001	88:9:5	ref_gap	S	S6		CV2	auto	零散	A9	body		末	shadow_veto	
+001	88:9:7	lib_missing	R	R2	涵/湧	GM2	human	零散	G	body	涵	湧	replace_align,湧/涵	own_zero_borrow_has:涵
+001	88:9:19	ref_gap	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		泌	ctx_garble_shape	
+001	88:9:20	ref_gap	S	S1	ctx_garble_shape	CV2	auto	零散	A6	body		愼	ctx_garble_shape	
+001	89:3:11	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	context_vs_ref,near_form,replace_align	own_zero_borrow_has:曰
+001	89:7:20	ref_ocr_diff	R	R2	夏/夙	GM2	human	零散	G	body	夙	夏	replace_align,夏/夙	夙>夏
+001	90:2:18	lib_missing	R	R2	盼/肹	GM2	human	零散	G	body	盼	肹	replace_align,肹/盼	all_zero:盼
+001	90:4:19	lib_missing	R	R1	嬉/號	GM2	human	零散	E	body	嬉	號	context_vs_ref,replace_align,號/嬉	all_zero:嬉
+001	90:5:12	lib_missing	R	R2	曠/睡	GM2	human	零散	G	body	睡	曠	replace_align,曠/睡	all_zero:睡
+001	90:7:15	lib_missing	R	R2	牢/零	GM2	human	零散	G	body	零	牢	replace_align,牢/零	own_zero_borrow_has:零
+001	90:8:13	lib_sparse_dissent	R	R2	郎/鄙	GM2	human	零散	G	body	郎	鄙	replace_align,鄙/郎	郎>鄙
+001	90:9:12	ref_gap	S	S6		CV2	auto	零散	A9	body		娟	none	
+001	90:9:13	ref_gap	S	S6		CV2	auto	零散	A9	body		鞭	none	
+001	91:1:19	lib_missing	R	R2	美/羨	GM2	human	零散	G	body	羨	美	replace_align,美/羨	own_zero_borrow_has:羨
+001	91:2:20	ref_ocr_diff	R	R2	軒/軿	GM2	human	零散	G	body	軒	軿	replace_align,軿/軒	軒>軿
+001	91:3:2	ref_gap	S	S6		CV2	auto	零散	A9	body		蝢	none	
+001	91:3:4	near_form_guard	Z	Z4	wm	CV4	auto	零散	C	body	未	末	near_form,replace_align	未/末
+001	92:2:12	variant_pair	R	R2	奈/奈	GM2	human	零散	G	body	奈	柰	human_unbound,奈/奈	奈/柰
+001	92:6:8	ref_ocr_diff	R	R2	矧/罰	GM2	human	零散	G	body	矧	罰	replace_align,罰/矧	矧>罰
+001	92:8:14	ref_ocr_diff	R	R2	家/軍	GM2	human	零散	G	body	家	軍	replace_align,軍/家	家>軍
+001	93:1:16	ref_ocr_diff	R	R2	請/講	GM2	human	零散	G	body	講	請	replace_align,請/講	講>請
+001	93:3:12	lib_sparse_dissent	R	R1	祐/祚	GM2	human	零散	E	body	祚	祐	context_vs_ref,replace_align,祐/祚	祚>祐
+001	93:9:3	lib_sparse_dissent	R	R2	藂/藜	GM2	human	零散	G	body	藜	藂	replace_align,藂/藜	藜>藂
+001	94:3:11	group_abstain	Z	Z1	rm	CV4	auto	零散	C	body		目	group_flow_abstain,near_form	rm:lift
+001	94:4:14	lib_missing	R	R2	杳/香	GM2	human	零散	G	body	杳	香	replace_align,香/杳	own_zero_borrow_has:杳
+001	94:5:3	lib_missing	R	R2	族/旖	GM2	human	零散	G	body	旖	族	replace_align,族/旖	all_zero:旖
+001	94:6:14	ref_ocr_diff	R	R2	廣/清	GM2	human	零散	G	body	廣	清	replace_align,清/廣	廣>清
+001	94:6:15	lib_sparse_dissent	R	R2	娛/敞	GM2	human	零散	G	body	敞	娛	replace_align,娛/敞	敞>娛
+001	94:6:17	ref_ocr_diff	R	R2	四/西	GM2	human	零散	G	body	西	四	replace_align,四/西	西>四
+001	94:8:15	ref_ocr_diff	R	R2	垂/益	GM2	human	零散	G	body	垂	益	replace_align,益/垂	垂>益
+001	94:8:20	lib_missing	R	R1	媽/嫣	GM2	human	零散	E	body	媽	嫣	iron_vs_ref,replace_align,嫣/媽	all_zero:媽
+001	95:2:6	lib_missing	R	R2	巒/獻	GM2	human	零散	G	body	巒	獻	replace_align,獻/巒	own_zero_borrow_has:巒
+001	95:2:7	lib_sparse_dissent	R	R2	徑/怪	GM2	human	零散	G	body	徑	怪	replace_align,怪/徑	徑>怪
+001	95:2:12	lib_missing	R	R2	迤/迴	GM2	human	零散	G	body	迴	迤	replace_align,迤/迴	own_zero_borrow_has:迴
+001	95:2:13	group_abstain	Z	Z1	chuo	CV4	auto	零散	C	body	邇	通	group_flow_abstain,replace_align	chuo:lift
+001	95:4:20	ref_ocr_diff	R	R2	易/曷	GM2	human	零散	G	body	易	曷	replace_align,曷/易	易>曷
+001	95:6:17	group_abstain	Z	Z1	xuan	CV4	auto	零散	C	body	選	逸	group_flow_abstain,replace_align	xuan:lift
+001	95:7:17	lib_sparse_dissent	R	R2	膏/裔	GM2	human	零散	G	body	膏	裔	replace_align,裔/膏	膏>裔
+001	95:8:11	lib_missing	R	R2	騁/鷗	GM2	human	零散	G	body	鷗	騁	replace_align,騁/鷗	all_zero:鷗
+001	95:8:17	ref_ocr_diff	R	R2	貢/賁	GM2	human	零散	G	body	貢	賁	replace_align,賁/貢	貢>賁
+001	95:9:7	ref_ocr_diff	R	R2	真/藝	GM2	human	零散	G	body	真	藝	replace_align,藝/真	真>藝
+001	96:4:14	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	96:6:14	lib_missing	R	R2	動/飭	GM2	human	零散	G	body	飭	動	replace_align,動/飭	own_zero_borrow_has:飭
+001	96:6:19	group_abstain	Z	Z1	chuo	CV4	auto	零散	C	body	道	述	context_vs_ref,group_flow_abstain,replace_align	chuo:lift
+001	96:9:20	group_abstain	Z	Z1	yt	CV4	auto	零散	C	body		圓	group_flow_abstain,near_form	yt:lift
+001	97:1:6	ref_ocr_diff	R	R2	縣/黟	GM2	human	零散	G	body	縣	黟	replace_align,黟/縣	縣>黟
+001	97:1:18	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	田	near_form,replace_align	own_zero_borrow_has:曰
+001	97:2:17	lib_missing	R	R2	戩/棲	GM2	human	零散	G	body	戩	棲	replace_align,棲/戩	own_zero_borrow_has:戩
+001	97:3:5	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	田	near_form,replace_align	own_zero_borrow_has:曰
+001	97:3:7	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	四	near_form,replace_align	own_zero_borrow_has:曰
+001	97:4:17	lib_sparse_dissent	R	R2	碣/礪	GM2	human	零散	G	body	礪	碣	replace_align,碣/礪	礪>碣
+001	97:4:18	lib_sparse_dissent	R	R2	礪/禍	GM2	human	零散	G	body	礪	禍	replace_align,禍/礪	礪>禍
+001	97:6:11	lib_missing	R	R2	助/盼	GM2	human	零散	G	body	盼	助	replace_align,助/盼	all_zero:盼
+001	97:6:12	lib_missing	R	R2	昧/睠	GM2	human	零散	G	body	睠	昧	replace_align,昧/睠	own_zero_borrow_has:睠
+001	97:6:15	group_abstain	Z	Z1	kou	CV4	auto	零散	C	body	圍	園	group_flow_abstain,near_form,replace_align	kou:lift
+001	97:8:5	near_form_guard	Z	Z4	em	CV4	auto	零散	C	body	面	固	near_form,replace_align	固/面
+001	98:1:20	lib_missing	R	R2	跋/鼓	GM2	human	零散	G	body	跋	鼓	replace_align,鼓/跋	own_zero_borrow_has:跋
+001	98:2:7	lib_missing	R	R2	滿/潯	GM2	human	零散	G	body	潯	滿	replace_align,滿/潯	all_zero:潯
+001	98:3:6	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	98:4:9	near_form_guard	Z	Z4	em	CV4	auto	零散	C	body	面	西	near_form,replace_align	西/面
+001	98:5:17	lib_missing	R	R2	眺/瞻	GM2	human	零散	G	body	瞻	眺	replace_align,眺/瞻	own_zero_borrow_has:瞻
+001	98:6:20	group_abstain	Z	Z1	rm	CV4	auto	零散	C	body	曰	目	context_vs_ref,group_flow_abstain,replace_align	rm:joint
+001	98:7:10	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	99:3:17	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	99:4:18	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	四	near_form,replace_align	own_zero_borrow_has:曰
+001	99:6:12	group_abstain	Z	Z1	rm	CV4	auto	零散	C	body	曰	目	group_flow_abstain,near_form,replace_align	rm:joint
+001	99:9:8	lib_missing	R	R2	泉/皐	GM2	human	零散	G	body	皐	泉	replace_align,泉/皐	own_zero_borrow_has:皐
+001	99:9:15	lib_missing	R	R2	喜/粵	GM2	human	零散	G	body	粵	喜	replace_align,喜/粵	all_zero:粵
+001	99:9:20	ref_gap	S	S6		CV2	auto	零散	A9	body		授	none	
+001	100:1:1	ref_gap	S	S6		CV2	auto	整页	A9	body		患	none	
+001	100:1:9	ref_ocr_diff	R	R2	壽/歸	GM2	human	整页	G	body	壽	歸	replace_align,歸/壽	壽>歸
+001	100:1:13	ref_gap	S	S6		CV2	auto	整页	A9	body		破	none	
+001	100:1:15	ref_ocr_diff	R	R2	畧/譽	GM2	human	整页	G	body	畧	譽	replace_align,譽/畧	畧>譽
+001	100:2:3	hard_pair	Z	Z1	ry	CV4	auto	整页	C	body	曰	日	group_flow_abstain,near_form,replace_align	日/曰
+001	100:2:7	seg_col_unaligned	S	S6		CV2	auto	整页	A9	body		葉	none	1:100:2
+001	100:2:9	seg_col_unaligned	S	S6		CV2	auto	整页	A9	body		鐵	none	1:100:2
+001	100:2:13	seg_col_unaligned	S	S6		CV2	auto	整页	A9	body		濤	none	1:100:2
+001	100:2:15	seg_col_unaligned	S	S6		CV2	auto	整页	A9	body		夏	none	1:100:2
+001	100:2:17	seg_col_unaligned	Z	Z1	ry	CV4	auto	整页	C	body		日	group_flow_abstain,near_form	1:100:2
+001	100:3:8	ref_ocr_diff	R	R2	丘/扈	GM2	human	整页	G	body	丘	扈	replace_align,扈/丘	丘>扈
+001	100:3:19	ref_ocr_diff	R	R2	允/凡	GM2	human	整页	G	body	凡	允	replace_align,允/凡	凡>允
+001	100:4:11	lib_missing	R	R2	臺/蘊	GM2	human	整页	G	body	蘊	臺	replace_align,臺/蘊	all_zero:蘊
+001	100:4:12	lib_missing	R	R2	蘊/龜	GM2	human	整页	G	body	蘊	龜	replace_align,龜/蘊	all_zero:蘊
+001	100:4:17	lib_sparse_dissent	R	R2	歙/歛	GM2	human	整页	G	body	歛	歙	replace_align,歙/歛	歛>歙
+001	100:7:5	lib_missing	R	R1	憇/懿	GM2	human	整页	E	body	憇	懿	context_vs_ref,replace_align,懿/憇	own_zero_borrow_has:憇
+001	100:7:8	ref_ocr_diff	R	R2	垂/書	GM2	human	整页	G	body	書	垂	replace_align,垂/書	書>垂
+001	100:7:16	lib_sparse_dissent	R	R2	髯/髻	GM2	human	整页	G	body	髯	髻	replace_align,髻/髯	髯>髻
+001	100:8:5	lib_missing	R	R2	瞻/隋	GM2	human	整页	G	body	瞻	隋	replace_align,隋/瞻	own_zero_borrow_has:瞻
+001	101:2:2	lib_sparse_dissent	R	R2	爰/美	GM2	human	零散	G	body	爰	美	replace_align,美/爰	爰>美
+001	101:2:6	lib_missing	R	R2	墉/牆	GM2	human	零散	G	body	墉	牆	replace_align,牆/墉	own_zero_borrow_has:墉
+001	101:3:5	lib_sparse_dissent	R	R2	俊/儻	GM2	human	零散	G	body	儻	俊	replace_align,俊/儻	儻>俊
+001	101:3:12	lib_sparse_dissent	R	R2	儻/懷	GM2	human	零散	G	body	儻	懷	replace_align,懷/儻	儻>懷
+001	101:4:11	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	101:6:9	ref_ocr_diff	R	R2	御/翫	GM2	human	零散	G	body	御	翫	replace_align,翫/御	御>翫
+001	102:1:5	group_abstain	Z	Z1	rm	CV4	auto	零散	C	body	曰	目	group_flow_abstain,near_form,replace_align	rm:joint
+001	102:1:10	lib_missing	R	R2	箴/蔑	GM2	human	零散	G	body	箴	蔑	replace_align,蔑/箴	own_zero_borrow_has:箴
+001	102:2:2	hard_pair	Z	Z1	ry	CV4	auto	零散	C	body	曰	日	group_flow_abstain,near_form,replace_align	日/曰
+001	102:2:6	lib_sparse_dissent	R	R2	堯/妾	GM2	human	零散	G	body	堯	妾	replace_align,妾/堯	堯>妾
+001	102:2:7	lib_sparse_dissent	R	R2	堯/楚	GM2	human	零散	G	body	堯	楚	replace_align,楚/堯	堯>楚
+001	102:4:8	lib_missing	R	R2	賴/類	GM2	human	零散	G	body	賴	類	replace_align,類/賴	own_zero_borrow_has:賴
+001	102:7:4	ref_ocr_diff	R	R1	嚴/巖	GM2	human	零散	E	body	嚴	巖	context_vs_ref,iron_vs_ref,replace_align,巖/嚴	嚴>巖
+001	102:9:2	lib_missing	R	R2	幻/幼	GM2	human	零散	G	body	幼	幻	replace_align,幻/幼	own_zero_borrow_has:幼
+001	103:7:12	lib_missing	R	R2	憇/憑	GM2	human	零散	G	body	憑	憇	replace_align,憇/憑	own_zero_borrow_has:憑
+001	103:8:7	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	104:1:17	lib_sparse_dissent	R	R2	酌/醉	GM2	human	整页	G	body	醉	酌	replace_align,酌/醉	醉>酌
+001	104:1:19	ref_ocr_diff	R	R2	几/凡	GM2	human	整页	G	body	凡	几	replace_align,几/凡	凡>几
+001	104:3:11	lib_missing	Z	Z4	ry	CV4	auto	整页	C	body	曰	四	near_form,replace_align	own_zero_borrow_has:曰
+001	104:3:12	ref_ocr_diff	R	R2	巖/𡽪	GM2	human	整页	G	body	巖	𡽪	replace_align,𡽪/巖	巖>𡽪
+001	104:5:4	lib_missing	Z	Z4	ry	CV4	auto	整页	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	104:5:12	ref_ocr_diff	R	R2	塵/靡	GM2	human	整页	G	body	塵	靡	replace_align,靡/塵	塵>靡
+001	104:6:3	lib_missing	Z	Z4	ry	CV4	auto	整页	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	104:6:8	ref_ocr_diff	R	R2	九/凡	GM2	human	整页	G	body	凡	九	replace_align,九/凡	凡>九
+001	104:6:11	lib_missing	R	R2	四/曰	GM2	human	整页	G	body	曰	四	replace_align,四/曰	own_zero_borrow_has:曰
+001	104:7:10	ref_gap	S	S1	ctx_garble_shape	CV2	auto	整页	A6	body		戀	ctx_garble_shape	
+001	104:7:11	ref_gap	S	S1	ctx_garble_shape	CV2	auto	整页	A6	body		巫	ctx_garble_shape	
+001	104:7:15	lib_sparse_dissent	R	R2	背/青	GM2	human	整页	G	body	青	背	replace_align,背/青	青>背
+001	104:8:16	ref_ocr_diff	R	R1	倣/盤	GM2	human	整页	E	body	盤	倣	iron_vs_ref,replace_align,倣/盤	盤>倣
+001	104:8:20	ref_ocr_diff	R	R2	巖/靳	GM2	human	整页	G	body	巖	靳	replace_align,靳/巖	巖>靳
+001	104:9:14	lib_missing	R	R2	四/曰	GM2	human	整页	G	body	曰	四	replace_align,四/曰	own_zero_borrow_has:曰
+001	104:9:20	ref_gap	S	S6		CV2	auto	整页	A9	body		岡	none	
+001	105:2:1	lib_missing	Z	Z4	ry	CV4	auto	整页	C	body	曰	四	near_form,replace_align	own_zero_borrow_has:曰
+001	105:2:9	lib_sparse_dissent	R	R2	鈿/鍾	GM2	human	整页	G	body	鍾	鈿	replace_align,鈿/鍾	鍾>鈿
+001	105:3:9	ref_gap	S	S6		CV2	auto	整页	A9	body		捧	none	
+001	105:3:10	ref_gap	S	S6		CV2	auto	整页	A9	body		眺	none	
+001	105:3:11	ref_gap	S	S6		CV2	auto	整页	A9	body		孤	none	
+001	105:3:12	ref_gap	S	S6		CV2	auto	整页	A9	body		免	none	
+001	105:3:15	lib_sparse_dissent	R	R2	菊/薪	GM2	human	整页	G	body	薪	菊	replace_align,菊/薪	薪>菊
+001	105:3:20	lib_missing	Z	Z4	lih	CV4	auto	整页	C	body	魑	題	context_vs_ref,near_form,replace_align	all_zero:魑
+001	105:4:1	lib_missing	R	R2	題/魍	GM2	human	整页	G	body	魍	題	replace_align,題/魍	all_zero:魍
+001	105:4:19	group_abstain	Z	Z1	guanm	CV4	auto	整页	C	body	關	闢	group_flow_abstain,replace_align	guanm:lift
+001	105:5:1	lib_missing	Z	Z4	ry	CV4	auto	整页	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	105:5:12	lib_missing	R	R2	庫/瘴	GM2	human	整页	G	body	瘴	庫	replace_align,庫/瘴	own_zero_borrow_has:瘴
+001	105:5:13	lib_missing	R	R2	動/飭	GM2	human	整页	G	body	飭	動	replace_align,動/飭	own_zero_borrow_has:飭
+001	105:6:3	lib_sparse_dissent	R	R2	崑/駱	GM2	human	整页	G	body	崑	駱	replace_align,駱/崑	崑>駱
+001	105:6:4	ref_ocr_diff	R	R2	巖/覺	GM2	human	整页	G	body	巖	覺	replace_align,覺/巖	巖>覺
+001	105:6:7	lib_missing	R	R2	鑒/鑿	GM2	human	整页	G	body	鑿	鑒	replace_align,鑒/鑿	own_zero_borrow_has:鑿
+001	105:6:9	lib_missing	R	R2	瀝/瀟	GM2	human	整页	G	body	瀝	瀟	replace_align,瀟/瀝	all_zero:瀝
+001	105:7:15	lib_missing	R	R2	四/曰	GM2	human	整页	G	body	曰	四	replace_align,四/曰	own_zero_borrow_has:曰
+001	105:7:20	lib_sparse_dissent	R	R2	盧/虛	GM2	human	整页	G	body	虛	盧	context_lib_dissent,replace_align,盧/虛	虛>盧
+001	106:4:18	lib_sparse_dissent	R	R2	調/講	GM2	human	零散	G	body	調	講	replace_align,講/調	調>講
+001	106:5:15	lib_missing	R	R2	諠/謔	GM2	human	零散	G	body	諠	謔	replace_align,謔/諠	own_zero_borrow_has:諠
+001	106:6:13	ref_ocr_diff	R	R2	數/鞍	GM2	human	零散	G	body	數	鞍	replace_align,鞍/數	數>鞍
+001	106:6:16	lib_missing	R	R1	環/瓊	GM2	human	零散	E	body	瓊	環	context_vs_ref,replace_align,環/瓊	own_zero_borrow_has:瓊
+001	106:6:20	lib_missing	R	R2	綵/練	GM2	human	零散	G	body	綵	練	replace_align,練/綵	own_zero_borrow_has:綵
+001	106:7:19	ref_ocr_diff	R	R2	燕/葱	GM2	human	零散	G	body	燕	葱	replace_align,葱/燕	燕>葱
+001	106:8:19	ref_ocr_diff	R	R1	容/宻	GM2	human	零散	E	body	容	宻	iron_vs_ref,replace_align,宻/容	容>宻
+001	106:9:17	lib_missing	R	R2	美/羨	GM2	human	零散	G	body	羨	美	replace_align,美/羨	own_zero_borrow_has:羨
+001	106:9:20	ref_gap	S	S6		CV2	auto	零散	A9	body		得	context_page_end	
+001	107:3:9	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	107:3:15	lib_sparse_dissent	R	R2	續/饌	GM2	human	零散	G	body	饌	續	replace_align,續/饌	饌>續
+001	107:3:17	ref_gap	S	S6		CV2	auto	零散	A9	body		樽	none	
+001	107:3:19	ref_ocr_diff	R	R2	渡/談	GM2	human	零散	G	body	談	渡	replace_align,渡/談	談>渡
+001	107:4:9	lib_missing	R	R2	厄/尼	GM2	human	零散	G	body	厄	尼	replace_align,尼/厄	own_zero_borrow_has:厄
+001	107:4:13	lib_sparse_dissent	R	R1	辭/醉	GM2	human	零散	E	body	醉	辭	context_vs_ref,replace_align,辭/醉	醉>辭
+001	107:4:15	lib_missing	R	R2	桃/槐	GM2	human	零散	G	body	槐	桃	replace_align,桃/槐	all_zero:槐
+001	107:4:19	lib_missing	R	R2	眠/眼	GM2	human	零散	G	body	眠	眼	replace_align,眼/眠	all_zero:眠
+001	107:5:5	hard_pair	Z	Z1	ry	CV4	auto	零散	C	body	曰	日	group_flow_abstain,near_form,replace_align	日/曰
+001	107:5:20	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	四	near_form,replace_align	own_zero_borrow_has:曰
+001	107:6:4	lib_missing	R	R2	迓/逐	GM2	human	零散	G	body	迓	逐	replace_align,逐/迓	own_zero_borrow_has:迓
+001	107:7:5	group_abstain	Z	Z1	rm	CV4	auto	零散	C	body	曰	目	group_flow_abstain,near_form,replace_align	rm:joint
+001	107:9:15	lib_missing	R	R2	艷/鮑	GM2	human	零散	G	body	艷	鮑	replace_align,鮑/艷	own_zero_borrow_has:艷
+001	108:2:9	lib_missing	R	R2	宻/蜜	GM2	human	零散	G	body	蜜	宻	replace_align,宻/蜜	own_zero_borrow_has:蜜
+001	108:4:6	variant_pair	M	M2	廼/迺	CV4	decide	零散	B	body	迺	廼	iron_vs_ref,replace_align,廼/迺	廼/迺
+001	108:4:7	variant_pair	M	M2	華/蕐	CV4	decide	零散	B	body	華	蕐	iron_vs_ref,replace_align,蕐/華	華/蕐
+001	108:4:15	lib_missing	R	R2	棲/燠	GM2	human	零散	G	body	燠	棲	replace_align,棲/燠	all_zero:燠
+001	108:6:6	lib_sparse_dissent	Z	Z4	?	CV4	auto	零散	C	body	逆	遲	near_form,replace_align	逆>遲
+001	108:8:14	ref_ocr_diff	R	R1	恐/愚	GM2	human	零散	E	body	愚	恐	context_vs_ref,replace_align,恐/愚	愚>恐
+001	109:1:1	ref_gap	S	S6		CV2	auto	零散	A9	body		濁	none	
+001	109:1:2	ref_gap	S	S6		CV2	auto	零散	A9	body		肩	none	
+001	109:6:1	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	109:6:6	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	110:2:5	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	田	near_form,replace_align	own_zero_borrow_has:曰
+001	110:2:16	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	110:3:7	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	圓	near_form,replace_align	own_zero_borrow_has:曰
+001	110:4:1	seg_defect	L	L1	道	CV3	auto	零散	F	body	道	酉	context_vs_ref,replace_align,道	bleed
+001	110:4:12	lib_missing	Z	Z4	ry	CV4	auto	零散	C	body	曰	目	near_form,replace_align	own_zero_borrow_has:曰
+001	110:6:15	ref_gap	S	S6		CV2	auto	零散	A9	body		蕩	none	
+001	110:7:5	hard_pair	Z	Z1	ry	CV4	auto	零散	C	body	曰	日	group_flow_abstain,near_form,replace_align	日/曰
+001	110:7:14	ref_ocr_diff	R	R2	振/操	GM2	human	零散	G	body	振	操	replace_align,操/振	振>操
+001	110:7:15	ref_ocr_diff	R	R1	履/振	GM2	human	零散	E	body	振	履	context_vs_ref,replace_align,履/振	振>履
+001	111:1:4	ref_ocr_diff	R	R1	鄙/靜	GM2	human	零散	E	body	靜	鄙	context_vs_ref,replace_align,鄙/靜	靜>鄙
+001	111:1:15	ref_gap	S	S6		CV2	auto	零散	A9	body		魂	none	
+001	111:1:17	ref_gap	S	S6		CV2	auto	零散	A9	body		聳	context_lib_dissent	
+001	111:2:16	lib_missing	R	R2	侈/修	GM2	human	零散	G	body	修	侈	replace_align,侈/修	own_zero_borrow_has:修
+001	111:3:20	lib_missing	R	R2	酌/醕	GM2	human	零散	G	body	醕	酌	replace_align,酌/醕	all_zero:醕
+001	111:5:8	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	111:5:10	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	111:6:2	hard_pair	Z	Z1	jys	CV4	auto	零散	C	body	已	已	group_flow_abstain	已
+001	111:7:2	ref_ocr_diff	R	R2	遵/邊	GM2	human	零散	G	body	遵	邊	replace_align,邊/遵	遵>邊
+001	111:7:4	ref_gap	S	S6		CV2	auto	零散	A9	body		簠	shadow_veto	
+001	111:7:6	ref_gap	Z	Z4	wm	CV4	auto	零散	C	body		末	near_form	
+001	112:3:7	lib_missing	R	R2	駒/駟	GM2	human	零散	G	body	駒	駟	replace_align,駟/駒	all_zero:駒
+001	112:4:9	hard_pair	Z	Z1	ry	CV4	auto	零散	C	body	曰	日	group_flow_abstain,near_form,replace_align	日/曰
+001	112:5:3	lib_missing	R	R2	美/羨	GM2	human	零散	G	body	羨	美	replace_align,美/羨	own_zero_borrow_has:羨
+001	112:9:18	lib_missing	R	R2	帶/箴	GM2	human	零散	G	body	箴	帶	replace_align,帶/箴	own_zero_borrow_has:箴
+001	113:1:-2	seg_col_unaligned	S	S3		CV2	auto	整列	A5	body		扁	none	1:113:1
+001	113:1:1	seg_col_unaligned	Z	Z4	?	CV4	auto	整列	C	body		求	near_form	1:113:1
+001	113:1:3	seg_col_unaligned	Z	Z1	hou	CV4	auto	整列	C	body		侯	group_flow_abstain,near_form	1:113:1
+001	113:1:6	seg_col_unaligned	S	S1	ctx_garble_shape	CV2	auto	整列	A6	body		少	ctx_garble_shape	1:113:1
+001	113:1:7	seg_col_unaligned	S	S1	ctx_garble_shape	CV2	auto	整列	A6	body		盡	ctx_garble_shape	1:113:1
+001	113:1:8	seg_col_unaligned	S	S3		CV2	auto	整列	A5	body		目	none	1:113:1
+001	113:1:9	seg_col_unaligned	S	S3		CV2	auto	整列	A5	body		否	none	1:113:1
