@@ -49,3 +49,10 @@ references:
 （`quality` 档位名我没核对 cv 当前取值，上线前以 guji-manager 规格为准。）
 
 之后分别量：两本各自与人裁金标、与网站待审结果比一致率，再决定 `reference_trust` 与权重。已知差别：S 缺 `?` 占位处，异体被抹平；OCR 常把生僻字认成常用字。
+
+## 2026-12-01 已推中心库（Sheldon 点头）
+
+- `config/book_defaults.yaml` 的 `references:` 加第二本：`zfl_simplelits.txt`，四维 `form: text`、`punct: none`、`script: trad`、`accuracy: low`（没量，证据写在 `accuracy_evidence`）；语料 `corpus/zfl_simplelits.txt` 同推。OCR 一本原样不动。
+- 做法：`guji db sync --no-glyph`（先 dry-run 看 merged 为空，别人只写了 feedback／output），推后 `guji db status` behind 0、unpushed 空，rev 2023052。
+- 坑：cv 现用四维（`accuracy` 取代 `quality`），旧键 `quality`／`line_is_column` 迁移期并存，新增条目两套都写了。
+- 还没重跑；「迭代」线程下次出单时才会读到第二本。`accuracy` 档按 `参校本四维与准确度分档.md` 量后再改。
