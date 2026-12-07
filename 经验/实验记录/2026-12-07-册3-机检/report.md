@@ -1,0 +1,137 @@
+# 切分核查 3
+
+- 产物根 `/home/user/98y6h42f41-zhu-feng-lin-ji/products`；页 全部
+- 处置计数（按列）：公用清格 117，原因码·看图 57，需钉子 49，cv丢笔 15，对位串错·整页 4
+- 逐格 flags：Lv 162，Fend 97，FOR 56，FRAME 34，CLIP 20，FRAME重 10，Lh 9，BLEED 6，Fpatch 2，MERGED 2
+- 版式格数同、编号不同（判过）：0 列
+- 需看图列缩略图 60 列：`需看图_*.png`；各项检查原表在 `筛查/`
+
+## 钉子未生效／格号不符／版式不符／需钉子／已钉复核／原因码看图
+
+- 3:26:1 cv丢笔：对位串错(pair) NnNnnnnnnnnnnnnn 16MERGED 字块过高×3.29 16 字块高 401px 格高 122px wide_gap,boundary_ink 字块格高离群 格16 高 401＝3.30×中位 122 3字框外丢墨 墨 1127px bbox [157, 235, 171, 333] 漏切mid[130, 2109, 175, 2309] 4Lv 5Lv 6Lv 7Lv 8Lv 9Lv 10Lv 11Lv
+- 3:46:1 cv丢笔：对位串错(pair) nnnnnnnnnnNnnnnnNNnn 20CLIP 清界行抹笔 bbox [90, 2114, 107, 2175] 清界行抹笔 bbox [90, 2040, 106, 2069] 清界行抹笔 bbox [90, 144, 111, 188] 1A6 2A6 3A9 4A9 5A9 6A6 7A6 8A6 9A9
+- 3:68:1 cv丢笔：对位串错(pair) NnnNnnnnnnnnnnnNnNNn 1CLIP 清界行抹笔 bbox [91, 144, 109, 183] 清界行抹笔 bbox [91, 48, 105, 87] 20Fend 2A9 3A9 5A9 6A6 7A6 8A9 9A9 10A9 11A9
+- 3:57:9 cv丢笔：对位串错(pair) nnnnnnnnnnnnNnnNNNnn 清界行抹笔 bbox [10, 2117, 25, 2152] 清界行抹笔 bbox [11, 428, 25, 470] 20FRAME 1A6 2A6 3A6 4A9 5A9 6A6 7A9 8A6 9A6 10A6
+- 3:51:9 cv丢笔：对位串错(pair) NNnnnnnnnnNNNNnnnnNn 16a字框外丢墨 墨 1025px bbox [86, 1776, 115, 1878] 15a字框外丢墨 墨 635px bbox [81, 1669, 114, 1749] 3Lv 4Lv 4FOR 5Lv 5FOR 6Lv 6FOR 7Lv 8Lv 9Lv 9FOR
+- 3:73:9 cv丢笔：6字框外丢墨 墨 25670px bbox [29, 15, 65, 1175] 11Lv 12Lv 13Lv 14Lv 15Lv 16Lv 17Lv 18Lv 19Lv 20Fend 20Lv 对位串错(pair,page) NnNNNNNnNNnnnnnnnnnn 2A5
+- 3:19:9 cv丢笔：对位串错(pair) nnnnnNnnNNNNNnnnn 14a字框外丢墨 墨 1007px bbox [108, 1523, 128, 1624] 3Lv 4Lv 4FOR 5Lv 6Lv 7Lv 7FOR 8Lv 15Lv 16Lv 20Fend 2A9
+- 3:5:9 cv丢笔：4字框外丢墨 墨 277px bbox [35, 443, 51, 475] 4字框外丢墨 墨 649px bbox [39, 362, 60, 407] 1Lv 2Lv 2FOR 3Lv 7Lv 8Lv 对位串错(pair,page) nnnNNNNnNNNN 1A6 2A6 3A6
+- 3:48:1 cv丢笔：19字框外丢墨 墨 1412px bbox [147, 2115, 169, 2191] 15字框外丢墨 墨 8689px bbox [146, 1410, 173, 1880] 2字框外丢墨 墨 1423px bbox [149, 139, 166, 235] 20Fend 1A6
+- 3:78:1 cv丢笔：10字框外丢墨 墨 3430px bbox [152, 944, 170, 1181] 漏切mid[152, 944, 182, 1181]
+- 3:70:1 cv丢笔：19字框外丢墨 墨 1470px bbox [154, 2119, 173, 2202] 8字框外丢墨 墨 3596px bbox [154, 706, 178, 942] 20Fend 20Lv
+- 3:40:1 cv丢笔：6字框外丢墨 墨 12727px bbox [157, 236, 185, 942] 漏切tail[135, 2127, 187, 2320]
+- 3:22:1 cv丢笔：20字框外丢墨 墨 3328px bbox [153, 2125, 177, 2330] 20Fend
+- 3:3:9 cv丢笔：10字框外丢墨 墨 1622px bbox [17, 940, 30, 1175]
+- 3:52:1 cv丢笔：10字框外丢墨 墨 42985px bbox [138, 19, 170, 2295]
+- 3:55:9 需钉子：对位串错(pair) nnnnnnnnnnnnNnnnnn 14CLIP 12CLIP 字块过高×1.49 14 字块高 171px 格高 115px rule_bar,boundary_ink 字块过高×1.81 12 字块高 177px 格高 98px rule_bar,wide_gap,boundary_ink 漏切mid[49, 8, 94, 172] 2Lv 3Lv 4Lv 4FOR 5Lv 6Lv 7Lv 7FOR
+- 3:81:9 需钉子：17CLIP 16CLIP 字块过高×1.57 19 字块高 155px 格高 99px rule_bar,wide_gap 字块过高×1.49 17 字块高 127px 格高 85px rule_bar,boundary_ink 字块过高×1.41 15 字块高 130px 格高 92px wide_gap -1Lv 1Lv 2Lv 2FOR 3Lv 4Lv 5Lv 6Lv 7Lv
+- 3:7:9 需钉子：对位串错(pair) nnnnnnnnnnnNnnNnnnn 18CLIP 字块过高×1.88 18 字块高 207px 格高 110px rule_bar,boundary_ink,side_rule_trim 字块格高离群 格18 高 207＝1.71×中位 121 1Lv 2Lv 3Lv 4Lv 5Lv 6Lv 7Lv 8Lv 9Lv 10Lv
+- 3:47:9 需钉子：对位串错(pair) nnnnnnnnnnnnnnnnnnnn 1CLIP 1Fend 1Lv 2Lv 2FOR 3Lv 4Lv 5Lv 6Lv 7Lv 8Lv 9Lv 10Lv
+- 3:64:1 需钉子：对位串错(pair) nnnnnnnnnnnNnnnnnnnn 14CLIP 11Fpatch 18Fpatch 5BLEED 11BLEED 1A6 2A9 3A9 4A6 5A6 6A6 7A6 8A6
+- 3:84:1 需钉子：字内落缝 5|6 缝 0px，+43px 处有 10px 宽缝（线挪到页 y≈997／列图 697）；同段窄缝线 1|2@页 y≈417／列图 117、2|3@页 y≈564／列图 263、3|4@页 y≈747／列图 445、4|5@页 y≈855／列图 554 字内落缝 4|5 缝 0px，+25px 处有 12px 宽缝（线挪到页 y≈880／列图 579）；同段窄缝线 1|2@页 y≈417／列图 117、2|3@页 y≈564／列图 263、3|4@页 y≈747／列图 445、5|6@页 y≈954／列图 654 对位串错(pair) nnnnnnnn 3MERGED 1CLIP 劈字强 5|6 切割量 1548px 字块过高×1.45 3 字块高 191px 格高 132px 字块格高离群 格3 高 191＝1.71×中位 112 1Lv 2FOR 4FOR 5FOR 8FOR 1A5
+- 3:10:7 需钉子：1CLIP 1Fend 对位串错(pair,page) nNNNNnNnNnnnNNNNnnnn 1A9 6A9 8A9 10A9 11A9 12A9 17A9 18A9 19A9 20A9
+- 3:38:8 需钉子：对位串错(pair) NNNnNNNNnnnNnNNnnnnN 4A9 9A9 10A9 11A9 13A9 16A9 17A9 18A9 19A9
+- 3:81:2 需钉子：14CLIP 字块过高×1.35 16 字块高 107px 格高 79px 20Fend 对位串错(pair,page) nnnnnnNnNnNNnnnNNNNNn -1A5 3A5 4A5 5A5 12A5 14A6 20A5
+- 3:42:2 需钉子：对位串错(pair) nnNNNNNNNnnnnnn 漏切tail[112, 2116, 143, 2323] 16FOR 18FOR 3A9 13A9 15A9 16A6 17A9 18A9
+- 3:30:1 需钉子：对位串错(pair) nnNnnnNNNNNNNNnnnn 3Lv 4Lv 17Lv 17FOR 18Lv 19Lv 19FOR 20Fend 20Lv 3A9 4A6 17A6 18A9
+- 3:50:1 需钉子：对位串错(pair) NnNNNNNNNNnnnnnNNNnn 11Lv 12Lv 13Lv 14Lv 15Lv 16Lv 19FOR 11A6 12A6 13A6 14A9 15A9
+- 3:3:6 需钉子：对位串错(pair) NNNNnnNnnNnNNNNNNNNN 5A9 6A9 8A9 9A9
+- 3:42:3 需钉子：对位串错(pair) nnNNNNNnNnnNNNN 3A6 4A6 13A9 14A9
+- 3:8:1 需钉子：对位串错(pair) nNNNNNnnNNNNNNNNNNNn 20Fend 20Lh 1A9 7A9 8A9
+- 3:36:1 需钉子：对位串错(pair) NnnnNnNNNNNNNNNNNNNN 20Fend 1FRAME 2A9 3A9 4A9
+- 3:27:9 需钉子：对位串错(pair) NnNNNNnn 3Lv 4Lv 4A9 9A9 10A9
+- 3:2:2 需钉子：对位串错(pair) nnNNNNNnNnnNNnn 13A9 17A9 18A9
+- 3:68:2 需钉子：对位串错(pair) NnnnNNNNNNNNNNNNNNNN 2A9 3A9 4A9
+- 3:41:9 需钉子：对位串错(pair) NnnNNNNn 2A5 3A5 8A5
+- 3:38:6 需钉子：对位串错(pair) NNNNNNNNNNNNNNNNnNnn 17A9 19A9 20A9
+- 3:23:9 需钉子：对位串错(pair) NNNNnnnNNNNNNNNN 5A9 6A9 7A9
+- 3:14:9 需钉子：对位串错(pair) nnnNNNnNNNNNNNNNNNNN 1Fend 1FRAME_HEAVY 2A9 3A9
+- 3:12:1 需钉子：对位串错(pair) NNNNnNNNNNnnNNNNNNnN 20Fend 11A9 12A9
+- 3:16:2 需钉子：对位串错(pair) nNNNNNnnNNNNNNNNNNNN 1CLIP 1Fend 1A9
+- 3:32:7 需钉子：对位串错(pair) nnNNNNNNNNNnNNNNNNNN 1A9 2A9
+- 3:16:1 需钉子：对位串错(pair) NNNNnnnNNnn 14A6 16A6
+- 3:80:2 需钉子：对位串错(pair) NnnNNNNNNNNNNNNNNNnN 3A9
+- 3:2:3 需钉子：对位串错(pair) nnNNNNNnNnnNNNN 13A6
+- 3:65:9 需钉子：对位串错(pair) NNnNNNNNNNnnNNNNNNNn 20A9
+- 3:15:8 需钉子：对位串错(pair) NNNNnnnNNNNNNNNNNNNn 20A9
+- 3:77:9 需钉子：7CLIP 6CLIP 7FOR
+- 3:28:7 需钉子：对位串错(pair) NNNNnnnNNNNNNNNNNNNN 1Fend
+- 3:15:4 需钉子：对位串错(pair) nNNNNNNNNNNNNNNNnnNN 20FRAME_HEAVY
+- 3:17:6 需钉子：对位串错(pair) NNNNNNNNNNNNnnnNNNNN 20Fend
+- 3:12:2 需钉子：对位串错(pair) NNNNNnnNNnNNNNNNNNNN 1FRAME
+- 3:74:6 需钉子：对位串错(pair) NNNNnNNNNNNNNNnnNNNN
+- 3:17:2 需钉子：对位串错(pair) NnnNNNNNNNNNNnNNNNNN
+- 3:18:2 需钉子：对位串错(pair) NNNNNNnnnNnNNNNN
+- 3:4:6 需钉子：对位串错(pair) NNnNNNNNNNNnNnnNNNNN
+- 3:18:4 需钉子：对位串错(pair) NNNNNNNNNnnnNNNNNnNN
+- 3:19:8 需钉子：对位串错(pair) NNNNNNNNnNNNNnnNNNNN
+- 3:14:2 需钉子：对位串错(pair) NNNNNNNNNNNNNnnNNnNN
+- 3:16:6 需钉子：20CLIP 1Fend
+- 3:76:6 需钉子：20CLIP
+- 3:43:3 需钉子：20CLIP
+- 3:12:6 需钉子：14CLIP
+- 3:77:6 需钉子：20CLIP
+- 3:14:6 需钉子：漏切tail[44, 1557, 84, 1600]
+- 3:10:9 原因码·看图：对位串错(pair,page) nNNnNnnnnnnnNnNnnNnn 1A9 6A9 7A9 8A9 9A9 10A9 11A9 12A9 14A9 16A9 17A9 19A9 20A9
+- 3:81:5 原因码·看图：对位串错(pair,page) nnNNnnnNnNNnNnnnnnNN 1A5 2A5 5A5 6A5 7A5 9A5 12A5 14A5 15A5 16A5 18A5
+- 3:73:6 原因码·看图：对位串错(pair,page) nNnNNNnNnnnnnnNNnnNN 1A5 3A5 7A5 9A5 10A5 11A5 12A5 13A5 14A5 18A5
+- 3:73:8 原因码·看图：对位串错(pair,page) NnNNNnNnnNnnNnNnnnNn 2A5 8A5 9A5 11A5 12A5 14A5 16A5 17A5 18A5 20A5
+- 3:73:7 原因码·看图：对位串错(pair,page) nNNnNNNnNnNnNnnNnnnn 1A5 4A5 8A5 10A5 12A5 14A5 15A5 17A5 20A5
+- 3:73:2 原因码·看图：对位串错(pair,page) nNNnNNNnNNnNnnNnnnnN 1A5 4A5 8A5 13A5 14A5 16A5 17A5 18A5 19A5
+- 3:10:6 原因码·看图：对位串错(pair,page) NnnnnNNnNNnnNNnnnnNN 3A9 4A6 5A9 11A9 12A9 15A9 16A9 18A9
+- 3:11:5 原因码·看图：对位串错(pair,page) NNNNNnNNNnNNNnNnnnnn 6A9 10A9 14A9 16A9 17A9 18A9 19A9 20A9
+- 3:81:1 原因码·看图：对位串错(pair,page) nnNnNNnnNNNnNNnnnnNN 1A5 4A5 7A5 8A5 12A5 15A5 17A5 18A5
+- 3:11:6 原因码·看图：对位串错(pair,page) NnNnnNNnnnNNNNNnnnnn 2A9 4A9 8A9 10A9 16A9 17A9 18A9 20A9
+- 3:81:6 原因码·看图：对位串错(pair,page) nNnNnNNNNNnnnNnnNnnn 1A5 11A5 12A5 13A5 18A5 19A5 20A5
+- 3:73:1 原因码·看图：对位串错(pair,page) NnnNnnnnNNNNNnnnNNNn 2A5 5A5 6A5 7A5 8A5 15A5 20A5
+- 3:5:1 原因码·看图：对位串错(pair,page) nnnNNNnNNNNnNNNNNnNn 1A9 3A9 7A9 12A9 18A9 20A9
+- 3:81:7 原因码·看图：对位串错(pair,page) NNNNNnNnnNNnnNNNnNnn 6A5 9A5 12A5 13A5 19A5 20A5
+- 3:73:3 原因码·看图：2A5 4A5 6A5 9A5 13A5 20A5
+- 3:25:6 原因码·看图：对位串错(pair,page) NNNNNNNnnnnNNNnn 8A9 9A9 10A9 11A9 15A9 16A9
+- 3:81:8 原因码·看图：对位串错(pair,page) NNNNNNNNNnNNNnNNnnnn 10A5 14A5 17A5 18A5 19A5 20A5
+- 3:10:8 原因码·看图：20FRAME 2A9 5A9 12A9 17A9 20A9
+- 3:73:5 原因码·看图：对位串错(pair,page) NNNNNNNNNNnNNNnnnNNn 11A5 15A5 16A5 17A5 20A5
+- 3:81:4 原因码·看图：对位串错(pair,page) nNnNNNNnnnnNnNNNNNNN 1A5 3A5 8A5 10A5 11A5
+- 3:10:1 原因码·看图：对位串错(pair,page) NNNNnNNNnnnNNNNNnN 7A9 11A9 12A9 13A9 19A9
+- 3:73:4 原因码·看图：对位串错(pair,page) NNNNNnnNNnNnNNNnnNNN 6A5 7A5 10A5 16A5 17A5
+- 3:81:3 原因码·看图：对位串错(pair,page) NNNnNnNnNNNNnnNnNnNn 6A5 13A5 14A5 16A5 18A5
+- 3:25:9 原因码·看图：对位串错(pair,page) NNNNNNNNNNnnnNnNnNnN 11A9 12A9 15A9 17A9 19A9
+- 3:21:1 原因码·看图：对位串错(pair,page) NnNNNNnNnnnNnNNNNNNN 7A9 9A9 10A9 11A9
+- 3:5:2 原因码·看图：3A9 9A9 12A9
+- 3:10:3 原因码·看图：对位串错(pair,page) nNNnn 3A9 6A9 7A9
+- 3:5:8 原因码·看图：对位串错(pair,page) NNNNnNNNNNNNNNNNNnnn 18A9 19A9 20A9
+- 3:28:1 原因码·看图：1Fend 6A9 7A9
+- 3:21:9 原因码·看图：对位串错(pair,page) nNNNNNnnNNNnNNNNNNNN 7A9 8A9
+- 3:72:1 原因码·看图：1A9 3A9
+- 3:48:9 原因码·看图：1A9 20A9
+- 3:29:7 原因码·看图：4A9 5A9
+- 3:10:2 原因码·看图：7A9 8A9
+- 3:22:8 原因码·看图：20Fend 20FRAME 12A6
+- 3:39:1 原因码·看图：20Fend 20Lh 8A9
+- 3:8:2 原因码·看图：20Fend 20A9
+- 3:10:5 原因码·看图：20Fend 7A9
+- 3:2:9 原因码·看图：1FRAME_HEAVY 20A9
+- 3:7:1 原因码·看图：1A9
+- 3:17:5 原因码·看图：20A9
+- 3:9:1 原因码·看图：11A9
+- 3:24:1 原因码·看图：8A9
+- 3:38:9 原因码·看图：8A9
+- 3:28:9 原因码·看图：8A9
+- 3:32:2 原因码·看图：7A9
+- 3:37:7 原因码·看图：8A6
+- 3:67:8 原因码·看图：18A9
+- 3:32:6 原因码·看图：13aA6
+- 3:31:7 原因码·看图：12A9
+- 3:34:6 原因码·看图：13A6
+- 3:69:9 原因码·看图：3A9
+- 3:42:1 原因码·看图：2A9
+- 3:44:9 原因码·看图：3A9
+- 3:42:5 原因码·看图：6bA6
+- 3:77:1 原因码·看图：1A9
+- 3:57:7 原因码·看图：13A9
+
+## ○对位（不归切分，交对位／参校）
+
+- 无
+
+结论：有 49 列要处理（钉子未生效、格号不符、版式不符或需钉子）
