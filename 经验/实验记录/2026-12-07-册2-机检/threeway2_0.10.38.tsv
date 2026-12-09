@@ -1,0 +1,158 @@
+2:2:9:19	目	日	异	库 unsure(cov=0.957); 上下文 margin 不足(0.51); near_form; replace_align; group_flow_abstain	False
+2:3:1:7	已	已	同	group_flow_abstain	False
+2:4:3:4	宐	宜	异	库 unsure(cov=0.979); replace_align; context_vs_ref	True
+2:4:9:17	璿	璇	异	库 unsure(cov=0.912); 上下文 margin 不足(0.09); replace_align	True
+2:5:6:7	已	已	同	group_flow_abstain	True
+2:7:3:17	已	巳	异	group_flow_abstain	True
+2:7:9:2	雲	其	异	库里没有这个字; replace_align; context_vs_ref	True
+2:7:9:8	問	相	异	库 unsure(cov=0.914); 上下文 margin 不足(0.04); near_form; replace_align	True
+2:8:3:12	已	巳	异	group_flow_abstain	True
+2:8:5:16	已	巳	异	group_flow_abstain	True
+2:9:6:10	曰	日	异	库 unsure(cov=0.982); 上下文 margin 不足(0.33); near_form; replace_align; iron_vs_ref; group_flow_joint	True
+2:10:1:11	蓍	蓍	同	库 unsure(cov=0.945); 上下文 margin 不足(0.21); replace_align; iron_vs_ref	False
+2:10:2:7	圓	圓	同	库 unsure(cov=0.985); 上下文 margin 不足(0.20); near_form; replace_align	True
+2:10:2:19	已	巳	异	group_flow_abstain	True
+2:10:7:1	連	運	异	库 unsure(cov=0.922); 上下文 margin 不足(0.01); replace_align; group_flow_abstain	True
+2:11:4:5	傑	慘	异	库 unsure(cov=0.917); 上下文 margin 不足(0.21); replace_align	True
+2:11:6:6	子	子	同	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.00); group_flow_abstain	True
+2:11:8:3	陽	暢	异	库 unsure(cov=0.943); 上下文 margin 不足(0.00); replace_align	True
+2:11:9:1	僭	僭	同	库 unsure(cov=0.971); 上下文 margin 不足(0.07); replace_align	False
+2:11:9:4	遣	逭	异	库 unsure(cov=0.941); 上下文 margin 不足(0.00); replace_align; group_flow_abstain	True
+2:12:3:14	目	目	同	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.13); group_flow_abstain	True
+2:12:5:15	曰	曰	同	库 unsure(cov=0.996); 上下文 margin 不足(0.46); near_form; replace_align; iron_vs_ref; group_flow_abstain	True
+2:12:8:19	募	寡	异	库 unsure(cov=0.935); 上下文 margin 不足(0.14); replace_align	True
+2:13:1:4	鑑	豔	异	库 unsure(cov=0.892); 上下文 margin 不足(0.01); replace_align	False
+2:13:2:11	著	着	异	库 unsure(cov=0.950); 上下文 margin 不足(0.00); replace_align	False
+2:13:3:3	閏	閨	异	库 unsure(cov=0.960); 上下文 margin 不足(0.46); replace_align; iron_vs_ref; group_flow_abstain	True
+2:13:5:7	已	已	同	group_flow_abstain	True
+2:13:5:12	訏	訐	异	库 unsure(cov=0.961); 上下文 margin 不足(0.06); replace_align	True
+2:13:5:17	談	諛	异	库 unsure(cov=0.947); 上下文 margin 不足(0.19); replace_align	True
+2:14:3:14	尢	尤	异	库 unsure(cov=0.950); replace_align; context_vs_ref	True
+2:14:4:1	敏	斂	异	库 unsure(cov=0.957); 上下文 margin 不足(0.01); replace_align	False
+2:14:5:1	畢	事	异	库 unsure(cov=0.980); 上下文 margin 不足(0.01); replace_align	True
+2:14:8:7	已	巳	异	group_flow_abstain	True
+2:15:5:8	廐	廄	异	库 unsure(cov=0.975); 上下文 margin 不足(0.04); replace_align	True
+2:15:9:11	末	永	异	库 unsure(cov=0.991); 上下文 margin 不足(0.03); near_form; replace_align	True
+2:16:1:1	酬	疏	异	库 unsure(cov=0.873); 上下文 margin 不足(0.00)	True
+2:17:1:2	廐	廄	异	库 unsure(cov=0.970); 上下文 margin 不足(0.01); replace_align	True
+2:17:1:12	廐	廄	异	库 unsure(cov=0.960); 上下文 margin 不足(0.03); replace_align	True
+2:17:2:1	廐	廄	异	库 unsure(cov=0.965); 上下文 margin 不足(0.01); replace_align	True
+2:17:2:14	廐	廄	异	库 unsure(cov=0.967); 上下文 margin 不足(0.10); replace_align	True
+2:17:4:20	覽	賊	异	库 unsure(cov=0.900); 上下文 margin 不足(0.22); replace_align	True
+2:17:9:5	亾	亡	异	库 unsure(cov=0.974); 上下文 margin 不足(0.36); replace_align	True
+2:17:9:20	亾	亡	异	库 unsure(cov=0.966); context_page_end	True
+2:18:1:15	悝	悝	同	库 unsure(cov=0.995); replace_align; context_vs_ref; iron_vs_ref	False
+2:18:3:19	脩	修	异	库 same 但准入被拦(cov=0.996, wmax=7.5); replace_align	True
+2:19:3:4	尢	尤	异	库 unsure(cov=0.964); 上下文 margin 不足(0.00); replace_align	True
+2:19:4:20	孤	泒	异	库 unsure(cov=0.943); 上下文 margin 不足(0.05); replace_align	True
+2:21:6:7	已	巳	异	group_flow_abstain	True
+2:22:3:2	没	沒	异	库 unsure(cov=0.989); 上下文 margin 不足(0.01); replace_align; iron_vs_ref	True
+2:22:6:1	壞	壤	异	库 unsure(cov=0.979); 上下文 margin 不足(0.01); replace_align; iron_vs_ref	True
+2:22:6:6	壞	壤	异	库 unsure(cov=0.947); 上下文 margin 不足(0.18); replace_align	False
+2:22:8:1	司	可	异	库 unsure(cov=0.897); replace_align; context_vs_ref	True
+2:23:2:7	禮	禧	异	库 unsure(cov=0.929); 上下文 margin 不足(0.28); replace_align	True
+2:23:9:20	綽	往	异	库 unsure(cov=0.898); 上下文 margin 不足(0.56)	False
+2:25:4:8	敭	揚	异	库 unsure(cov=0.964); 上下文 margin 不足(0.02); replace_align	True
+2:25:4:20	闊	闈	异	库 unsure(cov=0.953); replace_align; context_vs_ref	True
+2:25:5:10	靳	蘄	异	库 unsure(cov=0.974); 上下文 margin 不足(0.34); replace_align	True
+2:25:8:3	己	巳	异	group_flow_abstain	True
+2:26:5:18	蕐	華	异	库 unsure(cov=0.986); 上下文 margin 不足(0.29); replace_align; iron_vs_ref	True
+2:26:6:6	標	軟	异	库 unsure(cov=0.894); 上下文 margin 不足(0.00); replace_align	True
+2:26:8:7	蕐	華	异	库 unsure(cov=0.984); 上下文 margin 不足(0.24); replace_align; iron_vs_ref	True
+2:27:1:6	曰	曰	同	group_flow_disagree	True
+2:27:7:2	目	目	同	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.02); near_form; group_flow_abstain	True
+2:27:8:15	閩	閨	异	库 unsure(cov=0.953); 上下文 margin 不足(0.50); replace_align	True
+2:27:9:3	庄	莊	异	库 unsure(cov=0.996); 上下文 margin 不足(0.01); replace_align	True
+2:28:2:6	講	構	异	库 unsure(cov=0.968); 上下文 margin 不足(0.09); replace_align	True
+2:29:2:2	戍	戍	同	group_flow_disagree	True
+2:29:4:1	頒	顏	异	库 unsure(cov=0.951); 上下文 margin 不足(0.00); replace_align; iron_vs_ref	True
+2:31:2:3	苑	宛	异	库 unsure(cov=0.937); 上下文 margin 不足(0.12); replace_align	True
+2:35:1:17	脉	脈	异	库 unsure(cov=0.985); 上下文 margin 不足(0.30)	True
+2:35:2:1	榦	幹	异	库 unsure(cov=0.986); 上下文 margin 不足(0.00)	True
+2:35:5:2	象	象	同	库 unsure(cov=0.992); 上下文 margin 不足(0.02); near_form; group_flow_abstain	False
+2:35:5:5	次	坎	异	库 unsure(cov=0.963); 上下文 margin 不足(0.00)	True
+2:35:6:10	四	四	同	库 unsure(cov=0.993); 上下文 margin 不足(0.02); near_form	True
+2:35:7:16	四	四	同	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.18)	True
+2:35:9:18	材	材	同	库 unsure(cov=0.981); 上下文 margin 不足(0.10)	False
+2:36:1:1	捕	構	异	库 unsure(cov=0.913); 上下文 margin 不足(0.00)	True
+2:36:2:4	己	巳	异	护栏:conflict; 库 unsure(cov=0.998); 上下文 margin 不足(0.00); near_form; group_flow_abstain	True
+2:36:6:20	目	目	同	库 unsure(cov=0.995); 上下文 margin 不足(0.31); near_form; replace_align; group_flow_abstain	True
+2:38:3:7	遇	遏	异	库 unsure(cov=0.947); 上下文 margin 不足(0.00); near_form; replace_align; group_flow_abstain	True
+2:39:5:20	俠	狹	异	库 unsure(cov=0.966); 上下文 margin 不足(0.55); replace_align	True
+2:39:6:14	價	價	同	库 unsure(cov=0.989); 上下文 margin 不足(0.01); replace_align	False
+2:39:7:13	過	遏	异	库 unsure(cov=0.944); 上下文 margin 不足(0.10); near_form; replace_align; group_flow_abstain	True
+2:40:1:6	汚	污	异	库 unsure(cov=0.954); 上下文 margin 不足(0.26); replace_align	False
+2:40:5:15	遇	遏	异	库 unsure(cov=0.960); 上下文 margin 不足(0.24); near_form; replace_align; group_flow_abstain	True
+2:40:7:3	倣	做	异	库 unsure(cov=0.962); 上下文 margin 不足(0.01); replace_align	False
+2:40:9:5	目	日	异	库 unsure(cov=0.967); 上下文 margin 不足(0.47); near_form; replace_align; group_flow_abstain	True
+2:41:2:11	宰	宰	同	库 unsure(cov=0.993); replace_align; context_vs_ref	False
+2:41:4:6	情	懵	异	库 unsure(cov=0.937); 上下文 margin 不足(0.18); replace_align	True
+2:41:9:6	宐	宜	异	库 unsure(cov=0.979); 上下文 margin 不足(0.35); replace_align	True
+2:42:1:20	盈	孫	异	库 unsure(cov=0.893); 上下文 margin 不足(0.53); replace_align	False
+2:42:2:17	躡	瞬	异	库 unsure(cov=0.926); 上下文 margin 不足(0.38); replace_align	True
+2:42:6:5	畫	畫	同	human_unbound	False
+2:42:6:17	曰	曰	同	库 unsure(cov=0.993); 上下文 margin 不足(0.31); near_form; replace_align; iron_vs_ref; group_flow_abstain	True
+2:42:7:2	宐	宜	异	库 unsure(cov=0.988); 上下文 margin 不足(0.26); replace_align; iron_vs_ref	False
+2:45:4:1	曰	日	异	库 unsure(cov=0.978); 上下文 margin 不足(0.00); near_form; replace_align; group_flow_joint	True
+2:46:1:20	例	依	异	库 unsure(cov=0.898); 上下文 margin 不足(0.60); replace_align	True
+2:48:3:9	末	永	异	库 unsure(cov=0.995); 上下文 margin 不足(0.04); near_form; replace_align	True
+2:48:5:11	膠	涔	异	库 unsure(cov=0.885); 上下文 margin 不足(0.00); replace_align	True
+2:48:8:10	術	衛	异	库 unsure(cov=0.972); 上下文 margin 不足(0.06); replace_align	True
+2:48:9:14	泗	洄	异	库 unsure(cov=0.959); 上下文 margin 不足(0.04); replace_align	True
+2:48:9:20	泗	洄	异	库 unsure(cov=0.978); 上下文 margin 不足(0.03)	True
+2:49:5:13	岡	罔	异	库 unsure(cov=0.930); 上下文 margin 不足(0.10); near_form; replace_align	True
+2:51:5:4	尢	尤	异	库 unsure(cov=0.944); 上下文 margin 不足(0.01); replace_align	True
+2:51:8:15	冠	冦	异	库 unsure(cov=0.956); 上下文 margin 不足(0.01); replace_align; group_flow_abstain	True
+2:52:1:17	音	昔	异	库 unsure(cov=0.900); 上下文 margin 不足(0.69); near_form; replace_align	False
+2:52:3:15	塲	場	异	库 unsure(cov=0.969); 上下文 margin 不足(0.02); replace_align	False
+2:53:8:10	茗	茗	同	库 unsure(cov=0.994); 上下文 margin 不足(0.14); replace_align; iron_vs_ref	False
+2:54:6:11	歙	歙	同	库 unsure(cov=0.983); 上下文 margin 不足(0.05); replace_align	False
+2:54:6:14	義	穎	异	库 unsure(cov=0.892); replace_align; context_vs_ref	True
+2:54:7:8	毋	母	异	库 unsure(cov=0.984); 上下文 margin 不足(0.03); replace_align	True
+2:55:4:7	孚	孚	同	库 unsure(cov=0.989); 上下文 margin 不足(0.29)	False
+2:55:4:10	柔	寀	异	库 unsure(cov=0.930); 上下文 margin 不足(0.01)	True
+2:56:4:4	叅	參	异	库 unsure(cov=0.984); 上下文 margin 不足(0.01); group_flow_abstain	False
+2:56:7:20	鞍	韝	异	库 unsure(cov=0.927); 上下文 margin 不足(0.00); replace_align	True
+2:57:3:14	吳	耎	异	库 unsure(cov=0.935); 上下文 margin 不足(0.20); replace_align	True
+2:58:8:1	攄	據	异	库 unsure(cov=0.958); 上下文 margin 不足(0.01); replace_align	True
+2:59:9:14	干	千	异	护栏:conflict; 库 unsure(cov=0.999); 上下文 margin 不足(0.24); group_flow_abstain	True
+2:60:4:13	李	卒	异	库 unsure(cov=0.937); 上下文 margin 不足(0.12); replace_align	True
+2:61:6:8	權	歡	异	库 unsure(cov=0.970); 上下文 margin 不足(0.42); replace_align	True
+2:61:7:16	捕	摘	异	库 unsure(cov=0.926); 上下文 margin 不足(0.24); replace_align	False
+2:62:1:1	剽	宗	异	库 unsure(cov=0.906); 上下文 margin 不足(0.00)	True
+2:62:4:4	倦	倦	同	库 unsure(cov=0.963); 上下文 margin 不足(0.01)	False
+2:62:5:19	已	巳	异	group_flow_abstain	True
+2:63:2:11	率	卒	异	库 unsure(cov=0.942); 上下文 margin 不足(0.04); replace_align	True
+2:63:9:10	末	永	异	库 unsure(cov=0.993); 上下文 margin 不足(0.00); near_form; replace_align	True
+2:64:2:15	已	巳	异	group_flow_abstain	True
+2:64:3:5	已	巳	异	group_flow_abstain	True
+2:64:5:1	藁	葬	异	库 unsure(cov=0.906); 上下文 margin 不足(0.01); replace_align	True
+2:64:9:2	俊	伋	异	库 unsure(cov=0.957); 上下文 margin 不足(0.01); replace_align	False
+2:64:9:10	妙	砂	异	库 unsure(cov=0.916); 上下文 margin 不足(0.11); replace_align	False
+2:65:2:12	衛	術	异	库 unsure(cov=0.974); 上下文 margin 不足(0.51); replace_align; iron_vs_ref	True
+2:65:5:5	盤	籃	异	库 unsure(cov=0.912); 上下文 margin 不足(0.07); replace_align	True
+2:67:8:18	尢	尤	异	库 unsure(cov=0.943); 上下文 margin 不足(0.67); replace_align	True
+2:68:4:18	開	闈	异	库 unsure(cov=0.948); 上下文 margin 不足(0.69); replace_align	True
+2:68:6:1	繁	絜	异	库 unsure(cov=0.932); 上下文 margin 不足(0.00); replace_align	True
+2:68:9:7	偏	斒	异	库 unsure(cov=0.944); 上下文 margin 不足(0.03); replace_align	True
+2:70:8:3	尢	尤	异	库 unsure(cov=0.961); 上下文 margin 不足(0.00); replace_align	True
+2:71:4:10	入	人	异	库 unsure(cov=0.978); 上下文 margin 不足(0.62); near_form; replace_align; group_flow_abstain	True
+2:71:5:8	目	目	同	库 unsure(cov=0.995); 上下文 margin 不足(0.04); near_form; replace_align; group_flow_abstain	True
+2:72:1:20	削	習	异	库里没有这个字; replace_align; context_vs_ref	True
+2:72:4:8	目	目	同	库 unsure(cov=0.994); 上下文 margin 不足(0.53); near_form; replace_align; group_flow_abstain	True
+2:72:4:15	肯	旨	异	库 unsure(cov=0.936); 上下文 margin 不足(0.22); replace_align	False
+2:72:4:20	已	巳	异	group_flow_abstain	True
+2:72:7:4	干	千	异	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.00); group_flow_abstain	True
+2:72:7:19	樵	蕉	异	库 unsure(cov=0.928); 上下文 margin 不足(0.23); replace_align	False
+2:72:8:18	挹	撾	异	库 unsure(cov=0.938); 上下文 margin 不足(0.14); near_form; replace_align	True
+2:72:9:1	歉	歉	同	库 unsure(cov=0.976); 上下文 margin 不足(0.02); replace_align	False
+2:73:2:3	真	真	同	库 unsure(cov=0.981); 上下文 margin 不足(0.03); replace_align	False
+2:73:5:4	曰	日	异	库 unsure(cov=0.974); 上下文 margin 不足(0.01); near_form; replace_align; group_flow_joint	True
+2:74:3:2	末	永	异	护栏:never_match; 库 unsure(cov=0.996); 上下文 margin 不足(0.00); near_form	False
+2:74:7:10	曰	日	异	库 unsure(cov=0.980); 上下文 margin 不足(0.29); near_form; replace_align; iron_vs_ref; group_flow_joint	True
+2:74:7:18	㤀	忘	异	库 unsure(cov=0.983); 上下文 margin 不足(0.05); replace_align	True
+2:77:1:6	鏗	鑑	异	库 unsure(cov=0.943); 上下文 margin 不足(0.28); replace_align	True
+2:77:5:6	褧	褧	同	库 unsure(cov=0.982); 上下文 margin 不足(0.01); replace_align	False
+2:79:3:19	鄒	芻	异	库 unsure(cov=0.886); 上下文 margin 不足(0.00); replace_align	True
+2:79:4:12	𨽾	隸	异	库 unsure(cov=0.967); 上下文 margin 不足(0.24); replace_align	True
+2:79:8:3	七	士	异	库 unsure(cov=0.986); 上下文 margin 不足(0.00); near_form; replace_align	True
