@@ -39,7 +39,9 @@
       "Bash(python3 process/send.py:*)",
       "Bash(python3 */ai-team/process/send.py:*)",
       "Bash(guji pipeline seg hardgate:*)",
-      "Bash(guji pipeline seg premain:*)"
+      "Bash(guji pipeline seg premain:*)",
+      "Bash(git push origin claude/*)",
+      "Bash(git push -u origin claude/*)"
     ]
   }
 }
