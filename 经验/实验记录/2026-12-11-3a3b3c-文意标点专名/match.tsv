@@ -1,0 +1,424 @@
+e00001	people	朱楓林	matched	name	hixidhvso5z0	朱楓林/元/	1	風虎聲應氣求所謂五百年必有王者興其
+e00002	people	朱楓林	matched	name	hixidhvso5z0	朱楓林/元/	1	豈虛語哉時在吾休則有朱楓林先生名升字允升以程朱閫奧兼康節淵閫隱於歙南石門之山而予
+e00003	people	允升	ambiguous	name	hixictx61ija;hixhgyrw4xv4;hixhgyrw4vum;hixhd2h9beqk;hiximz247dqv	許驤/北宋/|錢仲益/明/|徐希明/明/|羅欽順/明/|李陟/宋/	8	則有朱楓林先生名升字允升以程朱閫奧兼康節淵閫隱於歙南石門之山而予族祖平仲公亦以師
+e00004	people	康節	ambiguous	name	hixicx1ww9vr;hixhd2h9bnqc	張昪/北宋/|邵雍/北宋/	2	升字允升以程朱閫奧兼康節淵閫隱於歙南石門之山而予族祖平仲公亦以師事之討論三載先生
+e00005	place	歙	new_candidate					朱閫奧兼康節淵閫隱於歙南石門之山而予族祖平仲公亦以師事之討論三載先生著述甚富業立
+e00006	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	奧兼康節淵閫隱於歙南石門之山而予族祖平仲公亦以師事之討論三載先生著述甚富業立萬世
+e00007	people	平仲	ambiguous	name	hixictr03qy1;hixhd2h9bir5;hixhd2h9bt6v;hixhd2h9bo18;hixhd2h9bf6z	戴封/東漢/|晏嬰/周/|薛衡/趙宋/|寇準/北宋/|蔣子正/元/	10	歙南石門之山而予族祖平仲公亦以師事之討論三載先生著述甚富業立萬世功際高皇底定徽郡
+e00008	people	高皇	new_candidate					著述甚富業立萬世功際高皇底定徽郡大兵下連嶺出石門親臨其室召問治道尋徵入帷幄密贊征
+e00009	place	徽郡	new_candidate					業立萬世功際高皇底定徽郡大兵下連嶺出石門親臨其室召問治道尋徵入帷幄密贊征討繼入翰
+e00010	place	連嶺	new_candidate					際高皇底定徽郡大兵下連嶺出石門親臨其室召問治道尋徵入帷幄密贊征討繼入翰林掌制誥裁
+e00011	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	底定徽郡大兵下連嶺出石門親臨其室召問治道尋徵入帷幄密贊征討繼入翰林掌制誥裁定典章
+e00012	office	禮部侍郎	matched	concept	hiximzhp4pmr	禮部侍郎//concept	1	於千百云耳蓋先生之子禮部侍郎大同公以遭誣得罪又五世獨傳如綫翰墨散落傳抄於親故者僅
+e00013	people	大同	ambiguous	name	hixhd2h9bfke;hiximz247dr3	朱同/明/|洪異/明/	2	耳蓋先生之子禮部侍郎大同公以遭誣得罪又五世獨傳如綫翰墨散落傳抄於親故者僅如晨星抑
+e00014	place	榆村	new_candidate					訪古不得至今歲暮春過榆村廼偕程氏姻友由深麓逶迤三十里抵石門會其裔孫時新甫時登甫慶
+e00015	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	友由深麓逶迤三十里抵石門會其裔孫時新甫時登甫慶臣甫因𫉬展拜先生遺像閱所藏譜畫圖籍
+e00016	people	時新	new_candidate					三十里抵石門會其裔孫時新甫時登甫慶臣甫因𫉬展拜先生遺像閱所藏譜畫圖籍挹芳擷華師資
+e00017	people	時登	new_candidate					抵石門會其裔孫時新甫時登甫慶臣甫因𫉬展拜先生遺像閱所藏譜畫圖籍挹芳擷華師資自幸而
+e00018	people	慶臣	matched	name	hixictl6caw4	宋申錫/唐/	1	會其裔孫時新甫時登甫慶臣甫因𫉬展拜先生遺像閱所藏譜畫圖籍挹芳擷華師資自幸而龍飛首
+e00019	people	時登	new_candidate					止將來豈無公好者乎况時登甫慶臣甫則歷世奉祀生員聖恩未替亦未酬時新甫則以歲試遊泮俊
+e00020	people	慶臣	matched	name	hixictl6caw4	宋申錫/唐/	1	豈無公好者乎况時登甫慶臣甫則歷世奉祀生員聖恩未替亦未酬時新甫則以歲試遊泮俊才雅致
+e00021	people	時新	new_candidate					祀生員聖恩未替亦未酬時新甫則以歲試遊泮俊才雅致駸駿未可限量卽其寄來先生詩文暨禮侍
+e00022	reign	萬曆	ambiguous	name	hixi1ubqbwu9;hixi1ubqbwu9	萬曆//|萬曆//	2	之兆矣已贅數語於簡端萬曆四十四年丙辰新秋通奉大夫鄉後學林下七十有九范淶蝢首拜撰黃
+e00023	office	通奉大夫	matched	concept	hiximzhp4pnr	通奉大夫//concept	1	萬曆四十四年丙辰新秋通奉大夫鄉後學林下七十有九范淶蝢首拜撰黃伯符刻□□□書朱楓林
+e00024	people	范淶	matched	name	hixhd2h9birh	范淶/明/	1	夫鄉後學林下七十有九范淶蝢首拜撰黃伯符刻□□□書朱楓林集目錄卷之一誥翰林院侍講學
+e00025	people	黃伯符	new_candidate					七十有九范淶蝢首拜撰黃伯符刻□□□書朱楓林集目錄卷之一誥翰林院侍講學士朱升誥翰林
+e00026	office	翰林院侍講學士	matched	concept	hiximzhp4pn1	翰林院侍講學士//concept	1	朱楓林集目錄卷之一誥翰林院侍講學士朱升誥翰林院學士兼東閣學士朱升誥詔免朝謁手詔御
+e00027	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	之一誥翰林院侍講學士朱升誥翰林院學士兼東閣學士朱升誥詔免朝謁手詔御翰賜召書一道御
+e00028	office	翰林院學士兼東閣學士	new_candidate					翰林院侍講學士朱升誥翰林院學士兼東閣學士朱升誥詔免朝謁手詔御翰賜召書一道御灑樓額
+e00029	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	翰林院學士兼東閣學士朱升誥詔免朝謁手詔御翰賜召書一道御灑樓額四字代玉言中書左丞相
+e00030	office	中書左丞相	new_candidate					道御灑樓額四字代玉言中書左丞相李善長兼太子少師封宣國公誥中書右丞相徐達兼太子少傅
+e00031	people	李善長	matched	name	hixicttbg2s7	李善長/明/	1	四字代玉言中書左丞相李善長兼太子少師封宣國公誥中書右丞相徐達兼太子少傅封信國公誥
+e00032	office	太子少師	matched	concept	hixia8nme9dv	太子少師//concept	1	言中書左丞相李善長兼太子少師封宣國公誥中書右丞相徐達兼太子少傅封信國公誥中書平章
+e00033	office	中書右丞相	new_candidate					兼太子少師封宣國公誥中書右丞相徐達兼太子少傅封信國公誥中書平章常遇春兼太子少保封
+e00034	people	徐達	matched	name	hixicttbg2rq	徐達/明/	1	封宣國公誥中書右丞相徐達兼太子少傅封信國公誥中書平章常遇春兼太子少保封鄂國公誥浙
+e00035	office	太子少傅	matched	concept	hixia8myzgn6	太子少傅//concept	1	公誥中書右丞相徐達兼太子少傅封信國公誥中書平章常遇春兼太子少保封鄂國公誥浙江行中
+e00036	office	中書平章	new_candidate					兼太子少傅封信國公誥中書平章常遇春兼太子少保封鄂國公誥浙江行中書省平章政事朱文忠
+e00037	people	常遇春	matched	name	hixicttbg2rr	常遇春/明/	1	傅封信國公誥中書平章常遇春兼太子少保封鄂國公誥浙江行中書省平章政事朱文忠誥御史大
+e00038	office	太子少保	matched	concept	hixi4udsij2g	太子少保//concept	1	公誥中書平章常遇春兼太子少保封鄂國公誥浙江行中書省平章政事朱文忠誥御史大夫兼太子
+e00039	office	浙江行中書省平章政事	new_candidate					兼太子少保封鄂國公誥浙江行中書省平章政事朱文忠誥御史大夫兼太子諭德鄧愈誥太史令劉
+e00040	people	朱文忠	new_candidate					浙江行中書省平章政事朱文忠誥御史大夫兼太子諭德鄧愈誥太史令劉基誥翰林院學士陶安誥
+e00041	office	御史大夫兼太子諭德	new_candidate					書省平章政事朱文忠誥御史大夫兼太子諭德鄧愈誥太史令劉基誥翰林院學士陶安誥翰林院直
+e00042	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	誥御史大夫兼太子諭德鄧愈誥太史令劉基誥翰林院學士陶安誥翰林院直學士范常誥中書斷事
+e00043	office	太史令	matched	concept	hixi5vx35bmb	太史令//concept	1	大夫兼太子諭德鄧愈誥太史令劉基誥翰林院學士陶安誥翰林院直學士范常誥中書斷事秦中誥
+e00044	people	劉基	ambiguous	name	hixhd2h9be9i;hixicucboao4	劉基/明/|劉基/三國吳/	2	太子諭德鄧愈誥太史令劉基誥翰林院學士陶安誥翰林院直學士范常誥中書斷事秦中誥天策衛
+e00045	office	翰林院學士	ambiguous	name	hixi5uk9r9c9;hixi5uk9r9ca	翰林學士//concrete|翰林學士//concrete	2	德鄧愈誥太史令劉基誥翰林院學士陶安誥翰林院直學士范常誥中書斷事秦中誥天策衛指揮副
+e00046	people	陶安	matched	name	hixhd2h9bfk9	陶安/明/	1	史令劉基誥翰林院學士陶安誥翰林院直學士范常誥中書斷事秦中誥天策衛指揮副使陳德誥廣
+e00047	office	翰林院直學士	new_candidate					基誥翰林院學士陶安誥翰林院直學士范常誥中書斷事秦中誥天策衛指揮副使陳德誥廣武衞指
+e00048	people	范常	matched	name	hixictytnrpf	范常/明/	1	士陶安誥翰林院直學士范常誥中書斷事秦中誥天策衛指揮副使陳德誥廣武衞指揮使至臻誥廣
+e00049	office	中書斷事	new_candidate					誥翰林院直學士范常誥中書斷事秦中誥天策衛指揮副使陳德誥廣武衞指揮使至臻誥廣武衛指
+e00050	people	秦中	matched	name	hixicm5v5d7m	秦仲/西周/	1	直學士范常誥中書斷事秦中誥天策衛指揮副使陳德誥廣武衞指揮使至臻誥廣武衛指揮副使趙
+e00051	office	天策衛指揮副使	new_candidate					范常誥中書斷事秦中誥天策衛指揮副使陳德誥廣武衞指揮使至臻誥廣武衛指揮副使趙彬誥下
+e00052	people	陳德	ambiguous	name	hixiejao3w4c;hixicttbg2st	陳德/明/|陳德/明/	2	秦中誥天策衛指揮副使陳德誥廣武衞指揮使至臻誥廣武衛指揮副使趙彬誥下邳守禦千戶楊春
+e00053	office	廣武衞指揮使	new_candidate					天策衛指揮副使陳德誥廣武衞指揮使至臻誥廣武衛指揮副使趙彬誥下邳守禦千戶楊春誥下邳
+e00054	people	至臻	new_candidate					使陳德誥廣武衞指揮使至臻誥廣武衛指揮副使趙彬誥下邳守禦千戶楊春誥下邳守禦千戶張實
+e00055	office	廣武衛指揮副使	new_candidate					誥廣武衞指揮使至臻誥廣武衛指揮副使趙彬誥下邳守禦千戶楊春誥下邳守禦千戶張實誥下邳
+e00056	people	趙彬	matched	name	hixico711xad	趙彬/清/	1	至臻誥廣武衛指揮副使趙彬誥下邳守禦千戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥
+e00057	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	廣武衛指揮副使趙彬誥下邳守禦千戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省
+e00058	office	守禦千戶	new_candidate					衛指揮副使趙彬誥下邳守禦千戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中
+e00059	people	楊春	new_candidate					使趙彬誥下邳守禦千戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中余某誥兵
+e00060	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	誥下邳守禦千戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中余某誥兵馬指揮
+e00061	office	守禦千戶	new_candidate					邳守禦千戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中余某誥兵馬指揮使丁
+e00062	people	張實	matched	name	hixiea10o54w	張實/南宋/	1	戶楊春誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中余某誥兵馬指揮使丁某誥大醫
+e00063	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	誥下邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中余某誥兵馬指揮使丁某誥大醫院同知
+e00064	office	守禦千戶	new_candidate					邳守禦千戶張實誥下邳守禦千戶張某誥浙江省郎中余某誥兵馬指揮使丁某誥大醫院同知葛景
+e00065	office	浙江省郎中	new_candidate					誥下邳守禦千戶張某誥浙江省郎中余某誥兵馬指揮使丁某誥大醫院同知葛景誥封贈御史大夫
+e00066	office	兵馬指揮使	new_candidate					某誥浙江省郎中余某誥兵馬指揮使丁某誥大醫院同知葛景誥封贈御史大夫鄧愈三代誥表箋賀
+e00067	office	大醫院同知	new_candidate					某誥兵馬指揮使丁某誥大醫院同知葛景誥封贈御史大夫鄧愈三代誥表箋賀太祖登極表賀中宮
+e00068	people	葛景	new_candidate					揮使丁某誥大醫院同知葛景誥封贈御史大夫鄧愈三代誥表箋賀太祖登極表賀中宮箋賀東宮箋
+e00069	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	大醫院同知葛景誥封贈御史大夫鄧愈三代誥表箋賀太祖登極表賀中宮箋賀東宮箋卷之二賦賀
+e00070	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	知葛景誥封贈御史大夫鄧愈三代誥表箋賀太祖登極表賀中宮箋賀東宮箋卷之二賦賀平浙江賦
+e00071	people	太祖	ambiguous	name	hixhjtd30b9d;hixieqqa8bt1;hixi4watiiph;hixi4watiipp;hixi4watiipz	慕容皝/前燕/|宇文泰/西魏/|乞伏熾磐/西秦/|耶律阿保機/遼/|完顏阿骨打/金/	27	大夫鄧愈三代誥表箋賀太祖登極表賀中宮箋賀東宮箋卷之二賦賀平浙江賦賀制大成樂賦前東
+e00072	place	浙江	matched	concept	hiximy6xpun9	浙江//concept	1	賀東宮箋卷之二賦賀平浙江賦賀制大成樂賦前東園賦後東園賦南山道院賦東巖賦卷之三序大
+e00073	people	趙東山	new_candidate					行書序墨庄率意錄序集趙東山文藁序石門陳氏族譜序東村老人詩序環秀樓序大有樓序䟦䟦大
+e00074	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	意錄序集趙東山文藁序石門陳氏族譜序東村老人詩序環秀樓序大有樓序䟦䟦大學旁註後䟦中
+e00075	people	邵孜	new_candidate					山過糴歌䟦唐子蕐畵贈邵孜詩卷後卷之四序小四書序蕭氏讀易考原序重脩本宗族譜序苦竹朱
+e00076	place	廬山	matched	name	hiximy3x39jx	廬山//concept	1	族譜序送分憲張公序題廬山夏君再判新安詩序送夏通判還金陵序餞叅府端君行卷序送汪成德
+e00077	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	張公序題廬山夏君再判新安詩序送夏通判還金陵序餞叅府端君行卷序送汪成德赴蕭縣作宰序
+e00078	office	通判	matched	concept	hixi5vx2u32r	通判//concept	1	夏君再判新安詩序送夏通判還金陵序餞叅府端君行卷序送汪成德赴蕭縣作宰序葉宗茂哀詩序
+e00079	place	金陵	ambiguous	name	hixi5wavrvv1;hixifx69t1qf	江寧府//|建康府//concrete	2	判新安詩序送夏通判還金陵序餞叅府端君行卷序送汪成德赴蕭縣作宰序葉宗茂哀詩序贈地理
+e00080	people	汪成德	new_candidate					序餞叅府端君行卷序送汪成德赴蕭縣作宰序葉宗茂哀詩序贈地理詹仲芳序題宗家子會從軍𣱵
+e00081	place	蕭縣	matched	concept	hixicl8fidiz	蕭縣//concept	1	端君行卷序送汪成德赴蕭縣作宰序葉宗茂哀詩序贈地理詹仲芳序題宗家子會從軍𣱵新詩卷序
+e00082	people	葉宗茂	matched	name	hixhgyrw4xa1	葉宗茂/明/	1	送汪成德赴蕭縣作宰序葉宗茂哀詩序贈地理詹仲芳序題宗家子會從軍𣱵新詩卷序金生家慶圖
+e00083	people	詹仲芳	new_candidate					序葉宗茂哀詩序贈地理詹仲芳序題宗家子會從軍𣱵新詩卷序金生家慶圖詩序梅谷隱居序送程
+e00084	people	程仲本	new_candidate					慶圖詩序梅谷隱居序送程仲本之龍川侍親序詹田孫氏家錄序送鮑尚褧序卷之五詩七言古賦梅
+e00085	place	龍川	ambiguous	name	hixicm9qoixj;hixicl8e9fbf	龍川縣//concept|龍川縣//concept	2	梅谷隱居序送程仲本之龍川侍親序詹田孫氏家錄序送鮑尚褧序卷之五詩七言古賦梅花初月酬
+e00086	people	鮑尚褧	new_candidate					親序詹田孫氏家錄序送鮑尚褧序卷之五詩七言古賦梅花初月酬汪古義諸公楊大鑑爲幕府繪摶
+e00087	people	汪古義	new_candidate					詩七言古賦梅花初月酬汪古義諸公楊大鑑爲幕府繪摶法百圖題歸隱圖酬黃仲器惠箋紙同黃君
+e00088	people	楊大鑑	new_candidate					梅花初月酬汪古義諸公楊大鑑爲幕府繪摶法百圖題歸隱圖酬黃仲器惠箋紙同黃君啟飲高堰徐
+e00089	people	黃仲器	new_candidate					繪摶法百圖題歸隱圖酬黃仲器惠箋紙同黃君啟飲高堰徐氏偶題和唐子華喜雨謠再和五言古詩
+e00090	place	高堰	new_candidate					仲器惠箋紙同黃君啟飲高堰徐氏偶題和唐子華喜雨謠再和五言古詩賦怪蝶題靜庵和休尹唐明
+e00091	people	唐子華	new_candidate					君啟飲高堰徐氏偶題和唐子華喜雨謠再和五言古詩賦怪蝶題靜庵和休尹唐明府哭弟韻山泉樓
+e00092	people	陳實卿	new_candidate					唐明府哭弟韻山泉樓寄陳實卿聞仲節至以去年倡酬韻作詩迎之題林泉風月亭七言律詩題方山
+e00093	place	齊雲巖	matched	name	hixin45lvblk	齊雲巖//concept	1	樓題吳仲爾雲眠小隱遊齊雲巖值雪次韻汪伯恭總管次韻牡丹盆荷五首春寒喜晴春雨謝人惠詩
+e00094	people	汪伯恭	new_candidate					小隱遊齊雲巖值雪次韻汪伯恭總管次韻牡丹盆荷五首春寒喜晴春雨謝人惠詩贈程子靜生日寓
+e00095	people	程子靜	new_candidate					寒喜晴春雨謝人惠詩贈程子靜生日寓錢塘題楊元誠奉使回吳中揭曼石所贈序送李太守回京送
+e00096	place	錢塘	matched	name	hixi5whkfuo0	錢塘縣//	1	人惠詩贈程子靜生日寓錢塘題楊元誠奉使回吳中揭曼石所贈序送李太守回京送金汝霖之浙送
+e00097	people	楊元誠	new_candidate					贈程子靜生日寓錢塘題楊元誠奉使回吳中揭曼石所贈序送李太守回京送金汝霖之浙送金彥中
+e00098	place	吳中	matched	name	hixif41h2c5n	吳中//region	1	寓錢塘題楊元誠奉使回吳中揭曼石所贈序送李太守回京送金汝霖之浙送金彥中赴浙行省告承
+e00099	people	揭曼石	new_candidate					塘題楊元誠奉使回吳中揭曼石所贈序送李太守回京送金汝霖之浙送金彥中赴浙行省告承襲送
+e00100	office	太守	matched	concept	hixia8njwd1c	郡太守//concept	1	吳中揭曼石所贈序送李太守回京送金汝霖之浙送金彥中赴浙行省告承襲送回嶺汪士林之杭送
+e00101	people	金汝霖	new_candidate					所贈序送李太守回京送金汝霖之浙送金彥中赴浙行省告承襲送回嶺汪士林之杭送朱巧酬汪子
+e00102	people	金彥中	new_candidate					守回京送金汝霖之浙送金彥中赴浙行省告承襲送回嶺汪士林之杭送朱巧酬汪子益寄詩謝孫瀛
+e00103	people	汪士林	new_candidate					赴浙行省告承襲送回嶺汪士林之杭送朱巧酬汪子益寄詩謝孫瀛州次韻謝陳正父題栢山齊祈寺
+e00104	people	朱巧	new_candidate					襲送回嶺汪士林之杭送朱巧酬汪子益寄詩謝孫瀛州次韻謝陳正父題栢山齊祈寺和唐子蕐韻次
+e00105	people	汪子益	new_candidate					嶺汪士林之杭送朱巧酬汪子益寄詩謝孫瀛州次韻謝陳正父題栢山齊祈寺和唐子蕐韻次羅應玉
+e00106	people	陳正父	new_candidate					益寄詩謝孫瀛州次韻謝陳正父題栢山齊祈寺和唐子蕐韻次羅應玉凌雲臺韻送方伯潤松蘿山讀
+e00107	people	羅應玉	new_candidate					山齊祈寺和唐子蕐韻次羅應玉凌雲臺韻送方伯潤松蘿山讀書題鳳山余錦讀書處五言律詩得詹
+e00108	people	方伯潤	new_candidate					韻次羅應玉凌雲臺韻送方伯潤松蘿山讀書題鳳山余錦讀書處五言律詩得詹田佳城謝陳弘道飲
+e00109	place	松蘿山	matched	name	hiximy6x3dkw	松蘿山//concept	1	應玉凌雲臺韻送方伯潤松蘿山讀書題鳳山余錦讀書處五言律詩得詹田佳城謝陳弘道飲余春酒
+e00110	place	鳳山	matched	name	hixicl8evwc7	鳳山縣//concept	1	送方伯潤松蘿山讀書題鳳山余錦讀書處五言律詩得詹田佳城謝陳弘道飲余春酒寒食送陳自新
+e00111	people	余錦	new_candidate					伯潤松蘿山讀書題鳳山余錦讀書處五言律詩得詹田佳城謝陳弘道飲余春酒寒食送陳自新上𣱵
+e00112	people	陳弘道	new_candidate					五言律詩得詹田佳城謝陳弘道飲余春酒寒食送陳自新上𣱵新其□二其三賀陳亨衢長子遷新居
+e00113	people	陳自新	new_candidate					陳弘道飲余春酒寒食送陳自新上𣱵新其□二其三賀陳亨衢長子遷新居絕句七言四美堂東園環
+e00114	people	陳亨衢	new_candidate					新上𣱵新其□二其三賀陳亨衢長子遷新居絕句七言四美堂東園環秀樓青子亭芳馨亭長春亭花
+e00115	people	汪曉窓	new_candidate					亭歲寒亭得心亭贈星士汪曉窓五首登顏公山畱金陵送畢功大州判歸其二其三其四代人作春閨
+e00116	place	顏公山	new_candidate					亭贈星士汪曉窓五首登顏公山畱金陵送畢功大州判歸其二其三其四代人作春閨怨十首卷之六
+e00117	place	金陵	ambiguous	name	hixi5wavrvv1;hixifx69t1qf	江寧府//|建康府//concrete	2	汪曉窓五首登顏公山畱金陵送畢功大州判歸其二其三其四代人作春閨怨十首卷之六策六經源
+e00118	people	畢功大	new_candidate					五首登顏公山畱金陵送畢功大州判歸其二其三其四代人作春閨怨十首卷之六策六經源流四書
+e00119	people	程伯順	new_candidate					氏三叟九子十一孫字說程伯順字說卷之七頌行樞密院判官鄧公勲德頌清苦先生頌贊宅心堂贊
+e00120	office	行樞密院判官	new_candidate					說程伯順字說卷之七頌行樞密院判官鄧公勲德頌清苦先生頌贊宅心堂贊𦘕眉禽圖贊扇𦘕毛女
+e00121	people	程容父	new_candidate					書簡通囘岑汪治中書答程容父請簡答程伯順簡與𮳃口程仲本簡問劉商卿大業圖書賀金宐仲子
+e00122	people	程伯順	new_candidate					治中書答程容父請簡答程伯順簡與𮳃口程仲本簡問劉商卿大業圖書賀金宐仲子娶簡賀黃張甫
+e00123	people	程仲本	new_candidate					請簡答程伯順簡與𮳃口程仲本簡問劉商卿大業圖書賀金宐仲子娶簡賀黃張甫子娶簡代程子宐
+e00124	people	劉商卿	new_candidate					順簡與𮳃口程仲本簡問劉商卿大業圖書賀金宐仲子娶簡賀黃張甫子娶簡代程子宐答賀子婚簡
+e00125	people	程國英	new_candidate					平義塾講書卷之八墓銘程國英墓表孫宏父墓銘附白雲樓詩翰林端木孝思䟦祭文祭師江敏求文
+e00126	people	孫宏父	new_candidate					卷之八墓銘程國英墓表孫宏父墓銘附白雲樓詩翰林端木孝思䟦祭文祭師江敏求文祭師金齋論
+e00127	people	端木孝思	new_candidate					父墓銘附白雲樓詩翰林端木孝思䟦祭文祭師江敏求文祭師金齋論文祭友趙東山文祭友張伯英
+e00128	people	江敏求	new_candidate					林端木孝思䟦祭文祭師江敏求文祭師金齋論文祭友趙東山文祭友張伯英文祭友呂慶文文哀辭
+e00129	people	趙東山	new_candidate					求文祭師金齋論文祭友趙東山文祭友張伯英文祭友呂慶文文哀辭袁氏呂夫人哀辭汪師善哀辭
+e00130	people	張伯英	matched	name	hixi5jsi7esf	張伯英//	1	論文祭友趙東山文祭友張伯英文祭友呂慶文文哀辭袁氏呂夫人哀辭汪師善哀辭補遺雪齋記卷
+e00131	people	呂慶文	new_candidate					山文祭友張伯英文祭友呂慶文文哀辭袁氏呂夫人哀辭汪師善哀辭補遺雪齋記卷之九朱楓林傳
+e00132	people	汪師善	new_candidate					文哀辭袁氏呂夫人哀辭汪師善哀辭補遺雪齋記卷之九朱楓林傳朱楓林贊翼運績畧卷之十附錄
+e00133	people	朱楓林	matched	name	hixidhvso5z0	朱楓林/元/	1	哀辭補遺雪齋記卷之九朱楓林傳朱楓林贊翼運績畧卷之十附錄李韓國召書劉商卿贈歸新安序
+e00134	people	朱楓林	matched	name	hixidhvso5z0	朱楓林/元/	1	雪齋記卷之九朱楓林傳朱楓林贊翼運績畧卷之十附錄李韓國召書劉商卿贈歸新安序劉商卿示
+e00135	people	劉商卿	new_candidate					卷之十附錄李韓國召書劉商卿贈歸新安序劉商卿示教讀易訣劉商卿示教大業圖旨趙東山與論
+e00136	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	李韓國召書劉商卿贈歸新安序劉商卿示教讀易訣劉商卿示教大業圖旨趙東山與論春秋書陶主
+e00137	people	劉商卿	new_candidate					召書劉商卿贈歸新安序劉商卿示教讀易訣劉商卿示教大業圖旨趙東山與論春秋書陶主敬贈歸
+e00138	people	劉商卿	new_candidate					安序劉商卿示教讀易訣劉商卿示教大業圖旨趙東山與論春秋書陶主敬贈歸新安詩詹同贈歸詩
+e00139	people	趙東山	new_candidate					訣劉商卿示教大業圖旨趙東山與論春秋書陶主敬贈歸新安詩詹同贈歸詩范準贈歸詩吳鼎贈歸
+e00140	people	陶主敬	new_candidate					圖旨趙東山與論春秋書陶主敬贈歸新安詩詹同贈歸詩范準贈歸詩吳鼎贈歸詩練高贈歸詩二首
+e00141	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	與論春秋書陶主敬贈歸新安詩詹同贈歸詩范準贈歸詩吳鼎贈歸詩練高贈歸詩二首汪強贈歸詩
+e00142	people	詹同	matched	name	hixhd2h9btdw	詹同/明/	1	秋書陶主敬贈歸新安詩詹同贈歸詩范準贈歸詩吳鼎贈歸詩練高贈歸詩二首汪強贈歸詩劉彥昺
+e00143	people	范準	new_candidate					贈歸新安詩詹同贈歸詩范準贈歸詩吳鼎贈歸詩練高贈歸詩二首汪強贈歸詩劉彥昺贈歸詩王駙
+e00144	people	吳鼎	ambiguous	name	hixhd2h9bhqr;hixhd2h9bfsi;hixicu33jrpk	吳鼎/清/|吳鼎/明/|吳鼎/元/	3	詹同贈歸詩范準贈歸詩吳鼎贈歸詩練高贈歸詩二首汪強贈歸詩劉彥昺贈歸詩王駙馬祭文黃門
+e00145	people	練高	ambiguous	name	hixiojm1om5s;hiximycj22ul	練高/明/|練髙/明/	2	范準贈歸詩吳鼎贈歸詩練高贈歸詩二首汪強贈歸詩劉彥昺贈歸詩王駙馬祭文黃門生祭文唐翰
+e00146	people	汪強	new_candidate					贈歸詩練高贈歸詩二首汪強贈歸詩劉彥昺贈歸詩王駙馬祭文黃門生祭文唐翰林祭文門人江敬
+e00147	people	劉彥昺	new_candidate					贈歸詩二首汪強贈歸詩劉彥昺贈歸詩王駙馬祭文黃門生祭文唐翰林祭文門人江敬宏輓詩四首
+e00148	people	江敬宏	new_candidate					生祭文唐翰林祭文門人江敬宏輓詩四首汪蓉峰輓詩詹吏部謁祠詩晉陵蔣石原堯山堂外紀程好
+e00149	people	汪蓉峰	new_candidate					文門人江敬宏輓詩四首汪蓉峰輓詩詹吏部謁祠詩晉陵蔣石原堯山堂外紀程好禮集楓林文集序
+e00150	place	晉陵	ambiguous	name	hixicmq678bl;hixi6kqhw6bx;hixicnvm9kro;hixi4ugtgcne	晉陵縣//concept|晉陵縣//|晉陵縣//concept|常州府//	4	蓉峰輓詩詹吏部謁祠詩晉陵蔣石原堯山堂外紀程好禮集楓林文集序范晞陽訪楓林故居途中作
+e00151	people	蔣石原	new_candidate					輓詩詹吏部謁祠詩晉陵蔣石原堯山堂外紀程好禮集楓林文集序范晞陽訪楓林故居途中作范晞
+e00152	people	程好禮	new_candidate					晉陵蔣石原堯山堂外紀程好禮集楓林文集序范晞陽訪楓林故居途中作范晞陽謁楓林遺像觀諸
+e00153	people	范晞陽	new_candidate					紀程好禮集楓林文集序范晞陽訪楓林故居途中作范晞陽謁楓林遺像觀諸譜畫墨蹟二首范晞陽
+e00154	people	楓林	new_candidate					集楓林文集序范晞陽訪楓林故居途中作范晞陽謁楓林遺像觀諸譜畫墨蹟二首范晞陽憶族祖范
+e00155	people	范晞陽	new_candidate					晞陽訪楓林故居途中作范晞陽謁楓林遺像觀諸譜畫墨蹟二首范晞陽憶族祖范平仲師事楓林隱
+e00156	people	楓林	new_candidate					林故居途中作范晞陽謁楓林遺像觀諸譜畫墨蹟二首范晞陽憶族祖范平仲師事楓林隱石門三載
+e00157	people	范晞陽	new_candidate					遺像觀諸譜畫墨蹟二首范晞陽憶族祖范平仲師事楓林隱石門三載仍用前韻朱楓林集卷之一新
+e00158	people	范平仲	new_candidate					墨蹟二首范晞陽憶族祖范平仲師事楓林隱石門三載仍用前韻朱楓林集卷之一新安明儒學士朱
+e00159	people	楓林	new_candidate					晞陽憶族祖范平仲師事楓林隱石門三載仍用前韻朱楓林集卷之一新安明儒學士朱升著裔孫時
+e00160	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	族祖范平仲師事楓林隱石門三載仍用前韻朱楓林集卷之一新安明儒學士朱升著裔孫時新閱輯
+e00161	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	用前韻朱楓林集卷之一新安明儒學士朱升著裔孫時新閱輯晞陽居士范淶校時登參閱誥翰林院
+e00162	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	集卷之一新安明儒學士朱升著裔孫時新閱輯晞陽居士范淶校時登參閱誥翰林院侍講學士朱升
+e00163	people	時新	new_candidate					安明儒學士朱升著裔孫時新閱輯晞陽居士范淶校時登參閱誥翰林院侍講學士朱升誥陶主敬行
+e00164	people	范淶	matched	name	hixhd2h9birh	范淶/明/	1	裔孫時新閱輯晞陽居士范淶校時登參閱誥翰林院侍講學士朱升誥陶主敬行詞奉天承運吳王聖
+e00165	people	時登	new_candidate					新閱輯晞陽居士范淶校時登參閱誥翰林院侍講學士朱升誥陶主敬行詞奉天承運吳王聖旨朕惟
+e00166	office	翰林院侍講學士	matched	concept	hiximzhp4pn1	翰林院侍講學士//concept	1	居士范淶校時登參閱誥翰林院侍講學士朱升誥陶主敬行詞奉天承運吳王聖旨朕惟洙泗集羣聖
+e00167	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	參閱誥翰林院侍講學士朱升誥陶主敬行詞奉天承運吳王聖旨朕惟洙泗集羣聖之大成新安爲文
+e00168	people	陶主敬	new_candidate					翰林院侍講學士朱升誥陶主敬行詞奉天承運吳王聖旨朕惟洙泗集羣聖之大成新安爲文公之闕
+e00169	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	朕惟洙泗集羣聖之大成新安爲文公之闕里先後相望斯文盛昌況新安之有人與前賢而同氏允謂
+e00170	people	文公	ambiguous	name	hixhd2h9bqiw;hixhd2h9bgah;hixicu1yyy33;hixiby7kdyak;hixictck2dxy	張駿/前涼/|朱熹/南宋/|鄭渾/三國魏/|魯文公/春秋魯/|張步/東漢/	5	泗集羣聖之大成新安爲文公之闕里先後相望斯文盛昌況新安之有人與前賢而同氏允謂博古通
+e00171	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	里先後相望斯文盛昌況新安之有人與前賢而同氏允謂博古通今之士耆年碩望之英是宐備顧問
+e00172	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	翰苑茲惟蕐要用寵師儒朱升趨鏘禮法之塲超卓傳註之表羣經獨得其趣諸子莫遁其情網羅百家
+e00173	office	翰林侍講學士	ambiguous	name	hixia8oy5khu;hixia8m7ikua;hixi5w0x47pj	翰林侍講學士//concrete|翰林侍講學士//concrete|翰林侍講學士//concrete	3	漢昭回共致文明之治可翰林侍講學士中順大夫知制誥同脩國史宐令朱升准此吳元年四月御寶
+e00174	office	中順大夫	matched	concept	hiximzhp4phk	中順大夫//concept	1	明之治可翰林侍講學士中順大夫知制誥同脩國史宐令朱升准此吳元年四月御寶日翰林院學士
+e00175	office	知制誥	matched	concept	hixi5vx35blz	知制誥//concept	1	翰林侍講學士中順大夫知制誥同脩國史宐令朱升准此吳元年四月御寶日翰林院學士兼東閣學
+e00176	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	夫知制誥同脩國史宐令朱升准此吳元年四月御寶日翰林院學士兼東閣學士朱升誥奉天承運皇
+e00177	reign	吳元年	new_candidate					同脩國史宐令朱升准此吳元年四月御寶日翰林院學士兼東閣學士朱升誥奉天承運皇帝聖旨咨
+e00178	office	翰林院學士兼東閣學士	new_candidate					准此吳元年四月御寶日翰林院學士兼東閣學士朱升誥奉天承運皇帝聖旨咨爾前侍講學士朱升
+e00179	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	翰林院學士兼東閣學士朱升誥奉天承運皇帝聖旨咨爾前侍講學士朱升才佐帝業學本國師文註
+e00180	office	侍講學士	matched	concept	hixi5w0xfg93	侍講學士//concept	1	天承運皇帝聖旨咨爾前侍講學士朱升才佐帝業學本國師文註子經武貫韜畧眷我同宗之老實爲
+e00181	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	帝聖旨咨爾前侍講學士朱升才佐帝業學本國師文註子經武貫韜畧眷我同宗之老實爲耆哲之英
+e00182	office	翰林院學士兼東閣學士	new_candidate					宣領此兼官錫以新命可翰林院學士兼東閣學士嘉議大夫知制誥兼脩國史宐令朱升准此洪武元
+e00183	office	嘉議大夫	matched	concept	hiximzhp4piw	嘉議大夫//concept	1	翰林院學士兼東閣學士嘉議大夫知制誥兼脩國史宐令朱升准此洪武元年二月御寶日詔免朝謁
+e00184	office	知制誥	matched	concept	hixi5vx35blz	知制誥//concept	1	士兼東閣學士嘉議大夫知制誥兼脩國史宐令朱升准此洪武元年二月御寶日詔免朝謁手詔朕聞
+e00185	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	夫知制誥兼脩國史宐令朱升准此洪武元年二月御寶日詔免朝謁手詔朕聞謀臣委以心腹宐其知
+e00186	reign	洪武	matched	name	hixi1ubq0obd	洪武//	1	兼脩國史宐令朱升准此洪武元年二月御寶日詔免朝謁手詔朕聞謀臣委以心腹宐其知無不言爾
+e00187	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	以心腹宐其知無不言爾朱升新安師儒懷抱著述及有元失馭羣雄擾攘歲次丙申朕造基金陵他非
+e00188	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	腹宐其知無不言爾朱升新安師儒懷抱著述及有元失馭羣雄擾攘歲次丙申朕造基金陵他非智者
+e00189	dynasty	元	matched	name	hixi1ubjgow7	元//	1	新安師儒懷抱著述及有元失馭羣雄擾攘歲次丙申朕造基金陵他非智者朝東趨而暮西往孰知適
+e00190	place	金陵	ambiguous	name	hixi5wavrvv1;hixifx69t1qf	江寧府//|建康府//concrete	2	雄擾攘歲次丙申朕造基金陵他非智者朝東趨而暮西往孰知適從未幾兵會新安爾察曆數觀天文
+e00191	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	西往孰知適從未幾兵會新安爾察曆數觀天文擇主就聘首陳三策朕實嘉行新安欵降不俟兵刃四
+e00192	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	就聘首陳三策朕實嘉行新安欵降不俟兵刃四方之士杖策來從皆卿齒德俱尊倡之也每奉徵聘卽
+e00193	place	婺州	matched	concept	hixicm5lh39k	東陽郡//concept	1	棄家從朕親率六軍東征婺州諸暨處州巫子門洋子江諸砦俘獲龍江西伐銅陵江州洪都武昌安慶
+e00194	place	諸暨	matched	name	hixi61e92jnu	諸暨縣//	1	從朕親率六軍東征婺州諸暨處州巫子門洋子江諸砦俘獲龍江西伐銅陵江州洪都武昌安慶北援
+e00195	place	處州	ambiguous	name	hixictrqbxb3;hixicl857jk4;hixicl83ncpz;hixi4ugtgcng	處州//concrete|處州//concrete|處州//concrete|處州府//	4	親率六軍東征婺州諸暨處州巫子門洋子江諸砦俘獲龍江西伐銅陵江州洪都武昌安慶北援壽春
+e00196	place	銅陵	matched	name	hixi6kydy4nh	銅陵縣//	1	子江諸砦俘獲龍江西伐銅陵江州洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克
+e00197	place	江州	ambiguous	name	hixicm5lh3aq;hixicmq6789k;hixicm9qoisv;hixictrqbxab;hixictrqbxaa	九江郡//concept|江州//concrete|江州縣//concept|江州//concrete|江州//concrete	18	諸砦俘獲龍江西伐銅陵江州洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克𫟘余
+e00198	place	洪都	new_candidate					俘獲龍江西伐銅陵江州洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克𫟘余難於
+e00199	place	武昌	ambiguous	name	hixicm9qoiws;hixicmtzuvub	武昌縣//concept|武昌縣//concept	2	龍江西伐銅陵江州洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克𫟘余難於禁江
+e00200	place	安慶	new_candidate					西伐銅陵江州洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克𫟘余難於禁江日爾
+e00201	place	壽春	ambiguous	name	hixicl8dmy6t;hixicl8f74xd	壽春縣//concept|壽春府//concept	2	江州洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克𫟘余難於禁江日爾寧不願己
+e00202	place	金斗	new_candidate					洪都武昌安慶北援壽春金斗南服搖蠻著言趨吉避凶往無不克𫟘余難於禁江日爾寧不願己軀足
+e00203	place	鄱陽湖	matched	name	hiximy3x39mg	鄱陽湖//concept	1	爾寧不願己軀足兵餉於鄱陽湖衆躍聲震天地及收撫僞漢黎庶擒逆張取中原謀猷多中豈非知無
+e00204	people	太公	ambiguous	name	hixhd2h9bjqt;hiximznv2fks	呂望/西周/|太公/唐/	2	心神俱勞特免爾朝於戲太公韜畧典周室方叔功名照汗青懋爾前勲同盟勲冊稱朕至意毋怠𣱵臧
+e00205	people	方叔	ambiguous	name	hiximz24ima5;hixi23uqkpoh;hixhd2h9bnxx;hixhd2h9be97;hixhd2h9be9d	葉介/宋/|常挺/趙宋/|史彌大/趙宋/|李正民/南宋/|趙萬年/趙宋/	8	朝於戲太公韜畧典周室方叔功名照汗青懋爾前勲同盟勲冊稱朕至意毋怠𣱵臧吳元年十一月二
+e00206	reign	吳元年	new_candidate					勲冊稱朕至意毋怠𣱵臧吳元年十一月二十日賜臣升御翰賜朱升召書御諱蝢首奉書允升宗長閣
+e00207	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	月二十日賜臣升御翰賜朱升召書御諱蝢首奉書允升宗長閣下去冬宗長蓍伐婺州得貞屯悔豫卦
+e00208	people	允升	ambiguous	name	hixictx61ija;hixhgyrw4xv4;hixhgyrw4vum;hixhd2h9beqk;hiximz247dqv	許驤/北宋/|錢仲益/明/|徐希明/明/|羅欽順/明/|李陟/宋/	8	朱升召書御諱蝢首奉書允升宗長閣下去冬宗長蓍伐婺州得貞屯悔豫卦云此主公得天下之象也
+e00209	place	婺州	matched	concept	hixicm5lh39k	東陽郡//concept	1	宗長閣下去冬宗長蓍伐婺州得貞屯悔豫卦云此主公得天下之象也昔晉公子重耳得此卦而復國
+e00210	people	重耳	matched	name	hixicdy3hjyz	晉文公/春秋晉/	1	得天下之象也昔晉公子重耳得此卦而復國今伐婺州便得果然豈非天誘丹衷使愚得天下益堅諸
+e00211	place	婺州	matched	concept	hixicm5lh39k	東陽郡//concept	1	重耳得此卦而復國今伐婺州便得果然豈非天誘丹衷使愚得天下益堅諸將一心以輔佐歟何得婺
+e00212	place	婺州	matched	concept	hixicm5lh39k	東陽郡//concept	1	諸將一心以輔佐歟何得婺州之前知也及議進兵處州著得復卦二爻有變占云直候十一月陽生陰
+e00213	place	處州	ambiguous	name	hixictrqbxb3;hixicl857jk4;hixicl83ncpz;hixi4ugtgcng	處州//concrete|處州//concrete|處州//concrete|處州府//	4	婺州之前知也及議進兵處州著得復卦二爻有變占云直候十一月陽生陰消其城可得蒙教據守閣
+e00214	office	中書左丞相	new_candidate					四字梅花初月代□玉言中書左丞相李善長兼太子少師封宣國公誥君臣際遇方當開創之初輔弼
+e00215	people	李善長	matched	name	hixicttbg2s7	李善長/明/	1	月代□玉言中書左丞相李善長兼太子少師封宣國公誥君臣際遇方當開創之初輔弼尊崇在得勲
+e00216	office	太子少師	matched	concept	hixia8nme9dv	太子少師//concept	1	言中書左丞相李善長兼太子少師封宣國公誥君臣際遇方當開創之初輔弼尊崇在得勲庸之舊以
+e00217	office	中書左丞相	new_candidate					之任弘揚大誥昭布明廷中書左丞相李善長柱石良材國家宿望曩於舉義之始卽推佐命之誠軍幕
+e00218	people	李善長	matched	name	hixicttbg2s7	李善長/明/	1	誥昭布明廷中書左丞相李善長柱石良材國家宿望曩於舉義之始卽推佐命之誠軍幕奇謀鼓舞風
+e00219	place	淮甸	new_candidate					誠軍幕奇謀鼓舞風雲於淮甸省垣綜理收藏圖籍於京師出入戴星精誠貫日禮樂刑政悉總其綱維
+e00220	dynasty	漢	ambiguous	name	hixi1ubjrxgb;hixi1ubjrxgc;hixi1ubjrxge;hixi1ubk3603;hixi1ubjgow5	漢（劉黑闥）//|漢（朱泚）//|玄漢//|後漢//|侯漢//	7	領此兼官加其封國於戲漢廷命相蕭何在曹參之前唐室紀功玄齡居李靖之上公恢遠治以副至懷
+e00221	people	蕭何	matched	name	hixict1lif4i	蕭何/西漢/	1	加其封國於戲漢廷命相蕭何在曹參之前唐室紀功玄齡居李靖之上公恢遠治以副至懷可授銀青
+e00222	people	曹參	matched	name	hixict1lif4j	曹參/西漢/	1	國於戲漢廷命相蕭何在曹參之前唐室紀功玄齡居李靖之上公恢遠治以副至懷可授銀青榮祿大
+e00223	dynasty	唐	matched	concept	hiximyeeh69x	唐//concept	1	廷命相蕭何在曹參之前唐室紀功玄齡居李靖之上公恢遠治以副至懷可授銀青榮祿大夫上柱國
+e00224	people	玄齡	matched	name	hixicu6esff9	完顏玄齡/金/	1	何在曹參之前唐室紀功玄齡居李靖之上公恢遠治以副至懷可授銀青榮祿大夫上柱國錄軍國重
+e00225	people	李靖	matched	name	hixhd2h9bhye	李靖/唐/	1	參之前唐室紀功玄齡居李靖之上公恢遠治以副至懷可授銀青榮祿大夫上柱國錄軍國重事左丞
+e00226	office	銀青榮祿大夫	matched	concept	hiximzhp4po5	銀青榮祿大夫//concept	1	公恢遠治以副至懷可授銀青榮祿大夫上柱國錄軍國重事左丞相兼太子少師封宣國公中書右丞
+e00227	office	上柱國	matched	name	hixikfedch1g	上柱國//concrete	1	至懷可授銀青榮祿大夫上柱國錄軍國重事左丞相兼太子少師封宣國公中書右丞相徐達兼太子
+e00228	office	錄軍國重事	new_candidate					授銀青榮祿大夫上柱國錄軍國重事左丞相兼太子少師封宣國公中書右丞相徐達兼太子少傅封
+e00229	office	左丞相兼太子少師	new_candidate					大夫上柱國錄軍國重事左丞相兼太子少師封宣國公中書右丞相徐達兼太子少傅封信國公誥命
+e00230	office	中書右丞相	new_candidate					相兼太子少師封宣國公中書右丞相徐達兼太子少傅封信國公誥命將出師立興王之大業建邦啓
+e00231	people	徐達	matched	name	hixicttbg2rq	徐達/明/	1	師封宣國公中書右丞相徐達兼太子少傅封信國公誥命將出師立興王之大業建邦啓土資佐運之
+e00232	office	太子少傅	matched	concept	hixia8myzgn6	太子少傅//concept	1	國公中書右丞相徐達兼太子少傅封信國公誥命將出師立興王之大業建邦啓土資佐運之功臣仗
+e00233	office	中書右丞相	new_candidate					非常孚告明廷誕宣綸綍中書右丞相徐達剛資英傑遠量深雄巖巖山岳之崇矯矯虎貔之猛從余起
+e00234	people	徐達	matched	name	hixicttbg2rq	徐達/明/	1	廷誕宣綸綍中書右丞相徐達剛資英傑遠量深雄巖巖山岳之崇矯矯虎貔之猛從余起兵於濠上先
+e00235	place	濠上	new_candidate					矯虎貔之猛從余起兵於濠上先存捧日之心逮茲定鼎於江南遂作擎天之柱氣冠萬人而無敵拔幟
+e00236	place	江南	matched	name	hixif41h2c7q	江南//region	1	存捧日之心逮茲定鼎於江南遂作擎天之柱氣冠萬人而無敵拔幟摧城威行四境以推恩撫民安堵
+e00237	place	淮海	matched	name	hixif41h2c7a	淮海//region	1	推恩撫民安堵牙旗指顧淮海風清雷鼓鏗鈞湖湘率服西連巴蜀東際溟洋有征則總水陸之軍戎所
+e00238	place	湖湘	matched	name	hixif41h2c71	湖湘//region	1	指顧淮海風清雷鼓鏗鈞湖湘率服西連巴蜀東際溟洋有征則總水陸之軍戎所向則收郡邑之圖籍
+e00239	place	巴蜀	matched	name	hixif41h2c5k	巴蜀//region	1	雷鼓鏗鈞湖湘率服西連巴蜀東際溟洋有征則總水陸之軍戎所向則收郡邑之圖籍削平二強國古
+e00240	office	中書右丞相	new_candidate					大夫上柱國錄軍國重事中書右丞相兼太子少傅封信國公中書平章常遇春兼太子少保封鄂國公
+e00241	office	太子少傅	matched	concept	hixia8myzgn6	太子少傅//concept	1	軍國重事中書右丞相兼太子少傅封信國公中書平章常遇春兼太子少保封鄂國公誥德創皇圖期
+e00242	office	中書平章	new_candidate					相兼太子少傅封信國公中書平章常遇春兼太子少保封鄂國公誥德創皇圖期遂安民之志武定天
+e00243	people	常遇春	matched	name	hixicttbg2rr	常遇春/明/	1	少傅封信國公中書平章常遇春兼太子少保封鄂國公誥德創皇圖期遂安民之志武定天下實資開
+e00244	office	太子少保	matched	concept	hixi4udsij2g	太子少保//concept	1	國公中書平章常遇春兼太子少保封鄂國公誥德創皇圖期遂安民之志武定天下實資開國之臣古
+e00245	office	中書平章軍國重事	new_candidate					之典任人維舊與治同新中書平章軍國重事常遇春知周而量弘才沉而氣銳毓茲瑞器韞輝光於里
+e00246	people	常遇春	matched	name	hixicttbg2rr	常遇春/明/	1	同新中書平章軍國重事常遇春知周而量弘才沉而氣銳毓茲瑞器韞輝光於里中建我義旗從飛渡
+e00247	place	江左	matched	name	hixif41h2c5v	江左//region	1	里中建我義旗從飛渡於江左櫛風沐雨擐甲揮戈身經百戰之勞勇却萬夫之敵侍帷幄而决勝千里
+e00248	place	江西	matched	concept	hixioga7hq1m	江西//concept	1	相濟雲從龍而上升戡定江西戰必勝而攻必取廓清淮右老者安而少者懷及大戰於鄱湖暨鏖兵於
+e00249	place	淮右	new_candidate					西戰必勝而攻必取廓清淮右老者安而少者懷及大戰於鄱湖暨鏖兵於赤壁取強陳如電掃馳羽檄
+e00250	place	鄱湖	new_candidate					者安而少者懷及大戰於鄱湖暨鏖兵於赤壁取強陳如電掃馳羽檄而星奔況舊館之蜂屯旣除而姑
+e00251	place	赤壁	new_candidate					及大戰於鄱湖暨鏖兵於赤壁取強陳如電掃馳羽檄而星奔況舊館之蜂屯旣除而姑蘇之兔窟皆破
+e00252	place	姑蘇	matched	name	hixi4ugt543x	蘇州//	1	奔況舊館之蜂屯旣除而姑蘇之兔窟皆破矢石如雨登堅城而不驚玉帛如山禁秋毫而不犯可謂馮
+e00253	people	馮異	matched	name	hixictilmsjk	馮異/東漢/	1	如山禁秋毫而不犯可謂馮異功不小於鄧禹潘美義無忝於曹彬計其勲庸尤當恩錫爕調金鼎保輔
+e00254	people	鄧禹	matched	name	hixictck2dyh	鄧禹/東漢/	1	不犯可謂馮異功不小於鄧禹潘美義無忝於曹彬計其勲庸尤當恩錫爕調金鼎保輔青宮位乎中書
+e00255	people	潘美	matched	name	hixictjg836i	潘美/北宋/	1	可謂馮異功不小於鄧禹潘美義無忝於曹彬計其勲庸尤當恩錫爕調金鼎保輔青宮位乎中書之辨
+e00256	people	曹彬	matched	name	hixhd2h9bqvz	曹彬/趙宋/	1	小於鄧禹潘美義無忝於曹彬計其勲庸尤當恩錫爕調金鼎保輔青宮位乎中書之辨章陞以上公之
+e00257	office	中書平章軍國重事	new_candidate					授銀青榮祿大夫上柱國中書平章軍國重事兼太子少保封鄂國公浙江行中書省平章政事朱文忠
+e00258	office	太子少保	matched	concept	hixi4udsij2g	太子少保//concept	1	國中書平章軍國重事兼太子少保封鄂國公浙江行中書省平章政事朱文忠誥惟天惟祖宗相佑我
+e00259	office	浙江行中書省平章政事	new_candidate					事兼太子少保封鄂國公浙江行中書省平章政事朱文忠誥惟天惟祖宗相佑我國家朕起自田野克
+e00260	people	朱文忠	new_candidate					浙江行中書省平章政事朱文忠誥惟天惟祖宗相佑我國家朕起自田野克成大業肆于小子文忠在
+e00261	people	文忠	ambiguous	name	hixicxmo6bkw;hixicu604bvi;hixhd2h9biaa;hixhgyrw4wyn;hixhgyrw4xrh	文祥/清/|盧質/後晉/|高應冕/明/|申叔舟/朝鮮/|鄭夢周/高麗/	59	田野克成大業肆于小子文忠在茲浙土浙之為省左江右湖地大物繁其民工巧其習侈靡朕以儉朴
+e00262	people	文忠	ambiguous	name	hixicxmo6bkw;hixicu604bvi;hixhd2h9biaa;hixhgyrw4wyn;hixhgyrw4xrh	文祥/清/|盧質/後晉/|高應冕/明/|申叔舟/朝鮮/|鄭夢周/高麗/	59	蒞此民者明知朕意以爾文忠仁而有勇國之懿親廼者守金蕐戌嚴陵塞烏龍之隘掃苗獠之羣長驅
+e00263	place	金蕐	new_candidate					而有勇國之懿親廼者守金蕐戌嚴陵塞烏龍之隘掃苗獠之羣長驅隣國之境浙江之平與有勞焉朕
+e00264	place	嚴陵	new_candidate					國之懿親廼者守金蕐戌嚴陵塞烏龍之隘掃苗獠之羣長驅隣國之境浙江之平與有勞焉朕嘉其能
+e00265	place	烏龍	new_candidate					親廼者守金蕐戌嚴陵塞烏龍之隘掃苗獠之羣長驅隣國之境浙江之平與有勞焉朕嘉其能於是寄
+e00266	place	浙江	matched	concept	hiximy6xpun9	浙江//concept	1	苗獠之羣長驅隣國之境浙江之平與有勞焉朕嘉其能於是寄以方面委以腹心位至辨章權兼將相
+e00267	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	愼厥身裕厥職余則女嘉御史大夫兼□太子諭德鄧愈誥開國之初必籍威武英明之士廓展疆土佐
+e00268	office	太子諭德	new_candidate					余則女嘉御史大夫兼□太子諭德鄧愈誥開國之初必籍威武英明之士廓展疆土佐興大業使居台
+e00269	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	御史大夫兼□太子諭德鄧愈誥開國之初必籍威武英明之士廓展疆土佐興大業使居台輔則可以
+e00270	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	是用選茲勲德登於清要鄧愈起身虹邑協力轅門陣法合乎韜鈐射藝精於彀率佐余興運嘉爾策勲
+e00271	place	虹邑	new_candidate					勲德登於清要鄧愈起身虹邑協力轅門陣法合乎韜鈐射藝精於彀率佐余興運嘉爾策勲由淮泗以
+e00272	place	淮泗	matched	name	hixif41h2c7b	淮泗//region	1	率佐余興運嘉爾策勲由淮泗以從征歷滁和而扈蹕江流飛渡姑熟慰雲霓之思水柵掃平建業恢龍
+e00273	place	姑熟	new_candidate					歷滁和而扈蹕江流飛渡姑熟慰雲霓之思水柵掃平建業恢龍虎之勝駐戎麾於京口開師閫於桐川
+e00274	place	建業	new_candidate					熟慰雲霓之思水柵掃平建業恢龍虎之勝駐戎麾於京口開師閫於桐川克敵宣城長餘聞風而懾服
+e00275	place	京口	matched	name	hixi5watwglt	鎮江府//	1	業恢龍虎之勝駐戎麾於京口開師閫於桐川克敵宣城長餘聞風而懾服撫安歙郡蠢苗犯順而就擒
+e00276	place	桐川	new_candidate					駐戎麾於京口開師閫於桐川克敵宣城長餘聞風而懾服撫安歙郡蠢苗犯順而就擒蹂浙西以固封
+e00277	place	宣城	matched	name	hixi5whl2br5	宣城縣//	1	京口開師閫於桐川克敵宣城長餘聞風而懾服撫安歙郡蠢苗犯順而就擒蹂浙西以固封疆拓鄧陽
+e00278	place	歙郡	new_candidate					城長餘聞風而懾服撫安歙郡蠢苗犯順而就擒蹂浙西以固封疆拓鄧陽而資保障頃頒殊渥任至辨
+e00279	place	浙西	matched	concept	hixioga7hq1t	浙西//concept	1	歙郡蠢苗犯順而就擒蹂浙西以固封疆拓鄧陽而資保障頃頒殊渥任至辨章素懷彰善癉惡之才宐
+e00280	place	鄧陽	new_candidate					就擒蹂浙西以固封疆拓鄧陽而資保障頃頒殊渥任至辨章素懷彰善癉惡之才宐膺繩愆糾繆之職
+e00281	people	光武	new_candidate					聯肅朝班於戲延攬英雄光武納鄧侯之策激揚清濁太宗善王珪之能勉企前脩期臻至治太史令劉
+e00282	people	太宗	ambiguous	name	hixigi3g732c;hixi4watiiq0;hixi4watiipq;hixhd2h9bny4;hixhd2h9bnd2	太宗//|完顏吳乞買/金/|耶律德光/遼/|司馬昱/東晉/|劉彧/南朝宋/	16	武納鄧侯之策激揚清濁太宗善王珪之能勉企前脩期臻至治太史令劉基誥帝王膺曆數於天順時
+e00283	people	王珪	ambiguous	name	hixhd2h9bfbl;hixien6pag4y;hixicubtvshs;hiximzqp51b0	王珪/北宋/|王珪/元/|王珪/唐/|王珪/元/	4	侯之策激揚清濁太宗善王珪之能勉企前脩期臻至治太史令劉基誥帝王膺曆數於天順時令以頒
+e00284	office	太史令	matched	concept	hixi5vx35bmb	太史令//concept	1	之能勉企前脩期臻至治太史令劉基誥帝王膺曆數於天順時令以頒政教建官擇人宐莫先焉昔在
+e00285	people	劉基	ambiguous	name	hixhd2h9be9i;hixicucboao4	劉基/明/|劉基/三國吳/	2	企前脩期臻至治太史令劉基誥帝王膺曆數於天順時令以頒政教建官擇人宐莫先焉昔在唐帝乃
+e00286	people	劉基	ambiguous	name	hixhd2h9be9i;hixicucboao4	劉基/明/|劉基/三國吳/	2	也當斯之任者實在通儒劉基學貫天人資兼文武少壯之年策名科甲擾攘之際控馭一方逮從朕游
+e00287	office	翰林院學士	ambiguous	name	hixi5uk9r9c9;hixi5uk9r9ca	翰林學士//concrete|翰林學士//concrete	2	欽天圖治之心則余以懌翰林院學士陶安誥蓋聞國家之立也必有一心之臣尊戴而光□之張其紀
+e00288	people	陶安	matched	name	hixhd2h9bfk9	陶安/明/	1	心則余以懌翰林院學士陶安誥蓋聞國家之立也必有一心之臣尊戴而光□之張其紀綱植其儀表
+e00289	place	江南	matched	name	hixif41h2c7q	江南//region	1	後之力焉朕之初渡江也江南之士杖策謁軍門者陶安實於今十有三年矣宣號令則軍民信提案牘
+e00290	people	陶安	matched	name	hixhd2h9bfk9	陶安/明/	1	江南之士杖策謁軍門者陶安實於今十有三年矣宣號令則軍民信提案牘則要領成牧民而民安治
+e00291	office	翰林直學士	matched	concept	hixia8ng5iio	翰林直學士//concept	1	皇猷朕惟女嘉式登末譽翰林直學士范常誥運祚之興惟天所命君臣際合豈伊人爲徃者克滁之師
+e00292	people	范常	matched	name	hixictytnrpf	范常/明/	1	嘉式登末譽翰林直學士范常誥運祚之興惟天所命君臣際合豈伊人爲徃者克滁之師朕未嘗敢僥
+e00293	office	中書斷事	new_candidate					晚節無負倚任亦𣱵有嘉中書斷事秦中誥朕聞雍熙之間刑憲用中明决之才舉措得義泰中環瑤美
+e00294	people	秦中	matched	name	hixicm5v5d7m	秦仲/西周/	1	倚任亦𣱵有嘉中書斷事秦中誥朕聞雍熙之間刑憲用中明决之才舉措得義泰中環瑤美質簪笏名
+e00295	office	天策衛指揮副使	new_candidate					以簡以寬體余欽恤之念天策衛指揮副使陳德誥敷文德者必先師旅之用奮武衛者能致畿甸之安
+e00296	people	陳德	ambiguous	name	hixiejao3w4c;hixicttbg2st	陳德/明/|陳德/明/	2	恤之念天策衛指揮副使陳德誥敷文德者必先師旅之用奮武衛者能致畿甸之安自古已然于今所
+e00297	people	陳德	ambiguous	name	hixiejao3w4c;hixicttbg2st	陳德/明/|陳德/明/	2	之安自古已然于今所法陳德剛徤足倚奮發敢爲粤從總角之年□抱攀鱗之志自和陽之闢地卽效
+e00298	place	和陽	new_candidate					角之年□抱攀鱗之志自和陽之闢地卽效駿奔逮建業之定基屢推膽勇從征京口竭力毘陵長萬夫
+e00299	place	建業	new_candidate					和陽之闢地卽效駿奔逮建業之定基屢推膽勇從征京口竭力毘陵長萬夫於廣德安百姓於邊方今
+e00300	place	京口	matched	name	hixi5watwglt	鎮江府//	1	業之定基屢推膽勇從征京口竭力毘陵長萬夫於廣德安百姓於邊方今則擢自豹韜陞居天策□其
+e00301	place	毘陵	new_candidate					屢推膽勇從征京口竭力毘陵長萬夫於廣德安百姓於邊方今則擢自豹韜陞居天策□其乃心王室
+e00302	place	廣德	ambiguous	name	hixicmq678aq;hixictwktkw0	廣德縣//concept|廣德縣//concept	2	京口竭力毘陵長萬夫於廣德安百姓於邊方今則擢自豹韜陞居天策□其乃心王室允副神京鞏如
+e00303	office	廣武衛指揮使	new_candidate					磐石之安茂爾旂常之績廣武衛指揮使至臻誥庶邦之懷德畏威率由羣力列爵而論功行賞簡在朕
+e00304	people	至臻	new_candidate					旂常之績廣武衛指揮使至臻誥庶邦之懷德畏威率由羣力列爵而論功行賞簡在朕心爰錫寵榮用
+e00305	people	至臻	new_candidate					朕心爰錫寵榮用彰材傑至臻甲兵奇士騎射雄才雖托迹於上江未酌素志乃傾心而内助與闡雄圖
+e00306	office	廣武衛指揮副使	new_candidate					圉經營爾無㤀恢拓之志廣武衛指揮副使趙彬誥天佑國家既宏□於疆圉兵嚴府衛宐綸選於才能
+e00307	people	趙彬	matched	name	hixico711xad	趙彬/清/	1	拓之志廣武衛指揮副使趙彬誥天佑國家既宏□於疆圉兵嚴府衛宐綸選於才能圖用舊人明揚新
+e00308	people	趙彬	matched	name	hixico711xad	趙彬/清/	1	才能圖用舊人明揚新命趙彬英資出衆猛氣凌雲佐王室之建基知將門之有子執銳必先於部伍懷
+e00309	place	和陽	new_candidate					於部伍懷才無忝於父兄和陽出師天塹乘風而飛渡江南飲馬與圖指日以來歸肇跡太平之首功襲
+e00310	place	江南	matched	name	hixif41h2c7q	江南//region	1	陽出師天塹乘風而飛渡江南飲馬與圖指日以來歸肇跡太平之首功襲爵秦淮之師閫千夫讓勇百
+e00311	place	秦淮	matched	name	hixif412e6ho	秦淮河//concept	1	歸肇跡太平之首功襲爵秦淮之師閫千夫讓勇百戰策勲擢陞廣武之階俾副指揮之任三軍耀武務
+e00312	office	下邳守禦千戸	new_candidate					里揚威期著勲名於竹帛下邳守禦千戸楊春誥下邳之爲地也前臨大河後㨿平陸實南北之襟喉守
+e00313	people	楊春	new_candidate					名於竹帛下邳守禦千戸楊春誥下邳之爲地也前臨大河後㨿平陸實南北之襟喉守禦之至要領此
+e00314	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	帛下邳守禦千戸楊春誥下邳之爲地也前臨大河後㨿平陸實南北之襟喉守禦之至要領此之職必
+e00315	people	楊春	new_candidate					有功者乃足以與其選焉楊春早自束髮志在從戎下京口而克宣城取毘陵而扼□水平定池陽無役
+e00316	place	京口	matched	name	hixi5watwglt	鎮江府//	1	春早自束髮志在從戎下京口而克宣城取毘陵而扼□水平定池陽無役不與爰念奇績俾冠選鋒至
+e00317	place	宣城	matched	name	hixi5whl2br5	宣城縣//	1	髮志在從戎下京口而克宣城取毘陵而扼□水平定池陽無役不與爰念奇績俾冠選鋒至若敵壘臨
+e00318	place	毘陵	new_candidate					從戎下京口而克宣城取毘陵而扼□水平定池陽無役不與爰念奇績俾冠選鋒至若敵壘臨於□陽
+e00319	place	池陽	ambiguous	name	hixicmq74xsa;hixicnvmktd6;hixicnvm9kv1;hixicmtzuvsm;hixi5wau7p5i	池陽縣//concept|池陽縣//concept|池陽縣//concept|池陽縣//concept|池州府//	6	城取毘陵而扼□水平定池陽無役不與爰念奇績俾冠選鋒至若敵壘臨於□陽𭧂兵至於龍江爾皆
+e00320	place	龍江	ambiguous	name	hiximyhdjkr8;hiximyhdjkr5;hiximyhdjkr6;hiximyhdjkr7;hixicl8fidg3	龍江//concept|龍江//concept|龍江//concept|龍江//concept|龍江府//concept	5	敵壘臨於□陽𭧂兵至於龍江爾皆奮馳突之威振凱旋之捷及大舉以平湖廣且能策應大將奪其□
+e00321	place	湖廣	matched	name	hixi4ufd0hdz	湖廣省//	1	振凱旋之捷及大舉以平湖廣且能策應大將奪其□航俘其卒伍由是鄂渚以清其功皆可獎矣爰加
+e00322	place	鄂渚	new_candidate					奪其□航俘其卒伍由是鄂渚以清其功皆可獎矣爰加寵命陞長千兵以鎮要衝爾其訓練所部嚴明
+e00323	office	下邳守禦千戶	new_candidate					紀律更策奇勲以承寵渥下邳守禦千戶張實誥夫將校之任邊陲者貴乎蓄銳養威而料敵制勝然必
+e00324	people	張實	matched	name	hixiea10o54w	張實/南宋/	1	以承寵渥下邳守禦千戶張實誥夫將校之任邊陲者貴乎蓄銳養威而料敵制勝然必習知地利素服
+e00325	people	張實	matched	name	hixiea10o54w	張實/南宋/	1	心斯足以當吾之委寄也張實奮身徐土戍兵下邳固有年矣歸我義旗渡江而南佐我相臣克平贛郡
+e00326	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	寄也張實奮身徐土戍兵下邳固有年矣歸我義旗渡江而南佐我相臣克平贛郡授以百夫之長參爲
+e00327	place	贛郡	new_candidate					渡江而南佐我相臣克平贛郡授以百夫之長參爲驃騎之兵由是贊捷於海陽宜力於秦郵遂陞千戶
+e00328	place	海陽	ambiguous	name	hixicl8evwam;hixicm02mx38;hixicwsq0xdy;hixicmtz8eom	海陽縣//concept|海陽縣//concept|海陽縣//concept|海陽縣//concept	4	爲驃騎之兵由是贊捷於海陽宜力於秦郵遂陞千戶之階聿從下邳之戍頃者追㓂月河以遏剽掠納
+e00329	place	秦郵	new_candidate					由是贊捷於海陽宜力於秦郵遂陞千戶之階聿從下邳之戍頃者追㓂月河以遏剽掠納降獻附俘馘
+e00330	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	秦郵遂陞千戶之階聿從下邳之戍頃者追㓂月河以遏剽掠納降獻附俘馘之功尤可嘉賞非習地利
+e00331	place	月河	matched	name	hiximyabgeig	月河//concept	1	聿從下邳之戍頃者追㓂月河以遏剽掠納降獻附俘馘之功尤可嘉賞非習地利以服人心能若是乎
+e00332	office	下邳守禦千戶	new_candidate					中原之勲以承異等之擢下邳守禦千戶張某誥朕以威武戡定海内義聲所及智者獻其謀勇者效其
+e00333	place	漢川	matched	name	hixicl8ftlwp	漢川縣//concept	1	張某年歲方剛志氣驍壯漢川之英也自隸我師每從大將能馳勁騎勇赴敵鋒攻戰之間所向皆克當
+e00334	place	淮海	matched	name	hixif41h2c7a	淮海//region	1	當授武職以旌其銳及平淮海陞長千兵於淮安之衛移戍下邳夫下邳在大海之濵控河北邊任為最
+e00335	place	淮安	matched	name	hixicmtz8esx	淮安縣//concept	1	銳及平淮海陞長千兵於淮安之衛移戍下邳夫下邳在大海之濵控河北邊任為最重爾其愼厥職以
+e00336	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	長千兵於淮安之衛移戍下邳夫下邳在大海之濵控河北邊任為最重爾其愼厥職以守則巖律而待
+e00337	place	下邳	ambiguous	name	hixicl8dbplk;hixicmtzjn64;hixicmq6igoz;hixicmq6igrm;hixicmtz8eph	下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept|下邳縣//concept	5	於淮安之衛移戍下邳夫下邳在大海之濵控河北邊任為最重爾其愼厥職以守則巖律而待以攻則
+e00338	office	浙江省郎中	new_candidate					奮厲之勤以承優渥之寵浙江省郎中余某誥經綸一省綱紀諸司此在郎官之職也自浙江歸附即命
+e00339	place	浙江	matched	concept	hiximy6xpun9	浙江//concept	1	諸司此在郎官之職也自浙江歸附即命重臣以膺方靣之寄而都司之選苟非德望俱優者不得與焉
+e00340	place	秋浦	new_candidate					裨益既而式政□陽出守秋浦政成民悅朕甚嘉之爰設郎署用佐浙省且浙土沃衍而民物繁夥□絲
+e00341	office	兵馬指揮使	new_candidate					慰黎民之具瞻則余女懌兵馬指揮使丁某誥京城為人物之淵王室密邇夷狄所幅輳之地法制謹嚴
+e00342	place	淮右	new_candidate					乃勝干城之任丁某奮身淮右効力江南入居侍衛之班出參騎從之列抑強不畏見義必為克推盡□
+e00343	place	江南	matched	name	hixif41h2c7q	江南//region	1	之任丁某奮身淮右効力江南入居侍衛之班出參騎從之列抑強不畏見義必為克推盡□之忠能察
+e00344	office	大醫院同知	new_candidate					闢爾其謹異言異服之司大醫院同知葛景誥王政以推恩為始民情以欲安為難宐廣仁心同躋壽域
+e00345	people	葛景	new_candidate					言異服之司大醫院同知葛景誥王政以推恩為始民情以欲安為難宐廣仁心同躋壽域葛景學通氣
+e00346	people	葛景	new_candidate					為難宐廣仁心同躋壽域葛景學通氣運術究岐黃粵從開國之初即在從戎之列濟人利物每資財後
+e00347	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	良相勿忘苦口之言封贈御史大夫鄧愈三代誥蓋聞先世有善福垂子孫惟其積之久是以發之弘也
+e00348	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	苦口之言封贈御史大夫鄧愈三代誥蓋聞先世有善福垂子孫惟其積之久是以發之弘也御史大夫
+e00349	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	其積之久是以發之弘也御史大夫鄧愈曾祖鄧某虹色成家存心仁厚安分田里允爲善人至於三世
+e00350	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	是以發之弘也御史大夫鄧愈曾祖鄧某虹色成家存心仁厚安分田里允爲善人至於三世之後篤生
+e00351	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	能大其後此理之自然也御史大夫鄧愈曾祖母孟氏夙稟淑資昔稱善配傳及曾孫遂爲碩輔以武功
+e00352	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	此理之自然也御史大夫鄧愈曾祖母孟氏夙稟淑資昔稱善配傳及曾孫遂爲碩輔以武功而佐王業
+e00353	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	能此雖在身後亦有可褒御史大夫鄧愈祖父鄧某以循理爲務不求知於時乃有賢俊因時而出作朕
+e00354	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	身後亦有可褒御史大夫鄧愈祖父鄧某以循理爲務不求知於時乃有賢俊因時而出作朕耳目股肱
+e00355	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	後人貽此令名以昭於世御史大夫鄧愈祖母戚氏蚤賦厚德作配慶門惟茲泗水之清源遂成濠上之
+e00356	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	令名以昭於世御史大夫鄧愈祖母戚氏蚤賦厚德作配慶門惟茲泗水之清源遂成濠上之華族其孫
+e00357	place	泗水	ambiguous	name	hiximy3x39ll;hixicl8dbpmd	泗水//concept|泗水縣//concept	2	蚤賦厚德作配慶門惟茲泗水之清源遂成濠上之華族其孫奮勇爲國建功仕已歷於省臺恩安推於
+e00358	place	濠上	new_candidate					門惟茲泗水之清源遂成濠上之華族其孫奮勇爲國建功仕已歷於省臺恩安推於祖妣時頒新綍以
+e00359	place	濠上	new_candidate					頒新綍以耀幽泉朕舉兵濠上拓地淮泗英武之才乘時雲集時則有若鄧順與者式典戎兵氣雄心銳
+e00360	place	淮泗	matched	name	hixif41h2c7b	淮泗//region	1	耀幽泉朕舉兵濠上拓地淮泗英武之才乘時雲集時則有若鄧順與者式典戎兵氣雄心銳以身狥國
+e00361	people	鄧順與	new_candidate					之才乘時雲集時則有若鄧順與者式典戎兵氣雄心銳以身狥國功在王家朕追念舊人每圖榮報幸
+e00362	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	教致有大功於當世者哉御史大夫鄧愈母張氏稟質端淳居家靡穆其良人宣勞於闕國之始其英嗣
+e00363	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	功於當世者哉御史大夫鄧愈母張氏稟質端淳居家靡穆其良人宣勞於闕國之始其英嗣佐命於文
+e00364	office	御史大夫	matched	concept	hixia8pjdpfm	御史大夫//concept	1	良配稽之令典宐錫榮封御史大夫鄧愈妻某氏性稟循良躬行勤儉事姑備甘苦之道相夫得警戒之
+e00365	people	鄧愈	matched	name	hixicttbg2ru	鄧愈/明/	1	令典宐錫榮封御史大夫鄧愈妻某氏性稟循良躬行勤儉事姑備甘苦之道相夫得警戒之安凡朕廓
+e00366	people	太祖	ambiguous	name	hixhjtd30b9d;hixieqqa8bt1;hixi4watiiph;hixi4watiipp;hixi4watiipz	慕容皝/前燕/|宇文泰/西魏/|乞伏熾磐/西秦/|耶律阿保機/遼/|完顏阿骨打/金/	27	加中饋義所當然表箋賀太祖登極表伏以道協乾坤履至尊于正統福均宗社會大禮以同辰三綱舉
+e00367	place	新安	ambiguous	name	hixicnvln3mt;hixicnvln3oe;hixicmq74xtn;hixicmq74xue;hixi6kqhw6bk	新安縣//concept|新安縣//concept|新安縣//concept|新安縣//concept|新安縣//	26	之一終朱楓林集卷之二新安明儒學士朱升著裔孫時新閱輯晞陽居士范淶校時登叅閱賦賀平□
+e00368	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	集卷之二新安明儒學士朱升著裔孫時新閱輯晞陽居士范淶校時登叅閱賦賀平□江賦并序鍾五
+e00369	people	范淶	matched	name	hixhd2h9birh	范淶/明/	1	裔孫時新閱輯晞陽居士范淶校時登叅閱賦賀平□江賦并序鍾五行之秀者爲人吾同胞也奚有華
+e00370	dynasty	元	matched	name	hixi1ubjgow7	元//	1	而子之遠夷狄而外之也元主中國天厭之久矣有大聖人焉則天必命之以爲億兆之君而我吳王應
+e00371	place	金陵	ambiguous	name	hixi5wavrvv1;hixifx69t1qf	江寧府//|建康府//concrete	2	應運興焉渡江而南定鼎金陵整義兵攬英傑分取江淮城邑所向無不克捷至正戊戌年三月進兵江
+e00372	place	江淮	matched	name	hixif41h2c6p	江淮//region	1	金陵整義兵攬英傑分取江淮城邑所向無不克捷至正戊戌年三月進兵江□本年秋冬□東城邑漸
+e00373	reign	至正	matched	name	hixi1ubq0ob4	至正//	1	江淮城邑所向無不克捷至正戊戌年三月進兵江□本年秋冬□東城邑漸次而降至丙午年冬十一
+e00374	place	建康	matched	concept	hixicmq678a1	建康縣//concept	1	於是□江版籍盡輸入於建康矣驅胡虜而復聖域變左𥙛而爲衣冠再造之功於是爲大自開闢以來
+e00375	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	王之興未有盛焉者也臣朱升欣忭賦□緊東南之故墟維□江之巨澤領百川而朝宗恍汪洋之莫極
+e00376	place	武林	ambiguous	name	hixi5gue58n4;hixicmq7g6ew;hixicl8dy6rb	杭州//|武林縣//concept|武林縣//concept	3	而朝宗恍汪洋之莫極爲武林之淵藪實湖山之勝跡吐霧雨兮吸煙雲浮乹坤兮浴日月蓋其形勢渙
+e00377	place	天目	matched	name	hixif412e6ff	天目山//concept	1	形勢渙漫風景蒼茫上映天目下鎮錢塘漫漫烟水之國□簇閭閻之鄉雲帆風纘之所集蛟龍魚鼈之
+e00378	place	錢塘	matched	name	hixi5whkfuo0	錢塘縣//	1	風景蒼茫上映天目下鎮錢塘漫漫烟水之國□簇閭閻之鄉雲帆風纘之所集蛟龍魚鼈之所藏西湖
+e00379	place	西湖	matched	name	hixif412e6gr	西湖//concept	1	之所集蛟龍魚鼈之所藏西湖映帶十里荷香泛蘭舟兮□□鳴簫鼓兮徜徉千艘萬舶商賈連檣貨財
+e00380	people	神禹	new_candidate					心馳往古□我民居實維神禹當懷山襄陵之際任手胼足□之苦及其地平而天成於是考圖而貢可
+e00381	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	於朔土環四海於辟雍臣朱升幸際風雲佳會竊附方於夔龍欽進□江之圖籍吐浩氣於胷中誓効智
+e00382	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	則皇圖鞏固安如泰山臣朱升謹賦以對揚休命於萬年無疆云爾賦□緊聞樂而知德兮可以等乎前
+e00383	people	羲皇	new_candidate					秘洩於馬圖兮人文闡乎羲皇法載始而備具兮煥伊祈之文章周文武之繼聖兮監制作於夏商遇貞
+e00384	dynasty	周	ambiguous	name	hixi1ubk35zy;hixi1ubjrxg7;hixi1ubjgowk;hixibw36ohs0;hixi1ubkeej1	後周//|武周//|大周//|周//|北周//	5	而備具兮煥伊祈之文章周文武之繼聖兮監制作於夏商遇貞元之會合兮極治教之休明我宣尼之
+e00385	dynasty	夏	ambiguous	name	hixi1ubk35zx;hixi1ubjrxfx;hixi1ubjrxgj;hixi1ubjgowj;hixi5watwglp	夏//|明夏//|西夏//|夏（竇建德）//|夏縣//	6	文武之繼聖兮監制作於夏商遇貞元之會合兮極治教之休明我宣尼之挺生兮當周德之方涼法文
+e00386	dynasty	商	matched	name	hixi1ubk35zw	商//	1	武之繼聖兮監制作於夏商遇貞元之會合兮極治教之休明我宣尼之挺生兮當周德之方涼法文武
+e00387	people	宣尼	new_candidate					會合兮極治教之休明我宣尼之挺生兮當周德之方涼法文武之無常師兮復遠宗乎虞唐酌四代之
+e00388	dynasty	周	ambiguous	name	hixi1ubk35zy;hixi1ubjrxg7;hixi1ubjgowk;hixibw36ohs0;hixi1ubkeej1	後周//|武周//|大周//|周//|北周//	5	休明我宣尼之挺生兮當周德之方涼法文武之無常師兮復遠宗乎虞唐酌四代之禮樂兮實萬世之
+e00389	people	孟氏	ambiguous	name	hixicxer6pm7;hixhd2h9bn9w;hixhd2h9bngc;hixicxr8ogm3;hixio4r1k4um	任城國太妃孟氏/北魏/|孟氏/東魏/|孟氏/東晉/|昭慈聖獻孟皇后/北宋/|孟氏/唐/	5	時中兮豈清任和之偏長孟氏長於譬喻兮□集大成以讚揚今爲廟樂之嘉名兮果聲振之洋洋若乃
+e00390	place	神州	new_candidate					典感格人神自茲而往復神州於腥穢洗盡胡塵關乾坤於再造大寶卽真極天所覆環四海而貢賦稅
+e00391	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	一息百王異世而同神臣朱升幸際五百昌期而脩大成之綸音聞大成之廟樂安得洗耳於九德之歌
+e00392	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	并序東園賦者泮樂遊子朱升爲悠山陳君作也詩六義之賦直陳其事而□屈子以下乃兼比興之體
+e00393	people	屈子	new_candidate					六義之賦直陳其事而□屈子以下乃兼比興之體而爲賦或寓言放辭以伸己意而怨忿諷諭卒歸於
+e00394	people	楊子雲	new_candidate					意而怨忿諷諭卒歸於正楊子雲□詩人之賦麗以則是□今所賦托事於紫陽之仙借詞於東園之神
+e00395	place	武陵源	new_candidate					笑而猶豫恍諸仙之歡逢武陵源之相遇脂臉醉日彼美唐妃翟弗以朝春嬌垂垂維沼中之澹靖□花
+e00396	reign	延祐	matched	name	hixi1ubq0oav	延祐//	1	斯語輯之爲賦以告其主延祐七年蒼龍庚申五月三日書於石門南窻寓館後東園賦并序余旣爲東
+e00397	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	蒼龍庚申五月三日書於石門南窻寓館後東園賦并序余旣爲東園賦寓言放詞自病其繁不能使人
+e00398	place	石門	ambiguous	name	hixicnvln3qa;hixi61e92jnq;hixicmq7g6gj;hixicnvmkt8r;hixicnvmktaa	石門縣//concept|崇德縣//|石門縣//concept|石門縣//concept|石門縣//concept	6	人一見心快遂更爲後賦石門陳君悠然見山卽居之畔辟茲東園割鄉井之廣袤□卉木之繁植於焉
+e00399	place	武陵源	new_candidate					月圓長春亭也色蒸霞爛武陵源也香雪落□芳且馨也□紅夾徑花中仙也有亭濟舟以利涉也有臺
+e00400	people	廷芳	ambiguous	name	hixioil64bh1;hixicttbg2s1;hixi5m8gbghi	廷芳/清/|沐琮/明/|潘蕃/明/	3	山道院之狀者□此孝子廷芳所爲其先考處士南山君之墓廬也孝子未生而處士卒孝子旣長資明
+e00401	place	海陽	ambiguous	name	hixicl8evwam;hixicm02mx38;hixicwsq0xdy;hixicmtz8eom	海陽縣//concept|海陽縣//concept|海陽縣//concept|海陽縣//concept	4	其墓登高而望其山水矣海陽之水發於張公山與歙嶺而東流者□南港其源於□祈山會縣西北諸
+e00402	place	張公山	matched	name	hiximy6xem6i	張公山//concept	1	其山水矣海陽之水發於張公山與歙嶺而東流者□南港其源於□祈山會縣西北諸水而南者□北
+e00403	place	歙嶺	new_candidate					海陽之水發於張公山與歙嶺而東流者□南港其源於□祈山會縣西北諸水而南者□北港二港之
+e00404	people	孟子	matched	name	hixhd2h9bgax	孟軻/戰國/	1	如余□噫嘻是殆大孝矣孟子□大孝終身慕父母夫爲嬰兒未有不慕親者哀與年衰心逐形忘學不
+e00405	place	海陽	ambiguous	name	hixicl8evwam;hixicm02mx38;hixicwsq0xdy;hixicmtz8eom	海陽縣//concept|海陽縣//concept|海陽縣//concept|海陽縣//concept	4	稱焉墓之源□遐富適在海陽邑之南道院之山在墓南院之左則軒窻敞闢巨山遠嶂咸在焉其顏□
+e00406	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	賦東巖也作者爲誰里人朱升也朱升年□學晚性拙以謹惟拙故於文不能作惟謹故亦不輕作則其
+e00407	people	朱升	ambiguous	name	hixi5vzpexwy;hixhd2h9bdte	朱昇/清/|朱升/明/	2	也作者爲誰里人朱升也朱升年□學晚性拙以謹惟拙故於文不能作惟謹故亦不輕作則其作東巖
+e00408	people	程公度	new_candidate					其作東巖賦何重其主人程公度也程公度何以得重以魯溪先生爲之父也賦一篇千七百四十九言
+e00409	people	程公度	new_candidate					賦何重其主人程公度也程公度何以得重以魯溪先生爲之父也賦一篇千七百四十九言其辭曰泮
+e00410	people	魯溪	new_candidate					度也程公度何以得重以魯溪先生爲之父也賦一篇千七百四十九言其辭曰泮樂遊子與墨庄主人
+e00411	place	太行	matched	name	hixin45lvbis	太行//concept	1	觀定遊覽之品第游子□太行折輪黃河盤帶景賢行乎商山挹高風於嚴瀨武昌之黃鶴雲中采石之
+e00412	place	黃河	matched	name	hixif412e6gz	黃河//concept	1	之品第游子□太行折輪黃河盤帶景賢行乎商山挹高風於嚴瀨武昌之黃鶴雲中采石之青娥天外
+e00413	place	商山	ambiguous	name	hixin5l75blw;hiximyhe61qs;hiximyhe61qr	商山//concept|商山//concept|商山//concept	3	折輪黃河盤帶景賢行乎商山挹高風於嚴瀨武昌之黃鶴雲中采石之青娥天外桃花流水漁舟重問
+e00414	place	嚴瀨	new_candidate					景賢行乎商山挹高風於嚴瀨武昌之黃鶴雲中采石之青娥天外桃花流水漁舟重問亂石驚濤江月
+e00415	place	武昌	ambiguous	name	hixicm9qoiws;hixicmtzuvub	武昌縣//concept|武昌縣//concept	2	行乎商山挹高風於嚴瀨武昌之黃鶴雲中采石之青娥天外桃花流水漁舟重問亂石驚濤江月期□
+e00416	place	采石	new_candidate					於嚴瀨武昌之黃鶴雲中采石之青娥天外桃花流水漁舟重問亂石驚濤江月期□是□與若熟覽而
+e00417	place	江東	matched	name	hixif41h2c5w	江東//region	1	何以廣我游子□□郡於江東萬山間也休陽之爲邑又中於郡而侈於山者也邑南三十里有山焉□
+e00418	place	休陽	matched	name	hixictwktkwd	休陽縣//concept	1	□□郡於江東萬山間也休陽之爲邑又中於郡而侈於山者也邑南三十里有山焉□東巖是特異乎
+e00419	place	黃山	matched	name	hixif412e6gk	黃山//concept	1	白際文之□□吐之右□黃山之秀麗前左五岑之峻絕阻大溪而支阜委蛇□響山而□崖裂缺是固
+e00420	people	程公度	new_candidate					臨之武曷布孰營□之□程公度曾經費之勿辭而□□之不惡定基就夷以避□□之險□池□清以
+e00421	people	魯溪	new_candidate					請循其本考之焉游子□魯溪先生公度之父也先生學貫今古譽稱州里道德爲富孝友爲仕每令於
+e00422	people	公度	ambiguous	name	hixicthojo6c;hixj0na20hf7;hixhd2h9bcva;hixhd2h9bgck;hixictvc6eqp	李珽/後梁/|王竑/明/|黃遵憲/清/|吳中立/明/|劉群/東晉/	7	考之焉游子□魯溪先生公度之父也先生學貫今古譽稱州里道德爲富孝友爲仕每令於庭曰而脩
+e00423	people	公度	ambiguous	name	hixicthojo6c;hixj0na20hf7;hixhd2h9bcva;hixhd2h9bgck;hixictvc6eqp	李珽/後梁/|王竑/明/|黃遵憲/清/|吳中立/明/|劉群/東晉/	7	苟不吾遵而非吾子是以公度功而不矜樂而不蕩園斯東巖不隘不敞命賓朋而致禮按時序而弗爽
+e00424	people	子長	ambiguous	name	hixhd2h9bqn6;hixhgyrw4xq0;hixhd2h9bods;hixhd2h9bhma;hixhd2h9bhgs	徐端卿/趙宋/|郭萬程/明/|葉昌齡/趙宋/|司馬遷/西漢/|林桷/北宋/	12	不徒地於德而不徒物雖子長之講業鄉射於齊魯鄒嶧抵得其彷彿者耳詩云泰山巖巖魯邦所瞻斯

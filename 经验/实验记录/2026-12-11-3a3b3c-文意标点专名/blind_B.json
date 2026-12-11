@@ -1,0 +1,170 @@
+[
+ {
+  "n": 24,
+  "char": "園",
+  "conf": "mid",
+  "both": false,
+  "why": "东园赋语境，我園孔佳指园林"
+ },
+ {
+  "n": 23,
+  "char": "闢",
+  "conf": "mid",
+  "both": false,
+  "why": "孰營闢之，开辟营建之意"
+ },
+ {
+  "n": 22,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "why": "东日发光，朝风吹霁，写日出"
+ },
+ {
+  "n": 21,
+  "char": "面",
+  "conf": "mid",
+  "both": false,
+  "why": "墓左侧面向既同，面向连文"
+ },
+ {
+  "n": 20,
+  "char": "面",
+  "conf": "mid",
+  "both": false,
+  "why": "朝负大明、夕面长庚，负/面对文"
+ },
+ {
+  "n": 19,
+  "char": "述",
+  "conf": "mid",
+  "both": false,
+  "why": "继述顯揚，承继父志"
+ },
+ {
+  "n": 18,
+  "char": "逸",
+  "conf": "mid",
+  "both": false,
+  "why": "逸才，与清幽之景相配"
+ },
+ {
+  "n": 17,
+  "char": "遷",
+  "conf": "low",
+  "both": false,
+  "why": "相邻有□，读不稳"
+ },
+ {
+  "n": 16,
+  "char": "目",
+  "conf": "mid",
+  "both": false,
+  "why": "寓目於斯園，寓目为习语"
+ },
+ {
+  "n": 15,
+  "char": "蕐",
+  "conf": "mid",
+  "both": false,
+  "why": "芳華誰適，蕐同華，本书用蕐字"
+ },
+ {
+  "n": 14,
+  "char": "日",
+  "conf": "mid",
+  "both": false,
+  "why": "吉日辰良，择吉之语"
+ },
+ {
+  "n": 13,
+  "char": "目",
+  "conf": "high",
+  "both": false,
+  "why": "洗耳/拭目对举，拭目於九韶之舞"
+ },
+ {
+  "n": 12,
+  "char": "闢",
+  "conf": "mid",
+  "both": false,
+  "why": "闢乾坤於再造，开天辟地"
+ },
+ {
+  "n": 11,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "why": "紅日初輝，海门向曙"
+ },
+ {
+  "n": 10,
+  "char": "日",
+  "conf": "mid",
+  "both": false,
+  "why": "慶成于一日，德為聖人尊為天子"
+ },
+ {
+  "n": 9,
+  "char": "千",
+  "conf": "low",
+  "both": false,
+  "why": "陞長千兵，字义不甚确定"
+ },
+ {
+  "n": 8,
+  "char": "内",
+  "conf": "mid",
+  "both": false,
+  "why": "海内義聲所及"
+ },
+ {
+  "n": 7,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "why": "指日以來歸，指日可待之义"
+ },
+ {
+  "n": 6,
+  "char": "閱",
+  "conf": "mid",
+  "both": false,
+  "why": "閱九箇月，经历九月"
+ },
+ {
+  "n": 5,
+  "char": "日",
+  "conf": "high",
+  "both": false,
+  "why": "十一月二十日賜，纪日"
+ },
+ {
+  "n": 4,
+  "char": "靑",
+  "conf": "high",
+  "both": false,
+  "why": "詩經青青子衿，國中靑靑子矜"
+ },
+ {
+  "n": 3,
+  "char": "内",
+  "conf": "high",
+  "both": false,
+  "why": "備顧問於内庭，与翰苑对"
+ },
+ {
+  "n": 2,
+  "char": "太",
+  "conf": "high",
+  "both": false,
+  "why": "賀太祖登極表"
+ },
+ {
+  "n": 1,
+  "char": "諭",
+  "conf": "high",
+  "both": false,
+  "why": "太子諭德，东宫官职"
+ }
+]
