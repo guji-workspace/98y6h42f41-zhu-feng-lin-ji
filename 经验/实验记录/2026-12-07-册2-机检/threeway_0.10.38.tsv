@@ -1,0 +1,632 @@
+2:2:1:6	割		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:2:2:3	卜		无匹配	库 unsure(cov=0.928); 上下文 margin 不足(0.01); replace_align
+2:2:2:4	梟		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:2:2:11	著		无匹配	库 unsure(cov=0.993); 上下文 margin 不足(0.42)
+2:2:2:13	卜		无匹配	库 unsure(cov=0.946); context_tall_cell
+2:2:2:14	息		无匹配	库里没有这个字; ctx_garble_shape
+2:2:3:3	舅		无匹配	库里没有这个字; ctx_garble_shape
+2:2:3:4	昔		无匹配	库里没有这个字; context_tall_cell
+2:2:3:10	淶		无匹配	库 unsure(cov=0.983); 上下文 margin 不足(0.29); replace_align
+2:2:3:13	多		无匹配	库里没有这个字; ctx_garble_shape
+2:2:3:14	厚		无匹配	库里没有这个字; context_tall_cell
+2:2:9:19	目		无匹配	库 unsure(cov=0.957); 上下文 margin 不足(0.51); near_form; replace_align; group_flow_abstain
+2:3:1:4	政		无匹配	库 unsure(cov=0.962); 上下文 margin 不足(0.17); replace_align
+2:3:1:7	已		无匹配	group_flow_abstain
+2:3:9:1	燃		无匹配	库 unsure(cov=0.877); ctx_garble_shape
+2:3:9:2	醜		无匹配	库 unsure(cov=0.857); ctx_garble_shape
+2:3:9:3	院		无匹配	库里没有这个字; ctx_garble_shape
+2:3:9:4	斷		无匹配	库里没有这个字; ctx_garble_shape
+2:3:9:6	謀		无匹配	库 unsure(cov=0.856); ctx_garble_shape
+2:3:9:7	憶		无匹配	库 unsure(cov=0.878); 上下文 margin 不足(0.40)
+2:3:9:9	陬		无匹配	库 unsure(cov=0.870); 上下文 margin 不足(0.29)
+2:3:9:10	隔		无匹配	库里没有这个字; ctx_garble_shape
+2:3:9:12	開		无匹配	库里没有这个字; ctx_garble_shape
+2:3:9:13	臨		无匹配	库里没有这个字; ctx_garble_shape
+2:3:9:14	協		无匹配	库 unsure(cov=0.857); ctx_garble_shape
+2:3:9:16	肥		无匹配	库 unsure(cov=0.867); 上下文 margin 不足(0.20)
+2:3:9:17	辭		无匹配	库 unsure(cov=0.892); 上下文 margin 不足(0.38)
+2:3:9:18	臨		无匹配	库 unsure(cov=0.885); ctx_garble_shape
+2:3:9:19	則		无匹配	库 unsure(cov=0.903); 上下文 margin 不足(0.61)
+2:3:9:20	匣		无匹配	库 unsure(cov=0.887); 上下文 margin 不足(0.11)
+2:4:3:4	宐	宜	唯一	库 unsure(cov=0.979); replace_align; context_vs_ref
+2:4:3:10	間	間	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.01); near_form; replace_align; group_flow_abstain
+2:4:9:17	璿	璇	唯一	库 unsure(cov=0.912); 上下文 margin 不足(0.09); replace_align
+2:5:1:4	黎		无匹配	库 unsure(cov=0.879); 上下文 margin 不足(0.01); replace_align
+2:5:1:14	輿		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:5:1:15	河		无匹配	库 unsure(cov=0.856); 上下文 margin 不足(0.30); replace_align
+2:5:6:7	已	已	唯一	group_flow_abstain
+2:5:7:3	妥	妥	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.02); replace_align
+2:5:9:1	㦧		无匹配	库 unsure(cov=0.855); ctx_garble_shape
+2:5:9:2	虵		无匹配	库 unsure(cov=0.897); 上下文 margin 不足(0.28)
+2:5:9:3	幹		无匹配	库 unsure(cov=0.858); ctx_garble_shape
+2:5:9:4	怦		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:5	離		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:6	愔		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:7	闕		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:8	懌		无匹配	库 unsure(cov=0.903); 上下文 margin 不足(0.22)
+2:5:9:9	團		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:10	惟		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:11	開		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:12	恤		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:14	愔		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:15	博		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:17	開		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:18	釀		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:19	惲		无匹配	库里没有这个字; ctx_garble_shape
+2:5:9:20	鹽		无匹配	库里没有这个字; ctx_garble_shape
+2:7:1:20	訛	訛	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.02); replace_align
+2:7:3:17	已	巳	唯一	group_flow_abstain
+2:7:9:2	雲	其	唯一	库里没有这个字; replace_align; context_vs_ref
+2:7:9:8	問	相	唯一	库 unsure(cov=0.914); 上下文 margin 不足(0.04); near_form; replace_align
+2:7:9:20	南		无匹配	库 unsure(cov=0.885); ctx_garble_shape
+2:8:1:1	桐		无匹配	库 unsure(cov=0.854); ctx_garble_shape
+2:8:1:2	刷		无匹配	库 unsure(cov=0.878); 上下文 margin 不足(0.50)
+2:8:1:4	祠		无匹配	库 unsure(cov=0.896); 上下文 margin 不足(0.19); replace_align
+2:8:1:14	外	外	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.09); replace_align
+2:8:3:12	已	巳	唯一	group_flow_abstain
+2:8:5:16	已	巳	唯一	group_flow_abstain
+2:8:7:17	匣		无匹配	库 unsure(cov=0.921); 上下文 margin 不足(0.08)
+2:8:7:18	半		无匹配	库 unsure(cov=0.918); 上下文 margin 不足(0.56)
+2:9:6:10	曰	日	唯一	库 unsure(cov=0.982); 上下文 margin 不足(0.33); near_form; replace_align; iron_vs_ref; group_flow_joint
+2:9:7:10	附	附	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.02); replace_align
+2:9:7:17	處	處	唯一	库 unsure(cov=0.985); 上下文 margin 不足(0.52); replace_align
+2:9:9:5	疎		无匹配	库 unsure(cov=0.891); 上下文 margin 不足(0.12); replace_align
+2:9:9:6	沈		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:9:9:9	悌		无匹配	库里没有这个字; ctx_garble_shape
+2:9:9:10	陋		无匹配	库里没有这个字; ctx_garble_shape
+2:9:9:11	悚		无匹配	库里没有这个字; ctx_garble_shape
+2:9:9:12	闍		无匹配	库里没有这个字; ctx_garble_shape
+2:9:9:13	阻		无匹配	库里没有这个字; ctx_garble_shape
+2:9:9:14	悚		无匹配	库 unsure(cov=0.899); ctx_garble_shape
+2:9:9:15	間		无匹配	库 unsure(cov=0.852); near_form; ctx_garble_shape
+2:9:9:16	困		无匹配	库 unsure(cov=0.900); ctx_garble_shape
+2:9:9:17	陵		无匹配	库 unsure(cov=0.886); ctx_garble_shape
+2:9:9:19	間		无匹配	库里没有这个字; near_form; ctx_garble_shape
+2:9:9:20	隆		无匹配	库里没有这个字; ctx_garble_shape
+2:10:1:11	蓍		无匹配	库 unsure(cov=0.945); 上下文 margin 不足(0.21); replace_align
+2:10:2:2	蓍	蓍	唯一	库 unsure(cov=0.941); 上下文 margin 不足(0.00); replace_align
+2:10:2:7	圓	圓	唯一	库 unsure(cov=0.985); 上下文 margin 不足(0.20); near_form; replace_align
+2:10:2:19	已	巳	唯一	group_flow_abstain
+2:10:7:1	連	運	唯一	库 unsure(cov=0.922); 上下文 margin 不足(0.01); replace_align; group_flow_abstain
+2:11:3:13	羣	羣	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.16); replace_align
+2:11:4:5	傑	慘	唯一	库 unsure(cov=0.917); 上下文 margin 不足(0.21); replace_align
+2:11:5:16	雄	雄	唯一	库 unsure(cov=0.993); replace_align; context_vs_ref
+2:11:6:6	子	子	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.00); group_flow_abstain
+2:11:8:3	陽	暢	唯一	库 unsure(cov=0.943); 上下文 margin 不足(0.00); replace_align
+2:11:9:1	僭		无匹配	库 unsure(cov=0.971); 上下文 margin 不足(0.07); replace_align
+2:11:9:4	遣	逭	唯一	库 unsure(cov=0.941); 上下文 margin 不足(0.00); replace_align; group_flow_abstain
+2:12:3:8	異	異	唯一	护栏:never_match; 库 unsure(cov=0.998); context_lib_dissent
+2:12:3:14	目	目	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.13); group_flow_abstain
+2:12:5:15	曰	曰	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.46); near_form; replace_align; iron_vs_ref; group_flow_abstain
+2:12:7:12	固		无匹配	库 unsure(cov=0.937); 上下文 margin 不足(0.04); replace_align
+2:12:7:14	闢		无匹配	库 unsure(cov=0.950); 上下文 margin 不足(0.00); replace_align; iron_vs_ref
+2:12:8:19	募	寡	唯一	库 unsure(cov=0.935); 上下文 margin 不足(0.14); replace_align
+2:13:1:4	鑑		无匹配	库 unsure(cov=0.892); 上下文 margin 不足(0.01); replace_align
+2:13:1:7	妻		无匹配	库 unsure(cov=0.987); 上下文 margin 不足(0.02); replace_align
+2:13:1:8	凉		无匹配	库 unsure(cov=0.962); 上下文 margin 不足(0.01); replace_align
+2:13:2:11	著		无匹配	库 unsure(cov=0.950); 上下文 margin 不足(0.00); replace_align
+2:13:3:3	閏	閨	唯一	库 unsure(cov=0.960); 上下文 margin 不足(0.46); replace_align; iron_vs_ref; group_flow_abstain
+2:13:5:7	已	已	唯一	group_flow_abstain
+2:13:5:12	訏	訐	唯一	库 unsure(cov=0.961); 上下文 margin 不足(0.06); replace_align
+2:13:5:17	談	諛	唯一	库 unsure(cov=0.947); 上下文 margin 不足(0.19); replace_align
+2:13:6:2	謔	謔	唯一	库 unsure(cov=0.992); 上下文 margin 不足(0.62); replace_align; iron_vs_ref
+2:13:9:8	靈	靈	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.14); replace_align
+2:14:3:3	衍	衍	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.01); replace_align
+2:14:3:14	尢	尤	唯一	库 unsure(cov=0.950); replace_align; context_vs_ref
+2:14:4:1	敏		无匹配	库 unsure(cov=0.957); 上下文 margin 不足(0.01); replace_align
+2:14:4:2	束		无匹配	库 unsure(cov=0.993); 上下文 margin 不足(0.00); replace_align; iron_vs_ref
+2:14:5:1	畢	事	唯一	库 unsure(cov=0.980); 上下文 margin 不足(0.01); replace_align
+2:14:8:7	已	巳	唯一	group_flow_abstain
+2:15:5:8	廐	廄	唯一	库 unsure(cov=0.975); 上下文 margin 不足(0.04); replace_align
+2:15:6:11	縱	縱	唯一	库 unsure(cov=0.963); 上下文 margin 不足(0.19); replace_align
+2:15:9:11	末	永	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.03); near_form; replace_align
+2:16:1:1	酬	疏	唯一	库 unsure(cov=0.873); 上下文 margin 不足(0.00)
+2:16:3:11	周	周	唯一	库 same 但准入被拦(cov=0.997, wmax=6.4); near_form
+2:16:7:11	違	違	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.04); replace_align; group_flow_abstain
+2:17:1:2	廐	廄	唯一	库 unsure(cov=0.970); 上下文 margin 不足(0.01); replace_align
+2:17:1:12	廐	廄	唯一	库 unsure(cov=0.960); 上下文 margin 不足(0.03); replace_align
+2:17:2:1	廐	廄	唯一	库 unsure(cov=0.965); 上下文 margin 不足(0.01); replace_align
+2:17:2:14	廐	廄	唯一	库 unsure(cov=0.967); 上下文 margin 不足(0.10); replace_align
+2:17:3:16	興	興	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.24); replace_align
+2:17:4:20	覽	賊	唯一	库 unsure(cov=0.900); 上下文 margin 不足(0.22); replace_align
+2:17:9:5	亾	亡	唯一	库 unsure(cov=0.974); 上下文 margin 不足(0.36); replace_align
+2:17:9:20	亾	亡	唯一	库 unsure(cov=0.966); context_page_end
+2:18:1:1	迄		无匹配	库 unsure(cov=0.989); 上下文 margin 不足(0.01)
+2:18:1:2	唐		无匹配	库 unsure(cov=0.989); 上下文 margin 不足(0.01)
+2:18:1:15	悝		无匹配	库 unsure(cov=0.995); replace_align; context_vs_ref; iron_vs_ref
+2:18:1:16	法		无匹配	库 unsure(cov=0.990); replace_align; context_vs_ref
+2:18:2:19	詔	詔	唯一	库 unsure(cov=0.987); 上下文 margin 不足(0.15)
+2:18:3:19	脩	修	唯一	库 same 但准入被拦(cov=0.996, wmax=7.5); replace_align
+2:18:4:8	區		无匹配	库 unsure(cov=0.862); 上下文 margin 不足(0.08)
+2:18:4:9	圓		无匹配	库 unsure(cov=0.929); 上下文 margin 不足(0.05); near_form
+2:19:3:4	尢	尤	唯一	库 unsure(cov=0.964); 上下文 margin 不足(0.00); replace_align
+2:19:4:20	孤	泒	唯一	库 unsure(cov=0.943); 上下文 margin 不足(0.05); replace_align
+2:19:8:10	玄	玄	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.11); replace_align
+2:19:9:1	匪		无匹配	库 unsure(cov=0.883); ctx_garble_shape
+2:19:9:2	誠		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:3	存		无匹配	库 unsure(cov=0.869); ctx_garble_shape
+2:19:9:4	賦		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:5	略		无匹配	库 unsure(cov=0.869); ctx_garble_shape
+2:19:9:6	臨		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:9	誤		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:10	贈		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:11	憫		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:12	悰		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:13	悴		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:14	慄		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:15	皓		无匹配	库 unsure(cov=0.894); 上下文 margin 不足(0.10)
+2:19:9:16	臨		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:17	關		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:18	隣		无匹配	库里没有这个字; ctx_garble_shape
+2:19:9:20	匪		无匹配	库里没有这个字; ctx_garble_shape
+2:20:1:1	瀏		无匹配	库 unsure(cov=0.882); ctx_garble_shape
+2:20:1:2	闃		无匹配	库里没有这个字; ctx_garble_shape
+2:20:1:3	期		无匹配	库里没有这个字; ctx_garble_shape
+2:20:1:5	類		无匹配	库 unsure(cov=0.880); 上下文 margin 不足(0.67)
+2:20:1:6	嗣		无匹配	库 unsure(cov=0.878); 上下文 margin 不足(0.47); near_form
+2:20:1:11	則		无匹配	库 unsure(cov=0.857); ctx_garble_shape
+2:20:1:12	剡		无匹配	库 unsure(cov=0.898); ctx_garble_shape
+2:20:1:13	刳		无匹配	库里没有这个字; ctx_garble_shape
+2:20:1:14	荆		无匹配	库 unsure(cov=0.908); 上下文 margin 不足(0.57)
+2:20:1:15	創		无匹配	库 unsure(cov=0.888); 上下文 margin 不足(0.06)
+2:20:1:16	則		无匹配	库 unsure(cov=0.867); ctx_garble_shape
+2:20:1:17	紃		无匹配	库里没有这个字; ctx_garble_shape
+2:20:1:19	釗		无匹配	库 unsure(cov=0.864); ctx_garble_shape
+2:20:6:8	目		无匹配	库 unsure(cov=0.970); 上下文 margin 不足(0.00); near_form; replace_align; group_flow_abstain
+2:21:3:13	饌	饌	唯一	库 unsure(cov=0.962); 上下文 margin 不足(0.03); replace_align
+2:21:6:7	已	巳	唯一	group_flow_abstain
+2:21:9:8	藁	藁	唯一	库 unsure(cov=0.992); 上下文 margin 不足(0.59); replace_align; iron_vs_ref
+2:22:1:20	粹	粹	唯一	库 unsure(cov=0.956); 上下文 margin 不足(0.13); replace_align
+2:22:3:2	没	沒	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.01); replace_align; iron_vs_ref
+2:22:4:19	刊	刊	唯一	库 unsure(cov=0.945); 上下文 margin 不足(0.12); replace_align
+2:22:5:6	邵	邵	唯一	库 unsure(cov=0.978); 上下文 margin 不足(0.06); replace_align
+2:22:6:1	壞	壤	唯一	库 unsure(cov=0.979); 上下文 margin 不足(0.01); replace_align; iron_vs_ref
+2:22:6:8	曲		无匹配	库 unsure(cov=0.992); 上下文 margin 不足(0.01); replace_align
+2:22:6:17	酌		无匹配	库 unsure(cov=0.947); 上下文 margin 不足(0.23)
+2:22:6:18	酌		无匹配	库 unsure(cov=0.951); 上下文 margin 不足(0.07)
+2:22:7:8	齔	齔	唯一	库 unsure(cov=0.929); 上下文 margin 不足(0.18); replace_align
+2:22:8:1	司	可	唯一	库 unsure(cov=0.897); replace_align; context_vs_ref
+2:23:1:1	歙	歙	唯一	库 unsure(cov=0.984); 上下文 margin 不足(0.01)
+2:23:1:12	出		无匹配	库 unsure(cov=0.963); 上下文 margin 不足(0.27); replace_align; group_flow_abstain
+2:23:2:3	鬲	鬲	唯一	库 unsure(cov=0.992); 上下文 margin 不足(0.01); replace_align
+2:23:2:7	禮	禧	唯一	库 unsure(cov=0.929); 上下文 margin 不足(0.28); replace_align
+2:23:4:17	讜	讜	唯一	库 unsure(cov=0.961); 上下文 margin 不足(0.58); replace_align
+2:23:7:3	予	予	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.01); replace_align; group_flow_abstain
+2:23:8:14	聞	聞	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.10); replace_align
+2:23:9:20	綽		无匹配	库 unsure(cov=0.898); 上下文 margin 不足(0.56)
+2:25:4:8	敭	揚	唯一	库 unsure(cov=0.964); 上下文 margin 不足(0.02); replace_align
+2:25:4:20	闊	闈	唯一	库 unsure(cov=0.953); replace_align; context_vs_ref
+2:25:5:10	靳	蘄	唯一	库 unsure(cov=0.974); 上下文 margin 不足(0.34); replace_align
+2:25:8:3	己	巳	唯一	group_flow_abstain
+2:25:9:19	岷		无匹配	库 unsure(cov=0.938); 上下文 margin 不足(0.27); replace_align
+2:26:3:2	悉	悉	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.01); replace_align
+2:26:3:7	禾	禾	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.20); near_form; replace_align
+2:26:3:11	禾	禾	唯一	护栏:never_match; 库 unsure(cov=0.997); 上下文 margin 不足(0.28); near_form
+2:26:4:10	禾	禾	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.19); near_form; replace_align
+2:26:5:8	茅	茅	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.02); replace_align
+2:26:5:18	蕐	華	唯一	库 unsure(cov=0.986); 上下文 margin 不足(0.29); replace_align; iron_vs_ref
+2:26:6:6	標	軟	唯一	库 unsure(cov=0.894); 上下文 margin 不足(0.00); replace_align
+2:26:6:13	夷		无匹配	库 unsure(cov=0.963); 上下文 margin 不足(0.13); replace_align
+2:26:7:1	蕐		无匹配	库 unsure(cov=0.990); 上下文 margin 不足(0.00); replace_align; iron_vs_ref
+2:26:8:7	蕐	華	唯一	库 unsure(cov=0.984); 上下文 margin 不足(0.24); replace_align; iron_vs_ref
+2:27:1:6	曰	曰	唯一	group_flow_disagree
+2:27:7:2	目	目	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.02); near_form; group_flow_abstain
+2:27:7:13	謠	謠	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.01); replace_align
+2:27:8:4	羅	羅	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.01); replace_align
+2:27:8:5	含	含	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.01); replace_align
+2:27:8:15	閩	閨	唯一	库 unsure(cov=0.953); 上下文 margin 不足(0.50); replace_align
+2:27:9:3	庄	莊	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.01); replace_align
+2:28:2:6	講	構	唯一	库 unsure(cov=0.968); 上下文 margin 不足(0.09); replace_align
+2:28:2:12	顏	顏	唯一	库 unsure(cov=0.954); 上下文 margin 不足(0.02); replace_align
+2:28:5:14	清	清	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.27); group_flow_abstain
+2:29:2:2	戍	戍	唯一	group_flow_disagree
+2:29:3:8	繭	繭	唯一	库 unsure(cov=0.943); 上下文 margin 不足(0.61); replace_align
+2:29:4:1	頒	顏	唯一	库 unsure(cov=0.951); 上下文 margin 不足(0.00); replace_align
+2:29:9:11	隋		无匹配	库里没有这个字; ctx_garble_shape
+2:29:9:12	隮		无匹配	库 unsure(cov=0.902); 上下文 margin 不足(0.05)
+2:29:9:13	惱		无匹配	库里没有这个字; ctx_garble_shape
+2:29:9:14	恤		无匹配	库 unsure(cov=0.851); ctx_garble_shape
+2:29:9:16	擯		无匹配	库 unsure(cov=0.943); 上下文 margin 不足(0.08)
+2:29:9:19	惜		无匹配	库里没有这个字; ctx_garble_shape
+2:29:9:20	陸		无匹配	库 unsure(cov=0.852); 上下文 margin 不足(0.37)
+2:29:9:18a	帛		无匹配	库 unsure(cov=0.872); 上下文 margin 不足(0.04)
+2:30:3:15	蟄	蟄	唯一	库 unsure(cov=0.988); replace_align; context_vs_ref
+2:30:4:18	固		无匹配	库 unsure(cov=0.928); 上下文 margin 不足(0.28); near_form; replace_align
+2:30:5:12	韜	韜	唯一	库 unsure(cov=0.982); 上下文 margin 不足(0.15); replace_align
+2:30:9:1	卿		无匹配	库 unsure(cov=0.869); 上下文 margin 不足(0.00); replace_align; group_flow_abstain
+2:31:2:3	苑	宛	唯一	库 unsure(cov=0.937); 上下文 margin 不足(0.12); replace_align
+2:31:2:20	膽		无匹配	库 unsure(cov=0.946); 上下文 margin 不足(0.07)
+2:31:4:20	曰		无匹配	库 unsure(cov=0.978); 上下文 margin 不足(0.49); near_form; replace_align; iron_vs_ref; group_flow_joint
+2:31:8:5	己		无匹配	护栏:never_match; 库 unsure(cov=0.997); 上下文 margin 不足(0.34); near_form; group_flow_abstain
+2:34:1:1	馴		无匹配	库 unsure(cov=0.883); 上下文 margin 不足(0.00)
+2:34:1:2	劇		无匹配	库 unsure(cov=0.883); 上下文 margin 不足(0.00)
+2:34:1:3	剛		无匹配	库 unsure(cov=0.925); 上下文 margin 不足(0.04)
+2:34:1:5	劉		无匹配	库 unsure(cov=0.872); 上下文 margin 不足(0.10)
+2:34:1:6	回		无匹配	库 unsure(cov=0.851); ctx_garble_shape
+2:34:1:15	喻		无匹配	库里没有这个字; ctx_garble_shape
+2:34:1:17	割		无匹配	库里没有这个字; ctx_garble_shape
+2:34:1:18	劉		无匹配	库 unsure(cov=0.886); 上下文 margin 不足(0.60)
+2:34:1:19	刻		无匹配	库里没有这个字; ctx_garble_shape
+2:34:1:20	附		无匹配	库 unsure(cov=0.915); 上下文 margin 不足(0.13)
+2:35:1:2	漠		无匹配	库 unsure(cov=0.969); 上下文 margin 不足(0.00)
+2:35:1:7	行	行	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.31)
+2:35:1:9	事	事	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.31)
+2:35:1:10	物	物	唯一	库 unsure(cov=0.992); 上下文 margin 不足(0.34)
+2:35:1:15	體		无匹配	库 unsure(cov=0.990); 上下文 margin 不足(0.42)
+2:35:1:17	脉	脈	唯一	库 unsure(cov=0.985); 上下文 margin 不足(0.30)
+2:35:2:1	榦	幹	唯一	库 unsure(cov=0.986); 上下文 margin 不足(0.00)
+2:35:3:10	統	統	唯一	库 unsure(cov=0.976); 上下文 margin 不足(0.57)
+2:35:3:20	乾		无匹配	库 unsure(cov=0.946); 上下文 margin 不足(0.04)
+2:35:4:1	免		无匹配	库 unsure(cov=0.920); 上下文 margin 不足(0.00)
+2:35:4:7	太		多处	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.05); near_form; group_flow_abstain
+2:35:4:10	象	象	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.26); near_form; group_flow_abstain
+2:35:4:11	也	也	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.32)
+2:35:4:12	離	離	唯一	库 unsure(cov=0.985); 上下文 margin 不足(0.22)
+2:35:4:13	震	震	唯一	库 unsure(cov=0.982); 上下文 margin 不足(0.06)
+2:35:4:16	同	同	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.23)
+2:35:4:20	陰		多处	库 unsure(cov=0.996); 上下文 margin 不足(0.55); group_flow_abstain
+2:35:5:2	象		无匹配	库 unsure(cov=0.992); 上下文 margin 不足(0.02); near_form; group_flow_abstain
+2:35:5:3	也		无匹配	库 unsure(cov=0.983); 上下文 margin 不足(0.01)
+2:35:5:5	次	坎	唯一	库 unsure(cov=0.963); 上下文 margin 不足(0.00)
+2:35:5:14	象	象	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.55); near_form; group_flow_abstain
+2:35:5:20	同	同	唯一	库 same 但准入被拦(cov=0.998, wmax=7.7); near_form
+2:35:6:3	太		多处	护栏:never_match; 库 unsure(cov=0.999); 上下文 margin 不足(0.09); near_form; group_flow_abstain
+2:35:6:6	象	象	唯一	库 unsure(cov=0.981); 上下文 margin 不足(0.34); near_form; group_flow_abstain
+2:35:6:10	四	四	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.02); near_form
+2:35:6:11	象	象	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.31); near_form; group_flow_abstain
+2:35:6:14	太	太	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.24); near_form; group_flow_abstain
+2:35:6:15	陽	陽	唯一	库 unsure(cov=0.992); 上下文 margin 不足(0.06)
+2:35:6:16	少	少	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.33); solo_ctx_veto
+2:35:6:17	陰	陰	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.04); group_flow_abstain
+2:35:6:19	生	生	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.26)
+2:35:7:2	儀	儀	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.03)
+2:35:7:6	太	太	唯一	护栏:never_match; 库 unsure(cov=0.997); 上下文 margin 不足(0.28); near_form; group_flow_abstain
+2:35:7:8	同	同	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.00); near_form
+2:35:7:12	儀	儀	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.28)
+2:35:7:13	也	也	唯一	库 unsure(cov=0.996); 上下文 margin 不足(0.17)
+2:35:7:14	八	八	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.64); near_form; group_flow_weak
+2:35:7:16	四	四	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.18)
+2:35:7:17	象	象	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.05); near_form; group_flow_abstain
+2:35:7:19	有	有	唯一	库 unsure(cov=0.986); 上下文 margin 不足(0.65)
+2:35:7:20	統	統	唯一	库 unsure(cov=0.963); 上下文 margin 不足(0.03)
+2:35:8:1	會	會	唯一	库 unsure(cov=0.988); 上下文 margin 不足(0.21); near_form; group_flow_abstain
+2:35:8:2	既	既	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.21); group_flow_abstain
+2:35:8:3	如	如	唯一	库 unsure(cov=0.987); 上下文 margin 不足(0.01)
+2:35:8:4	此	此	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.01)
+2:35:8:9	豈	豈	唯一	库 unsure(cov=0.988); 上下文 margin 不足(0.02)
+2:35:8:11	統	統	唯一	库 unsure(cov=0.958); 上下文 margin 不足(0.57)
+2:35:8:15	孔	孔	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.00)
+2:35:8:16	子	子	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.44); group_flow_abstain
+2:35:8:17	指	指	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.16)
+2:35:8:19	統	統	唯一	库 unsure(cov=0.947); 上下文 margin 不足(0.45)
+2:35:9:1	者	者	唯一	库 unsure(cov=0.973); 上下文 margin 不足(0.01)
+2:35:9:2	名	名	唯一	库 unsure(cov=0.983); 上下文 margin 不足(0.02); group_flow_abstain
+2:35:9:3	之	之	唯一	库 unsure(cov=0.978); 上下文 margin 不足(0.06)
+2:35:9:5	太	太	唯一	库 unsure(cov=0.989); 上下文 margin 不足(0.04); near_form; group_flow_abstain
+2:35:9:6	極	極	唯一	库 unsure(cov=0.980); 上下文 margin 不足(0.01)
+2:35:9:7	極	極	唯一	库 unsure(cov=0.979); 上下文 margin 不足(0.01)
+2:35:9:9	屋	屋	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.32)
+2:35:9:11	春	春	唯一	库 unsure(cov=0.961); 上下文 margin 不足(0.26)
+2:35:9:12	棟	棟	唯一	库 unsure(cov=0.983); 上下文 margin 不足(0.39); near_form
+2:35:9:13	中	中	唯一	库 unsure(cov=0.988); 上下文 margin 不足(0.32)
+2:35:9:15	高	高	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.61)
+2:35:9:17	衆	衆	唯一	库 unsure(cov=0.991); 上下文 margin 不足(0.15); near_form
+2:35:9:18	材		无匹配	库 unsure(cov=0.981); 上下文 margin 不足(0.10)
+2:35:9:20	所		无匹配	库 unsure(cov=0.987); 上下文 margin 不足(0.70)
+2:36:1:1	捕	構	唯一	库 unsure(cov=0.913); 上下文 margin 不足(0.00)
+2:36:2:4	己	巳	唯一	护栏:conflict; 库 unsure(cov=0.998); 上下文 margin 不足(0.00); near_form; group_flow_abstain
+2:36:6:20	目	目	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.31); near_form; replace_align; group_flow_abstain
+2:36:8:18	墟	噓	唯一	库 unsure(cov=0.956); 上下文 margin 不足(0.01); replace_align
+2:36:9:13	盧	虗	唯一	库 unsure(cov=0.962); 上下文 margin 不足(0.38); replace_align
+2:37:1:1	才		无匹配	库 unsure(cov=0.896); context_tall_cell
+2:37:1:2	刁		无匹配	库里没有这个字; ctx_garble_shape
+2:37:1:3	才		无匹配	库 unsure(cov=0.936); context_tall_cell
+2:37:1:4	自		无匹配	库里没有这个字; context_tall_cell
+2:37:1:6	夕		无匹配	库 unsure(cov=0.882); ctx_garble_shape
+2:37:1:7	夏		无匹配	库里没有这个字; ctx_garble_shape
+2:37:1:8	蜀		无匹配	库里没有这个字; ctx_garble_shape
+2:37:2:4b	綰		无匹配	库 unsure(cov=0.925); 上下文 margin 不足(0.15); replace_align
+2:37:2:8a	闔		无匹配	库 unsure(cov=0.992); 上下文 margin 不足(0.03); replace_align
+2:38:1:19	百		无匹配	库里没有这个字; ctx_garble_shape
+2:38:1:20	冕		无匹配	库里没有这个字; ctx_garble_shape
+2:38:2:6	遇		无匹配	库 unsure(cov=0.948); 上下文 margin 不足(0.00); near_form; replace_align; group_flow_abstain
+2:38:2:7	糴		无匹配	库 unsure(cov=0.982); 上下文 margin 不足(0.01); replace_align
+2:38:3:7	遇	遏	唯一	库 unsure(cov=0.947); 上下文 margin 不足(0.00); near_form; replace_align; group_flow_abstain
+2:38:3:8	糴		无匹配	库 unsure(cov=0.985); 上下文 margin 不足(0.01); replace_align; iron_vs_ref
+2:38:9:5	戡	戡	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.24); replace_align
+2:39:5:20	俠	狹	唯一	库 unsure(cov=0.966); 上下文 margin 不足(0.55); replace_align
+2:39:6:13	糶		无匹配	库 unsure(cov=0.973); 上下文 margin 不足(0.10); replace_align
+2:39:6:14	價		无匹配	库 unsure(cov=0.989); 上下文 margin 不足(0.01); replace_align
+2:39:7:13	過	遏	唯一	库 unsure(cov=0.944); 上下文 margin 不足(0.10); near_form; replace_align; group_flow_abstain
+2:39:7:14	糴		无匹配	库 unsure(cov=0.979); 上下文 margin 不足(0.26); replace_align
+2:39:9:1	隄		无匹配	库 unsure(cov=0.909); 上下文 margin 不足(0.03)
+2:39:9:2	閉		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:3	隋		无匹配	库 unsure(cov=0.860); 上下文 margin 不足(0.11)
+2:39:9:4	隋		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:6	開		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:7	隴		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:8	因		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:9	悽		无匹配	库 unsure(cov=0.866); ctx_garble_shape
+2:39:9:10	陌		无匹配	库 unsure(cov=0.865); ctx_garble_shape
+2:39:9:11	防		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:13	開		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:14	惶		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:15	隅		无匹配	库 unsure(cov=0.866); ctx_garble_shape
+2:39:9:16	隘		无匹配	库 unsure(cov=0.878); ctx_garble_shape
+2:39:9:17	陌		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:18	懼		无匹配	库 unsure(cov=0.898); ctx_garble_shape
+2:39:9:19	慘		无匹配	库里没有这个字; ctx_garble_shape
+2:39:9:20	匣		无匹配	库 unsure(cov=0.890); 上下文 margin 不足(0.08)
+2:40:1:20	劉		无匹配	库 unsure(cov=0.871); replace_align; context_vs_ref
+2:40:3:13	糶	糶	唯一	库 unsure(cov=0.963); 上下文 margin 不足(0.11); replace_align
+2:40:5:15	遇	遏	唯一	库 unsure(cov=0.960); 上下文 margin 不足(0.24); near_form; replace_align; group_flow_abstain
+2:40:5:16	糴		无匹配	库 unsure(cov=0.987); 上下文 margin 不足(0.07); replace_align
+2:40:9:5	目	日	唯一	库 unsure(cov=0.967); 上下文 margin 不足(0.47); near_form; replace_align; group_flow_abstain
+2:41:1:6	蕐		无匹配	库 unsure(cov=0.992); 上下文 margin 不足(0.00); replace_align; iron_vs_ref
+2:41:2:11	宰		无匹配	库 unsure(cov=0.993); replace_align; context_vs_ref
+2:41:4:6	情	懵	唯一	库 unsure(cov=0.937); 上下文 margin 不足(0.18); replace_align
+2:41:9:6	宐	宜	唯一	库 unsure(cov=0.979); 上下文 margin 不足(0.35); replace_align
+2:42:1:1	員		无匹配	库 unsure(cov=0.923); 上下文 margin 不足(0.00)
+2:42:1:2	義		无匹配	库里没有这个字; ctx_garble_shape
+2:42:1:3	冊		无匹配	库 unsure(cov=0.884); ctx_garble_shape
+2:42:1:4	規		无匹配	库 unsure(cov=0.879); ctx_garble_shape
+2:42:1:8	升		无匹配	库里没有这个字; ctx_garble_shape
+2:42:1:9	具		无匹配	库 unsure(cov=0.870); 上下文 margin 不足(0.07)
+2:42:1:10	塘		无匹配	库 unsure(cov=0.873); 上下文 margin 不足(0.27)
+2:42:1:12	刷		无匹配	库里没有这个字; ctx_garble_shape
+2:42:1:13	祈		无匹配	库里没有这个字; ctx_garble_shape
+2:42:1:14	木		无匹配	库 unsure(cov=0.923); 上下文 margin 不足(0.29)
+2:42:1:15	室		无匹配	库 unsure(cov=0.934); 上下文 margin 不足(0.02)
+2:42:1:16	多		无匹配	库 unsure(cov=0.868); 上下文 margin 不足(0.18)
+2:42:1:17	方		无匹配	库 unsure(cov=0.969); 上下文 margin 不足(0.15)
+2:42:1:20	盈		无匹配	库 unsure(cov=0.893); 上下文 margin 不足(0.53); replace_align
+2:42:2:17	躡	瞬	唯一	库 unsure(cov=0.926); 上下文 margin 不足(0.38); replace_align
+2:42:4:4	宦	宦	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.19); replace_align
+2:42:6:11	宐		无匹配	库 unsure(cov=0.987); 上下文 margin 不足(0.39); replace_align
+2:42:6:17	曰	曰	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.31); near_form; replace_align; iron_vs_ref; group_flow_abstain
+2:42:7:2	宐		无匹配	库 unsure(cov=0.988); 上下文 margin 不足(0.26); replace_align; iron_vs_ref
+2:42:8:14	畢	畢	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.01); replace_align
+2:42:9:2	習	習	唯一	库 unsure(cov=0.997); 上下文 margin 不足(0.02)
+2:44:2:3	千		无匹配	库 unsure(cov=0.925); 上下文 margin 不足(0.01); replace_align
+2:44:2:4	亨		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:44:2:13	子		无匹配	库 unsure(cov=0.859); 上下文 margin 不足(0.68)
+2:44:3:3	才		无匹配	库里没有这个字; ctx_garble_shape
+2:44:3:4	貴		无匹配	库里没有这个字; ctx_garble_shape
+2:44:3:5	晞		无匹配	库 unsure(cov=0.987); 上下文 margin 不足(0.36)
+2:44:3:6	陽		无匹配	库 unsure(cov=0.994); 上下文 margin 不足(0.43)
+2:44:3:8	士		无匹配	护栏:never_match; 库 unsure(cov=0.999); 上下文 margin 不足(0.41); group_flow_ref_missing
+2:44:3:10	淶		无匹配	库 unsure(cov=0.973); 上下文 margin 不足(0.13)
+2:44:3:13	千		无匹配	库 unsure(cov=0.857); context_tall_cell
+2:44:3:14	才		无匹配	库 unsure(cov=0.872); context_tall_cell
+2:45:4:1	曰	日	唯一	库 unsure(cov=0.978); 上下文 margin 不足(0.00); near_form; replace_align; group_flow_joint
+2:46:1:12	闡		无匹配	库 unsure(cov=0.950); 上下文 margin 不足(0.09); replace_align; group_flow_abstain
+2:46:1:20	例	依	唯一	库 unsure(cov=0.898); 上下文 margin 不足(0.60); replace_align
+2:47:9:20	末		无匹配	库 unsure(cov=0.981); 上下文 margin 不足(0.41); near_form
+2:48:1:1	則		无匹配	库 unsure(cov=0.856); 上下文 margin 不足(0.00)
+2:48:1:2	制		无匹配	库 unsure(cov=0.861); ctx_garble_shape
+2:48:1:19	割		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:48:1:20	劉		无匹配	库 unsure(cov=0.873); 上下文 margin 不足(0.11); replace_align
+2:48:3:9	末	永	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.04); near_form; replace_align
+2:48:5:11	膠	涔	唯一	库 unsure(cov=0.885); 上下文 margin 不足(0.00); replace_align
+2:48:8:10	術	衛	唯一	库 unsure(cov=0.972); 上下文 margin 不足(0.06); replace_align
+2:48:9:14	泗	洄	唯一	库 unsure(cov=0.959); 上下文 margin 不足(0.04); replace_align
+2:48:9:20	泗	洄	唯一	库 unsure(cov=0.978); 上下文 margin 不足(0.03)
+2:49:5:13	岡	罔	唯一	库 unsure(cov=0.930); 上下文 margin 不足(0.10); near_form; replace_align
+2:50:4:5	霓	霓	唯一	库 unsure(cov=0.990); replace_align; context_vs_ref
+2:50:4:19	孚	孚	唯一	库 unsure(cov=0.985); 上下文 margin 不足(0.22); replace_align
+2:50:6:19	霓	霓	唯一	库 unsure(cov=0.942); 上下文 margin 不足(0.02); replace_align
+2:50:7:5	霓	霓	唯一	库 unsure(cov=0.983); 上下文 margin 不足(0.01); replace_align
+2:51:5:4	尢	尤	唯一	库 unsure(cov=0.944); 上下文 margin 不足(0.01); replace_align
+2:51:6:16	閭	閭	唯一	库 unsure(cov=0.963); 上下文 margin 不足(0.52); near_form; replace_align; group_flow_abstain
+2:51:8:15	冠	冦	唯一	库 unsure(cov=0.956); 上下文 margin 不足(0.01); replace_align; group_flow_abstain
+2:51:9:1	臣		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:2	協		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:3	慘		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:4	跡		无匹配	库 unsure(cov=0.867); ctx_garble_shape
+2:51:9:5	敶		无匹配	库 unsure(cov=0.877); ctx_garble_shape
+2:51:9:7	忻		无匹配	库 unsure(cov=0.860); ctx_garble_shape
+2:51:9:8	隅		无匹配	库 unsure(cov=0.861); ctx_garble_shape
+2:51:9:9	固		无匹配	库 unsure(cov=0.869); ctx_garble_shape
+2:51:9:10	附		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:11	恤		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:13	愼		无匹配	库 unsure(cov=0.870); 上下文 margin 不足(0.39)
+2:51:9:14	陵		无匹配	库 unsure(cov=0.855); ctx_garble_shape
+2:51:9:15	臥		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:16	陣		无匹配	库 unsure(cov=0.850); ctx_garble_shape
+2:51:9:17	隴		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:18	磯		无匹配	库 unsure(cov=0.869); ctx_garble_shape
+2:51:9:19	闕		无匹配	库里没有这个字; ctx_garble_shape
+2:51:9:20	壘		无匹配	库里没有这个字; ctx_garble_shape
+2:52:1:11	劉		无匹配	库 unsure(cov=0.896); 上下文 margin 不足(0.06); replace_align
+2:52:1:13	國		无匹配	库 unsure(cov=0.861); replace_align; context_vs_ref
+2:52:1:14	刻		无匹配	库 unsure(cov=0.900); 上下文 margin 不足(0.29); replace_align
+2:52:1:17	音		无匹配	库 unsure(cov=0.900); 上下文 margin 不足(0.69); near_form; replace_align
+2:52:4:5	崛	崛	唯一	库 unsure(cov=0.968); 上下文 margin 不足(0.01); replace_align
+2:52:4:6	興	興	唯一	库 unsure(cov=0.975); 上下文 margin 不足(0.04); replace_align
+2:53:6:11	茗	茗	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.13); replace_align
+2:53:8:10	茗		无匹配	库 unsure(cov=0.994); 上下文 margin 不足(0.14); replace_align; iron_vs_ref
+2:53:8:13	丙		无匹配	库 unsure(cov=0.927); 上下文 margin 不足(0.16); near_form; replace_align
+2:53:9:19	茗		无匹配	库 unsure(cov=0.957); 上下文 margin 不足(0.23); replace_align
+2:54:6:11	歙		无匹配	库 unsure(cov=0.983); 上下文 margin 不足(0.05); replace_align
+2:54:6:14	義	穎	唯一	库 unsure(cov=0.892); replace_align; context_vs_ref
+2:54:7:8	毋	母	唯一	库 unsure(cov=0.984); 上下文 margin 不足(0.03); replace_align
+2:55:4:7	孚		无匹配	库 unsure(cov=0.989); 上下文 margin 不足(0.29)
+2:55:4:9	寮		无匹配	库 unsure(cov=0.986); context_lib_dissent
+2:55:4:10	柔	寀	唯一	库 unsure(cov=0.930); 上下文 margin 不足(0.01)
+2:55:9:1	陞		无匹配	库 unsure(cov=0.857); ctx_garble_shape
+2:55:9:2	池		无匹配	库 unsure(cov=0.906); 上下文 margin 不足(0.14)
+2:55:9:3	懼		无匹配	库 unsure(cov=0.885); 上下文 margin 不足(0.15)
+2:55:9:4	院		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:7	悚		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:8	田		无匹配	库 unsure(cov=0.863); ctx_garble_shape
+2:55:9:9	隴		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:10	何		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:16	敞		无匹配	库 unsure(cov=0.854); ctx_garble_shape
+2:55:9:17	幡		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:18	州		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:19	惶		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:20	塋		无匹配	库里没有这个字; ctx_garble_shape
+2:55:9:12b	卜		无匹配	库 unsure(cov=0.951); 上下文 margin 不足(0.54); group_flow_abstain
+2:56:1:1	覩		无匹配	库里没有这个字; ctx_garble_shape
+2:56:1:2	尹		无匹配	库 unsure(cov=0.886); 上下文 margin 不足(0.43)
+2:56:1:3	皇		无匹配	库 unsure(cov=0.926); 上下文 margin 不足(0.03)
+2:56:1:4	日		无匹配	库 unsure(cov=0.921); 上下文 margin 不足(0.15); near_form; group_flow_weak
+2:56:1:5	廿		无匹配	库 unsure(cov=0.893); ctx_garble_shape
+2:56:1:6	叶		无匹配	库 unsure(cov=0.895); 上下文 margin 不足(0.36)
+2:56:1:7	有		无匹配	库 unsure(cov=0.871); ctx_garble_shape
+2:56:1:8	男		无匹配	库 unsure(cov=0.914); 上下文 margin 不足(0.34)
+2:56:1:10	邳		无匹配	库里没有这个字; ctx_garble_shape
+2:56:1:11	冊		无匹配	库 unsure(cov=0.895); near_form; ctx_garble_shape
+2:56:1:12	勇		无匹配	库 unsure(cov=0.925); 上下文 margin 不足(0.41)
+2:56:1:13	嘉		无匹配	库 unsure(cov=0.877); 上下文 margin 不足(0.50)
+2:56:1:15	芝		无匹配	库 unsure(cov=0.858); ctx_garble_shape
+2:56:1:17	存		无匹配	库 unsure(cov=0.893); 上下文 margin 不足(0.13); replace_align
+2:56:1:18	臣		无匹配	库 unsure(cov=0.911); 上下文 margin 不足(0.15); replace_align
+2:56:1:19	尸		无匹配	库 unsure(cov=0.880); 上下文 margin 不足(0.00); replace_align
+2:56:4:3	餞		无匹配	库 unsure(cov=0.980); 上下文 margin 不足(0.00)
+2:56:4:4	叅		无匹配	库 unsure(cov=0.984); 上下文 margin 不足(0.01); group_flow_abstain
+2:56:7:20	鞍	韝	唯一	库 unsure(cov=0.927); 上下文 margin 不足(0.00); replace_align
+2:56:9:9	俊		无匹配	库 unsure(cov=0.947); 上下文 margin 不足(0.03); replace_align
+2:56:9:10	俊		无匹配	库 unsure(cov=0.957); 上下文 margin 不足(0.36); replace_align
+2:57:3:14	吳	耎	唯一	库 unsure(cov=0.935); 上下文 margin 不足(0.20); replace_align
+2:57:4:18	疚		无匹配	库 unsure(cov=0.911); 上下文 margin 不足(0.41); replace_align
+2:58:1:6	曰		无匹配	库 unsure(cov=0.981); 上下文 margin 不足(0.01); near_form; replace_align; iron_vs_ref; group_flow_joint
+2:58:1:19	餞		无匹配	库 unsure(cov=0.941); 上下文 margin 不足(0.16); replace_align
+2:58:8:1	攄	據	唯一	库 unsure(cov=0.958); 上下文 margin 不足(0.01); replace_align
+2:59:1:1	宇		无匹配	库 unsure(cov=0.935); 上下文 margin 不足(0.02)
+2:59:5:18	黟	黟	唯一	库 unsure(cov=0.986); 上下文 margin 不足(0.14); replace_align
+2:59:9:12	黟		无匹配	库 unsure(cov=0.986); 上下文 margin 不足(0.64); replace_align
+2:59:9:14	干	千	唯一	护栏:conflict; 库 unsure(cov=0.999); 上下文 margin 不足(0.24); group_flow_abstain
+2:60:4:13	李	卒	唯一	库 unsure(cov=0.937); 上下文 margin 不足(0.12); replace_align
+2:61:6:8	權	歡	唯一	库 unsure(cov=0.970); 上下文 margin 不足(0.42); replace_align
+2:61:7:16	捕		无匹配	库 unsure(cov=0.926); 上下文 margin 不足(0.24); replace_align
+2:62:1:1	剽	宗	唯一	库 unsure(cov=0.906); 上下文 margin 不足(0.00)
+2:62:4:4	倦		无匹配	库 unsure(cov=0.963); 上下文 margin 不足(0.01)
+2:62:4:7	欲		无匹配	库 unsure(cov=0.991); 上下文 margin 不足(0.07)
+2:62:4:10	於		无匹配	库 unsure(cov=0.983); 上下文 margin 不足(0.49)
+2:62:4:13	往	往	唯一	护栏:never_match; 库 unsure(cov=0.997); 上下文 margin 不足(0.20); group_flow_abstain
+2:62:4:14	往	往	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.18); group_flow_abstain
+2:62:4:17	畧	畧	唯一	库 unsure(cov=0.986); 上下文 margin 不足(0.16)
+2:62:4:18	待	待	唯一	库 unsure(cov=0.981); 上下文 margin 不足(0.10)
+2:62:4:20	然	然	唯一	库 unsure(cov=0.966); 上下文 margin 不足(0.18)
+2:62:5:19	已	巳	唯一	group_flow_abstain
+2:62:8:5	騖	騖	唯一	库 unsure(cov=0.964); replace_align; context_vs_ref
+2:63:2:11	率	卒	唯一	库 unsure(cov=0.942); 上下文 margin 不足(0.04); replace_align
+2:63:9:10	末	永	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.00); near_form; replace_align
+2:64:2:15	已	巳	唯一	group_flow_abstain
+2:64:3:5	已	巳	唯一	group_flow_abstain
+2:64:5:1	藁	葬	唯一	库 unsure(cov=0.906); 上下文 margin 不足(0.01); replace_align
+2:64:8:1	贛	贛	唯一	库 unsure(cov=0.947); 上下文 margin 不足(0.00); replace_align
+2:64:9:2	俊		无匹配	库 unsure(cov=0.957); 上下文 margin 不足(0.01); replace_align
+2:65:2:12	衛	術	唯一	库 unsure(cov=0.974); 上下文 margin 不足(0.51); replace_align; iron_vs_ref
+2:65:3:3	術		无匹配	库 unsure(cov=0.976); 上下文 margin 不足(0.00); replace_align
+2:65:4:7	已		无匹配	group_flow_abstain
+2:65:5:5	盤	籃	唯一	库 unsure(cov=0.912); 上下文 margin 不足(0.07); replace_align
+2:65:5:6	氷		无匹配	库 unsure(cov=0.976); 上下文 margin 不足(0.02); replace_align
+2:65:7:1	歙	歙	唯一	库 unsure(cov=0.992); 上下文 margin 不足(0.01); replace_align
+2:65:9:10	朋	朋	唯一	库 unsure(cov=0.987); 上下文 margin 不足(0.08); replace_align
+2:67:8:18	尢	尤	唯一	库 unsure(cov=0.943); 上下文 margin 不足(0.67); replace_align
+2:68:4:18	開	闈	唯一	库 unsure(cov=0.948); 上下文 margin 不足(0.69); replace_align
+2:68:6:1	繁	絜	唯一	库 unsure(cov=0.932); 上下文 margin 不足(0.00); replace_align
+2:68:9:7	偏	斒	唯一	库 unsure(cov=0.944); 上下文 margin 不足(0.03); replace_align
+2:69:6:9	極	極	唯一	库 unsure(cov=0.990); 上下文 margin 不足(0.34); replace_align
+2:69:6:16	望	望	唯一	库 unsure(cov=0.983); 上下文 margin 不足(0.12)
+2:69:9:1	隋		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:2	陵		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:3	悚		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:4	愧		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:5	隔		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:6	匪		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:7	懦		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:8	雕		无匹配	库 unsure(cov=0.872); ctx_garble_shape
+2:69:9:9	慚		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:10	陪		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:11	隴		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:12	斷		无匹配	库 unsure(cov=0.850); ctx_garble_shape
+2:69:9:13	隴		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:14	陳		无匹配	库 unsure(cov=0.929); 上下文 margin 不足(0.00)
+2:69:9:15	陂		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:16	帥		无匹配	库 unsure(cov=0.862); ctx_garble_shape
+2:69:9:17	洛		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:18	雨		无匹配	库 unsure(cov=0.871); 上下文 margin 不足(0.35)
+2:69:9:19	障		无匹配	库里没有这个字; ctx_garble_shape
+2:69:9:20	匣		无匹配	库 unsure(cov=0.867); ctx_garble_shape
+2:70:1:1	馴		无匹配	库 unsure(cov=0.894); 上下文 margin 不足(0.00)
+2:70:1:2	劇		无匹配	库 unsure(cov=0.913); 上下文 margin 不足(0.00); near_form
+2:70:1:3	郤		无匹配	库 unsure(cov=0.909); 上下文 margin 不足(0.00)
+2:70:1:4	幽		无匹配	库里没有这个字; ctx_garble_shape
+2:70:1:5	劉		无匹配	库 unsure(cov=0.891); 上下文 margin 不足(0.28)
+2:70:1:6	制		无匹配	库 unsure(cov=0.856); ctx_garble_shape
+2:70:1:7	割		无匹配	库 unsure(cov=0.893); ctx_garble_shape
+2:70:1:8	馴		无匹配	库 unsure(cov=0.867); ctx_garble_shape
+2:70:1:9	刳		无匹配	库里没有这个字; ctx_garble_shape
+2:70:1:11	剛		无匹配	库 unsure(cov=0.889); 上下文 margin 不足(0.48)
+2:70:1:12	刪		无匹配	库 unsure(cov=0.866); 上下文 margin 不足(0.22)
+2:70:1:13	馴		无匹配	库 unsure(cov=0.886); 上下文 margin 不足(0.48)
+2:70:1:14	𦨴		无匹配	库 unsure(cov=0.864); 上下文 margin 不足(0.03)
+2:70:1:15	側		无匹配	库 unsure(cov=0.867); 上下文 margin 不足(0.20)
+2:70:1:16	刳		无匹配	库里没有这个字; ctx_garble_shape
+2:70:1:17	竇		无匹配	库 unsure(cov=0.909); 上下文 margin 不足(0.17)
+2:70:1:19	願		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:70:1:20	墨		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:70:4:4	曰		无匹配	库 unsure(cov=0.976); 上下文 margin 不足(0.43); near_form; replace_align; iron_vs_ref; group_flow_joint
+2:70:8:3	尢	尤	唯一	库 unsure(cov=0.961); 上下文 margin 不足(0.00); replace_align
+2:71:4:10	入	人	唯一	库 unsure(cov=0.978); 上下文 margin 不足(0.62); near_form; replace_align; group_flow_abstain
+2:71:5:8	目	目	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.04); near_form; replace_align; group_flow_abstain
+2:71:5:15	同	同	唯一	库 unsure(cov=0.966); 上下文 margin 不足(0.20); near_form; replace_align
+2:71:6:10	翫		无匹配	库 unsure(cov=0.993); 上下文 margin 不足(0.24); replace_align; iron_vs_ref
+2:72:1:7	諗	諗	唯一	库 unsure(cov=0.968); 上下文 margin 不足(0.70); near_form; replace_align
+2:72:1:20	削	習	唯一	库里没有这个字; replace_align; context_vs_ref
+2:72:4:8	目	目	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.53); near_form; replace_align; group_flow_abstain
+2:72:4:20	已	巳	唯一	group_flow_abstain
+2:72:7:4	干	千	唯一	护栏:never_match; 库 unsure(cov=0.998); 上下文 margin 不足(0.00); group_flow_abstain
+2:72:8:18	挹	撾	唯一	库 unsure(cov=0.938); 上下文 margin 不足(0.14); near_form; replace_align
+2:72:9:1	歉		无匹配	库 unsure(cov=0.976); 上下文 margin 不足(0.02); replace_align
+2:73:4:7	彼	彼	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.45); replace_align
+2:73:5:4	曰	日	唯一	库 unsure(cov=0.974); 上下文 margin 不足(0.01); near_form; replace_align; group_flow_joint
+2:73:6:17	尚	尚	唯一	库 unsure(cov=0.995); 上下文 margin 不足(0.02); near_form; replace_align
+2:73:7:17	非	非	唯一	库 unsure(cov=0.992); replace_align; context_vs_ref
+2:74:2:3	達	達	唯一	库 unsure(cov=0.994); 上下文 margin 不足(0.01); replace_align
+2:74:3:2	末		无匹配	护栏:never_match; 库 unsure(cov=0.996); 上下文 margin 不足(0.00); near_form
+2:74:7:10	曰	日	唯一	库 unsure(cov=0.980); 上下文 margin 不足(0.29); near_form; replace_align; iron_vs_ref; group_flow_joint
+2:74:7:18	㤀	忘	唯一	库 unsure(cov=0.983); 上下文 margin 不足(0.05); replace_align
+2:75:1:19	遄	遄	唯一	库 unsure(cov=0.964); 上下文 margin 不足(0.08); near_form; replace_align
+2:75:2:16	躁		无匹配	库 unsure(cov=0.965); 上下文 margin 不足(0.00); replace_align
+2:75:3:15	孰	孰	唯一	库 unsure(cov=0.993); 上下文 margin 不足(0.09); replace_align
+2:76:2:13	懲	懲	唯一	库 unsure(cov=0.980); 上下文 margin 不足(0.12); replace_align
+2:76:6:17	譔	譔	唯一	库 unsure(cov=0.967); 上下文 margin 不足(0.10); replace_align
+2:77:1:6	鏗	鑑	唯一	库 unsure(cov=0.943); 上下文 margin 不足(0.28); replace_align
+2:77:2:13	翫	翫	唯一	库 unsure(cov=0.980); 上下文 margin 不足(0.19); replace_align
+2:77:3:4	夫	夫	唯一	库 unsure(cov=0.969); 上下文 margin 不足(0.60); near_form; replace_align
+2:77:5:6	褧		无匹配	库 unsure(cov=0.982); 上下文 margin 不足(0.01); replace_align
+2:77:5:13a	戴		无匹配	库 unsure(cov=0.987); 上下文 margin 不足(0.02); replace_align
+2:77:5:13b	鮑		无匹配	库 unsure(cov=0.984); 上下文 margin 不足(0.49)
+2:77:5:14b	向		无匹配	库 unsure(cov=0.939); 上下文 margin 不足(0.07)
+2:77:5:15b	褧		无匹配	库 unsure(cov=0.952); 上下文 margin 不足(0.09)
+2:77:5:17a	鄭		无匹配	库 unsure(cov=0.977); 上下文 margin 不足(0.63)
+2:77:5:18a	伯		无匹配	库 unsure(cov=0.973); 上下文 margin 不足(0.04)
+2:77:5:19a	原		无匹配	库 unsure(cov=0.960); 上下文 margin 不足(0.67)
+2:77:9:1	悅		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:77:9:2	慚		无匹配	库里没有这个字; replace_align; context_vs_ref
+2:77:9:5	惲		无匹配	库 unsure(cov=0.859); ctx_garble_shape
+2:77:9:6	隋		无匹配	库 unsure(cov=0.879); ctx_garble_shape
+2:77:9:7	隅		无匹配	库 unsure(cov=0.884); 上下文 margin 不足(0.50)
+2:77:9:8	隅		无匹配	库 unsure(cov=0.887); ctx_garble_shape
+2:77:9:9	幟		无匹配	库里没有这个字; ctx_garble_shape
+2:77:9:10	師		无匹配	库 unsure(cov=0.889); 上下文 margin 不足(0.52); near_form
+2:77:9:11	泣		无匹配	库 unsure(cov=0.860); ctx_garble_shape
+2:77:9:13	隄		无匹配	库里没有这个字; ctx_garble_shape
+2:77:9:14	幟		无匹配	库里没有这个字; ctx_garble_shape
+2:77:9:15	博		无匹配	库里没有这个字; ctx_garble_shape
+2:77:9:16	陽		无匹配	库 unsure(cov=0.916); 上下文 margin 不足(0.38)
+2:77:9:17	虵		无匹配	库 unsure(cov=0.934); 上下文 margin 不足(0.08)
+2:77:9:18	怡		无匹配	库里没有这个字; ctx_garble_shape
+2:77:9:19	惜		无匹配	库 unsure(cov=0.859); ctx_garble_shape
+2:77:9:20	監		无匹配	库里没有这个字; ctx_garble_shape
+2:78:4:9	褧	褧	唯一	库 unsure(cov=0.986); replace_align; context_vs_ref; iron_vs_ref
+2:79:3:19	鄒	芻	唯一	库 unsure(cov=0.886); 上下文 margin 不足(0.00); replace_align
+2:79:4:12	𨽾	隸	唯一	库 unsure(cov=0.967); 上下文 margin 不足(0.24); replace_align
+2:79:5:12	耄	耄	唯一	库 unsure(cov=0.955); 上下文 margin 不足(0.51); replace_align
+2:79:8:3	七	士	唯一	库 unsure(cov=0.986); 上下文 margin 不足(0.00); near_form; replace_align
+2:79:8:11	褧	褧	唯一	库 unsure(cov=0.964); 上下文 margin 不足(0.07); replace_align
+2:79:9:7	逮	違	唯一	库 unsure(cov=0.926); 上下文 margin 不足(0.27); near_form; replace_align

@@ -29,9 +29,16 @@ steps:
     checkup: {status: done, on: 2026-11-26, doc: "https://claude.ai/artifact/8eqnkERKEDrUEZ6kJUuQgD", note: "目标人审率 0.2%（Sheldon 11-26 定）；借库待 1c 首批人审后实测"}
 
 dashboard:
-  as_of: 2026-12-04
+  as_of: 2026-12-11
   steps: [done, part, part, part, done, doing, todo, doing]   # 跑完pipeline、切分、字形库(v0.1前少见字)、形近字、出v0.1(含文意)、迭代、字形库自检、参校本对比
-  notes: ["第1册全跑，02–05暂停", "cv 升 v0.10.27，69页重切，seg check 问题列 21→17；CV2 判大半误报；p104 黑印待走印章框设置、序页小字待CV2重给坐标、列尾版框6列待cv修好后重切", "3c 已开；lib_missing 3格", "曰42格、己已9格AI自判；near_shape等旧值保持", "文本 0.1.4 已上站（v0.1 已发布，暂未动）", "待审 243→约178；三家两家一致放行已落65格；剩余人审放网站上审", "", "新参校本(SimpleLits全文)三家两家一致法在用；参校本另有线程在找"]
-  now: "等 cv 修补丁后再重切；其间压待审（异体取舍格等用户定口径），剩余人审上网站"
-  next: "p104 走印章框设置；序页小字等 CV2 坐标；列尾版框6列等 cv；重切后重量 pending-stats；对位侧16列"
-  block: "cv 补丁（列尾版框6列、序页小字坐标）"
+  notes: ["第1册全跑，02–05暂停", "gate 984列全过；seg check 21列待看(列尾版框5、真切分3，其余对位侧)；p113 已重切", "3c 已开；lib_missing 3格", "曰42格、己已9格AI自判；near_shape等旧值保持", "文本 0.1.4 已上站", "待审 243→约178；三家两家一致放行已落65格", "", "新参校本(SimpleLits全文)三家两家一致法在用"]
+  now: "待审已换 cv0.10.34 新算法结果（12-07 标 main，网站 201）；压 replace_align 约 95 格与原因空 47 格；异体格按图照录（12-04 定）"
+  next: "对位侧16列；列尾版框5列交CV2；换单后重量 pending-stats；等 cv 补丁后再看钉版"
+  block: ""
+
+step3_2026_12_11:
+  3b: {status: done, punct: "0.1.0（2858 条，推 book-text dev）", sample: "200 处错 1，0.5%"}
+  3c: {status: done, entity: "0.1.0（424 条：挂 159／歧义 74／待建 191，推 dev）", sample: "104 条无错（文字层面）"}
+  3a: {status: partial, note: "文意可判 24 格两路盲判，放行 4 格，待审 201→197；其余留网站待审", batch: "llm-ctx-20261211-zfl-3a"}
+  record: 经验/实验记录/2026-12-11-3a3b3c-文意标点专名/
+  waiting_on: "book-text dev→main 每日合并后网站才见标点；专名 191 待建与 74 歧义待实体项目/人审"

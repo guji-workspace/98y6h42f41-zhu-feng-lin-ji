@@ -1,0 +1,163 @@
+列	类	处置	结构分	装饰分	各项	例格
+4:6:1	结构	cv丢笔	31	1	"{""Fend"": 1, ""ERASE"": 1, ""ALIGN_PAGE"": 1, ""A6"": 8, ""A9"": 6}"	清界行抹笔 bbox [90, 1297, 105, 1333] 20Fend 对位串错(pair,page) nnnNnnnnnnnnnnnnnNn 2A6 3A9 4A6 6A9 8A6 9A6 10A9 11A6 13A6 14A6 15A9
+4:59:1	结构	cv丢笔	24	12	"{""Lv"": 8, ""FOR"": 3, ""Fend"": 1, ""DROP"": 3, ""ALIGN"": 1, ""A9"": 3, ""A6"": 3}"	对位串错(pair) nnnNnnnNnNNNNNNNNNnn 15字框外丢墨 墨 8767px bbox [151, 1389, 177, 1852] 10字框外丢墨 墨 2324px bbox [153, 1026, 175, 1158] 4字框外丢墨 墨 1981px bbox [150, 344, 170, 459] 1Lv 2Lv 2FOR 3Lv 5Lv 6Lv 7Lv 7FOR 8Lv 9Lv
+4:14:1	结构	cv丢笔	14	0	"{""ORPH_mid"": 1, ""DROP"": 3}"	19字框外丢墨 墨 1171px bbox [162, 2142, 184, 2202] 18字框外丢墨 墨 4623px bbox [161, 1892, 185, 2140] 2字框外丢墨 墨 4638px bbox [163, 23, 197, 236] 漏切mid[164, 15, 197, 236]
+4:16:1	结构	cv丢笔	14	0	"{""ORPH_mid"": 1, ""DROP"": 3}"	20字框外丢墨 墨 3638px bbox [160, 2127, 186, 2317] 11字框外丢墨 墨 8377px bbox [164, 945, 190, 1418] 4字框外丢墨 墨 5523px bbox [168, 236, 192, 709] 漏切mid[160, 2127, 186, 2317]
+4:32:1	结构	cv丢笔	13	1	"{""Lv"": 1, ""ORPH_mid"": 1, ""DROP"": 2, ""A6"": 1}"	20字框外丢墨 墨 3858px bbox [149, 2122, 174, 2317] 2字框外丢墨 墨 1399px bbox [157, 121, 174, 235] 漏切mid[142, 2121, 178, 2317] 1Lv 1A6
+4:45:1	结构	cv丢笔	5	4	"{""Lv"": 2, ""FOR"": 1, ""Fend"": 1, ""DROP"": 1, ""A6"": 1}"	4字框外丢墨 墨 12586px bbox [158, 119, 185, 802] 1Lv 8Lv 19FOR 20Fend 1A6
+4:56:9	结构	需钉子	49	23	"{""Lv"": 18, ""FOR"": 4, ""Fend"": 1, ""BLOCK"": 2, ""CLIP"": 2, ""ALIGN"": 1, ""A6"": 17, ""A9"": 1}"	对位串错(pair) nnnnnnnnnnnnnnnnnnn 16CLIP 14CLIP 字块过高×1.45 16 字块高 183px 格高 126px rule_bar,boundary_ink 字块过高×1.51 14 字块高 165px 格高 109px rule_bar,wide_gap,boundary_ink 1Lv 2Lv 3Lv 3FOR 4Lv 5Lv 5FOR 6Lv 7Lv
+4:19:9	结构	需钉子	41	26	"{""Lv"": 20, ""FOR"": 5, ""Fend"": 1, ""CLIP"": 1, ""ALIGN"": 1, ""A9"": 5, ""A6"": 13}"	对位串错(pair) nnnnnnnnnnnnnnnnnnnn 15CLIP 1Lv 2Lv 2FOR 3Lv 4Lv 5Lv 6Lv 6FOR 7Lv 8Lv 9Lv 10Lv
+4:35:9	结构	需钉子	39	24	"{""Lv"": 19, ""FOR"": 4, ""Fend"": 1, ""ALIGN"": 1, ""A9"": 6, ""A6"": 12}"	对位串错(pair) nnnnnnnnnnnnnnnNnnnn 1Lv 2Lv 2FOR 3Lv 4Lv 5Lv 6Lv 7Lv 8Lv 9Lv 10Lv 11Lv 12Lv
+4:30:1	结构	需钉子	39	1	"{""Fend"": 1, ""ALIGN"": 1, ""A6"": 10, ""A9"": 8}"	对位串错(pair) nnnnnnnnnnnnnNnnnnnn 20Fend 1A6 3A6 4A9 5A6 6A9 7A9 8A9 9A6 10A9 11A9 12A6 13A6
+4:23:5	结构	需钉子	38	1	"{""ORPH_mid"": 1, ""BLEED"": 1, ""CLIP"": 1, ""ALIGN_PAGE"": 1, ""GAP"": 1, ""A5"": 7, ""A6"": 7}"	字内落缝 6|7 缝 6px，-38px 处有 22px 宽缝（线挪到页 y≈926／列图 605） 14CLIP 漏切mid[17, 340, 39, 367] 7BLEED 对位串错(pair,page) nnnnnnnnnnnnNnNnnn 2A5 3A6 5A6 6A5 7A5 8A6 9A6 10A6 11A6
+4:23:6	结构	需钉子	36	3	"{""Fpatch"": 1, ""ORPH_tail"": 2, ""CTALL"": 2, ""BLEED"": 2, ""ALIGN_PAGE"": 1, ""A6"": 11, ""A5"": 3}"	字块格高离群 格10 高 109＝1.60×中位 68 字块格高离群 格8 高 116＝1.71×中位 68 漏切tail[57, 2165, 78, 2189] 漏切tail[54, 2044, 78, 2061] 6Fpatch 9BLEED 16aBLEED 对位串错(pair,page) nNnnnnnnnnnnNnnNnn 1A6 3A6 4A5 5A5 6A6 8A5
+4:57:1	结构	需钉子	35	0	"{""ALIGN"": 1, ""A6"": 13, ""A9"": 3}"	对位串错(pair) nnnnnNnnnnnnnnnnnnnn 1A6 3A6 5A6 7A9 8A9 9A6 10A6 11A6 12A6 13A6 14A6 16A6 17A6
+4:46:9	结构	需钉子	27	13	"{""Lv"": 11, ""FOR"": 1, ""Fend"": 1, ""ALIGN"": 1, ""A9"": 4, ""A6"": 8}"	对位串错(pair) nnnnnnnnnnnnn 1Lv 2Lv 3Lv 3FOR 4Lv 5Lv 6Lv 7Lv 8Lv 9Lv 10Lv 11Lv 20Fend
+4:39:1	结构	需钉子	27	0	"{""ALIGN"": 1, ""A9"": 4, ""A6"": 8}"	对位串错(pair) nnnnnnnnNnNnnnnnNnnn 1A9 2A9 3A6 4A6 5A6 6A9 8A9 10A6 12A6 13A6 14A6 15A6
+4:42:9	结构	需钉子	25	2	"{""Fend"": 2, ""ALIGN"": 1, ""A9"": 11}"	对位串错(pair) nnnNnNNnnnNnnnNnnNnN 1Fend 20Fend 1A9 2A9 3A9 5A9 8A9 9A9 10A9 12A9 16A9 17A9 19A9
+4:42:8	结构	需钉子	21	1	"{""FOR"": 1, ""ALIGN"": 1, ""A9"": 9}"	对位串错(pair) NnnNnnnNNNNNnNNnNnnn 6FOR 2A9 3A9 5A9 6A9 7A9 13A9 18A9 19A9 20A9
+4:2:3	结构	需钉子	19	2	"{""Fpatch"": 1, ""BLEED"": 1, ""ALIGN"": 1, ""A6"": 2, ""A9"": 6}"	对位串错(pair) nnNnnnnnnnnNNNN 14Fpatch 14BLEED 3A6 6A9 7A9 8A9 9A9 10A9 11A9 13A6
+4:43:1	结构	需钉子	17	0	"{""ALIGN"": 1, ""A6"": 4, ""A9"": 3}"	对位串错(pair) nnnNnnNNnnNn 1A6 2A6 3A9 5A6 6A6 9A9 10A9
+4:37:3	结构	需钉子	16	0	"{""ALIGN"": 1, ""GAP"": 1, ""A6"": 2, ""A9"": 3}"	字内落缝 4|5 缝 4px，-28px 处有 18px 宽缝（线挪到页 y≈728／列图 415） 对位串错(pair) nnNnnnNnNnnNNNN 3A6 6A9 7A9 10A9 13A6
+4:23:2	结构	需钉子	15	4	"{""Fpatch"": 3, ""ORPH_head"": 1, ""BLEED"": 1, ""ALIGN_PAGE"": 1, ""A5"": 2, ""A6"": 5}"	漏切head[41, 331, 61, 350] 17Fpatch 11aFpatch 15aFpatch 10aBLEED 对位串错(pair,page) nnnnnnnnnnnnn 6A5 12A6 16A6 17A5 9aA6 13aA6 14aA6
+4:12:1	结构	需钉子	11	1	"{""FRAME"": 1, ""ALIGN"": 1, ""A6"": 3, ""A9"": 1}"	对位串错(pair) NNNNNNNnNnNnnNnNnnnN 20FRAME 10A6 12A6 13A9 15A6
+4:36:6	结构	需钉子	7	0	"{""ORPH_mid"": 1, ""A6"": 1}"	漏切mid[64, 650, 119, 699] 20A6
+4:37:2	结构	需钉子	7	0	"{""ALIGN"": 1, ""A9"": 1, ""A6"": 1}"	对位串错(pair) nnNNNNNNNnnNNNN 3A9 4A6
+4:47:1	结构	需钉子	5	0	"{""ALIGN"": 1, ""A6"": 1}"	对位串错(pair) NNnnn 17A6
+4:35:6	结构	需钉子	5	0	"{""ALIGN"": 1, ""A9"": 1}"	对位串错(pair) NNNnNNnnNNNNNNNNNNNN 4A9
+4:44:9	结构	需钉子	5	0	"{""ALIGN"": 1, ""A6"": 1}"	对位串错(pair) nnNNNNNNNNNNn 17A6
+4:38:9	结构	需钉子	3	1	"{""Fend"": 1, ""ALIGN"": 1}"	对位串错(pair) NNNNNnNNNNNNnnNNNNNN 1Fend
+4:36:4	结构	需钉子	3	1	"{""FOR"": 1, ""ALIGN"": 1}"	对位串错(pair) nNNNNNnnNNNNNNNNNNNN 6FOR
+4:2:2	结构	需钉子	3	0	"{""ALIGN"": 1}"	对位串错(pair) nnNNNNNNNnnNNnN
+4:56:6	结构	需钉子	3	0	"{""ALIGN"": 1}"	对位串错(pair) NNNNNNNNNNNNNNNnnNnn
+4:49:5	结构	需钉子	3	0	"{""ALIGN"": 1}"	对位串错(pair) NNnNNNNnnNNNNNNNNNNN
+4:61:5	结构	需钉子	2	2	"{""Fend"": 1, ""Lv"": 1, ""CLIP"": 1}"	1CLIP 1Fend 1Lv
+4:23:1	对位	原因码·看图	34	0	"{""ALIGN_PAGE"": 1, ""A5"": 12, ""A6"": 5}"	对位串错(pair,page) nnnnnnnnnnnnNnnnnnnn 1A5 3A5 4A5 5A6 6A5 7A5 8A6 9A6 10A5 11A5 12A5 14A5 15A6
+4:48:1	对位	原因码·看图	22	0	"{""ALIGN_PAGE"": 1, ""A5"": 11}"	对位串错(pair,page) NNNnnNnnnNNNNnNnnnnn 4A5 5A5 7A5 8A5 9A5 14A5 16A5 17A5 18A5 19A5 20A5
+4:48:6	对位	原因码·看图	20	1	"{""BLEED"": 1, ""ALIGN_PAGE"": 1, ""A5"": 10}"	8BLEED 对位串错(pair,page) nNNnnnnNnNnNNNNnnnNn 1A5 4A5 5A5 6A5 7A5 11A5 16A5 17A5 18A5 20A5
+4:33:9	对位	原因码·看图	20	0	"{""ALIGN_PAGE"": 1, ""A5"": 10}"	对位串错(pair,page) nnNNNNNNNnnNNnnnnNnn 1A5 2A5 10A5 11A5 14A5 15A5 16A5 17A5 19A5 20A5
+4:48:5	对位	原因码·看图	18	0	"{""ALIGN_PAGE"": 1, ""A5"": 9}"	对位串错(pair,page) NNnnNnnnnNNNNNnnNNnN 3A5 4A5 6A5 7A5 8A5 9A5 15A5 16A5 19A5
+4:23:4	对位	原因码·看图	16	0	"{""ALIGN_PAGE"": 1, ""A5"": 8}"	对位串错(pair,page) NnnNNnnNNNnNNNNnNnnN 2A5 3A5 6A5 7A5 11A5 16A5 18A5 19A5
+4:48:2	对位	原因码·看图	16	0	"{""ALIGN_PAGE"": 1, ""A5"": 8}"	对位串错(pair,page) NnnNNNnnNNNNnnNNnnNN 2A5 3A5 7A5 8A5 13A5 14A5 17A5 18A5
+4:33:8	对位	原因码·看图	14	0	"{""ALIGN_PAGE"": 1, ""A5"": 7}"	对位串错(pair,page) NNnnNnNnNNnNNnNnNNnN 3A5 4A5 6A5 11A5 14A5 16A5 19A5
+4:33:5	对位	原因码·看图	14	0	"{""ALIGN_PAGE"": 1, ""A5"": 7}"	对位串错(pair,page) NNNNNNNnnNnNNnnnnNNn 9A5 11A5 14A5 15A5 16A5 17A5 20A5
+4:48:3	对位	原因码·看图	12	0	"{""ALIGN_PAGE"": 1, ""A5"": 6}"	对位串错(pair,page) NnnNNNNnnNnNNNnNNnNn 2A5 3A5 9A5 11A5 15A5 18A5
+4:23:7	对位	原因码·看图	12	0	"{""ALIGN_PAGE"": 1, ""A5"": 6}"	对位串错(pair,page) NnnnNnnnNNNNNNNNnNnN 2A5 3A5 4A5 7A5 8A5 19A5
+4:33:6	对位	原因码·看图	10	0	"{""ALIGN_PAGE"": 1, ""A5"": 5}"	对位串错(pair,page) NnnnNNNNNNNNNNNNnNNn 2A5 3A5 4A5 17A5 20A5
+4:33:7	对位	原因码·看图	10	0	"{""ALIGN_PAGE"": 1, ""A5"": 5}"	对位串错(pair,page) NNnNNNNNNNNNNnnnnNNN 3A5 14A5 15A5 16A5 17A5
+4:33:4	对位	原因码·看图	10	0	"{""ALIGN_PAGE"": 1, ""A5"": 5}"	对位串错(pair,page) nNNNNnnNnNNnNNNNNNNN 1A5 6A5 7A5 9A5 12A5
+4:33:1	对位	原因码·看图	8	0	"{""A5"": 4}"	3A5 6A5 13A5 17A5
+4:48:7	对位	原因码·看图	8	0	"{""ALIGN_PAGE"": 1, ""A5"": 4}"	对位串错(pair,page) NnNNNnNNNNNnnNnNNNNN 6A5 12A5 13A5 15A5
+4:48:4	对位	原因码·看图	8	0	"{""ALIGN_PAGE"": 1, ""A5"": 4}"	对位串错(pair,page) NNNnNNNNNNNNNNnnNnNn 4A5 15A5 16A5 20A5
+4:48:8	对位	原因码·看图	6	0	"{""ALIGN_PAGE"": 1, ""A5"": 3}"	对位串错(pair,page) nNnNnn 1A5 5A5 6A5
+4:23:8	对位	原因码·看图	6	0	"{""ALIGN_PAGE"": 1, ""A5"": 3}"	对位串错(pair,page) NnnNNNNnNNNNNNNNNNNN 2A5 3A5 8A5
+4:33:3	对位	原因码·看图	6	0	"{""ALIGN_PAGE"": 1, ""A5"": 3}"	对位串错(pair,page) NNNnnNNNNNNNNNNnnNNn 4A5 16A5 20A5
+4:36:1	对位	原因码·看图	2	3	"{""Lv"": 2, ""FOR"": 1, ""A9"": 1}"	14Lv 15Lv 15FOR 1A9
+4:61:6	对位	原因码·看图	2	2	"{""Fend"": 2, ""A9"": 1}"	1Fend 20Fend 12A9
+4:6:4	对位	原因码·看图	2	1	"{""FOR"": 1, ""ALIGN_PAGE"": 1, ""A9"": 1}"	10FOR 对位串错(pair,page) nNNNNnnNnNNNNNNNNNN 7A9
+4:16:6	对位	原因码·看图	2	1	"{""Fend"": 1, ""A9"": 1}"	20Fend 5A9
+4:5:7	对位	原因码·看图	2	1	"{""FOR"": 1, ""A9"": 1}"	19FOR 3A9
+4:13:5	对位	原因码·看图	2	1	"{""Lh"": 1, ""A6"": 1}"	11Lh 11A6
+4:52:3	对位	原因码·看图	2	0	"{""A9"": 1}"	1A9
+4:55:1	对位	原因码·看图	2	0	"{""A9"": 1}"	8A9
+4:14:5	对位	原因码·看图	2	0	"{""A9"": 1}"	4A9
+4:17:4	对位	原因码·看图	2	0	"{""A9"": 1}"	3A9
+4:61:1	对位	原因码·看图	2	0	"{""A6"": 1}"	13A6
+4:25:1	对位	原因码·看图	2	0	"{""A9"": 1}"	1A9
+4:23:3	对位	原因码·看图	2	0	"{""A5"": 1}"	9A5
+4:14:9	对位	原因码·看图	2	0	"{""A9"": 1}"	20A9
+4:48:9	对位	原因码·看图	2	0	"{""A5"": 1}"	3A5
+4:31:2	对位	原因码·看图	2	0	"{""A9"": 1}"	5A9
+4:33:2	对位	原因码·看图	2	0	"{""A5"": 1}"	4A5
+4:40:9	对位	原因码·看图	2	0	"{""A9"": 1}"	20A9
+4:52:1	对位	原因码·看图	2	0	"{""A9"": 1}"	10A9
+4:6:9	对位	原因码·看图	2	0	"{""A6"": 1}"	20A6
+4:53:5	装饰	公用清格	0	3	"{""Fend"": 1, ""Lv"": 1, ""FRAME"": 1}"	1Fend 1Lv 1FRAME
+4:38:7	装饰	公用清格	0	3	"{""Fend"": 1, ""Lv"": 2}"	1Fend 4Lv 5Lv
+4:2:5	装饰	公用清格	0	3	"{""Lv"": 2, ""FOR"": 1}"	3Lv 4Lv 10FOR
+4:53:3	装饰	公用清格	0	3	"{""Fend"": 1, ""Lv"": 1, ""BLEED"": 1}"	1Fend 1Lv 9BLEED
+4:10:6	装饰	公用清格	0	2	"{""Fend"": 1, ""BLEED"": 1}"	20Fend 19BLEED
+4:26:5	装饰	公用清格	0	2	"{""Fend"": 1, ""FRAME_HEAVY"": 1}"	20Fend 20FRAME_HEAVY
+4:45:3	装饰	公用清格	0	2	"{""Fend"": 2}"	1Fend 20Fend
+4:37:8	装饰	公用清格	0	2	"{""Fend"": 2}"	1Fend 20Fend
+4:24:1	装饰	公用清格	0	2	"{""Fend"": 1, ""Lv"": 1}"	1Fend 1Lv
+4:62:3	装饰	公用清格	0	2	"{""Fend"": 1, ""FRAME_HEAVY"": 1}"	20Fend 1FRAME_HEAVY
+4:22:3	装饰	公用清格	0	2	"{""FOR"": 2}"	5FOR 9FOR
+4:37:5	装饰	公用清格	0	2	"{""Lv"": 2}"	6Lv 7Lv
+4:20:3	装饰	公用清格	0	2	"{""Fend"": 2}"	1Fend 20Fend
+4:18:2	装饰	公用清格	0	2	"{""Fend"": 1, ""Lh"": 1}"	20Fend 20Lh
+4:29:8	装饰	公用清格	0	2	"{""Fend"": 1, ""FRAME_HEAVY"": 1}"	20Fend 20FRAME_HEAVY
+4:20:5	装饰	公用清格	0	2	"{""Lv"": 2}"	2Lv 3Lv
+4:16:7	装饰	公用清格	0	2	"{""FOR"": 2}"	19FOR 20FOR
+4:27:3	装饰	公用清格	0	2	"{""Fend"": 1, ""Lh"": 1}"	20Fend 20Lh
+4:62:6	装饰	公用清格	0	2	"{""Fend"": 1, ""BLEED"": 1}"	20Fend 10BLEED
+4:38:6	装饰	公用清格	0	2	"{""Fend"": 1, ""FRAME_HEAVY"": 1}"	20Fend 1FRAME_HEAVY
+4:29:5	装饰	公用清格	0	2	"{""Fend"": 1, ""Lh"": 1}"	20Fend 20Lh
+4:16:4	装饰	公用清格	0	2	"{""Fend"": 1, ""FRAME_HEAVY"": 1}"	20Fend 20FRAME_HEAVY
+4:22:1	装饰	公用清格	0	2	"{""Fend"": 1, ""FRAME_HEAVY"": 1}"	20Fend 20FRAME_HEAVY
+4:10:4	装饰	公用清格	0	2	"{""Fend"": 2}"	1Fend 20Fend
+4:9:6	装饰	公用清格	0	2	"{""FOR"": 1, ""Fend"": 1}"	8FOR 20Fend
+4:17:3	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:28:3	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:53:7	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:3:6	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:8:2	装饰	公用清格	0	1	"{""FOR"": 1}"	7FOR
+4:51:9	装饰	公用清格	0	1	"{""FOR"": 1}"	19FOR
+4:57:4	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:49:9	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:53:9	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:55:6	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:59:4	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:17:7	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:19:4	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:51:2	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:41:1	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:24:3	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:39:3	装饰	公用清格	0	1	"{""FOR"": 1}"	5FOR
+4:62:5	装饰	公用清格	0	1	"{""FRAME"": 1}"	20FRAME
+4:55:8	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:31:8	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:15:2	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:18:7	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:39:5	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:62:7	装饰	公用清格	0	1	"{""BLEED"": 1}"	10BLEED
+4:47:6	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:17:2	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:58:3	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:61:8	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:24:7	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:18:9	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:39:7	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:22:9	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:37:7	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:28:4	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:9:9	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:51:8	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:41:7	装饰	公用清格	0	1	"{""FOR"": 1}"	19FOR
+4:44:3	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:26:6	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:2:6	装饰	公用清格	0	1	"{""FOR"": 1}"	3FOR
+4:25:8	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:53:8	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:61:3	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:32:6	装饰	公用清格	0	1	"{""FOR"": 1}"	10FOR
+4:8:6	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:10:3	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:40:1	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:20:7	装饰	公用清格	0	1	"{""FOR"": 1}"	19FOR
+4:51:3	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:10:5	装饰	公用清格	0	1	"{""BLEED"": 1}"	5BLEED
+4:13:4	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:47:8	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:24:6	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:20:2	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:52:6	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:39:8	装饰	公用清格	0	1	"{""FOR"": 1}"	15FOR
+4:55:7	装饰	公用清格	0	1	"{""FRAME"": 1}"	1FRAME
+4:60:3	装饰	公用清格	0	1	"{""FRAME"": 1}"	20FRAME
+4:27:9	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:42:7	装饰	公用清格	0	1	"{""Fend"": 1}"	1Fend
+4:18:6	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:28:1	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:8:7	装饰	公用清格	0	1	"{""Fend"": 1}"	20Fend
+4:6:2	提示	对位串错·整页	0	0	"{""ALIGN_PAGE"": 1}"	对位串错(pair,page) NNNNNNNNnnNNNnNNNNN
