@@ -1,0 +1,1256 @@
+{
+ "date": "2026-12-24",
+ "pack": "cv0.12.24-c--g-d9322e-job31814",
+ "reason": "ref_gap",
+ "level": "ai",
+ "channel": "vision",
+ "landed": false,
+ "ruled": [
+  {
+   "cell": "2:2:2:11",
+   "value": "著",
+   "machine": "著",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:2:3:1",
+   "value": "新",
+   "machine": "哥",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:2:3:2",
+   "value": "安",
+   "machine": "并",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:2:3:10",
+   "value": "齋",
+   "machine": "多",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:2:3:11",
+   "value": "孫",
+   "machine": "憂",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:1",
+   "value": "然",
+   "machine": "燃",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:2",
+   "value": "愚",
+   "machine": "醜",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:3",
+   "value": "之",
+   "machine": "院",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:4",
+   "value": "所",
+   "machine": "斷",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:6",
+   "value": "其",
+   "machine": "悽",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:7",
+   "value": "意",
+   "machine": "憶",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:8",
+   "value": "義",
+   "machine": "議",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:9",
+   "value": "取",
+   "machine": "陬",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:10",
+   "value": "諸",
+   "machine": "隔",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:12",
+   "value": "儒",
+   "machine": "開",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:13",
+   "value": "經",
+   "machine": "臨",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:14",
+   "value": "解",
+   "machine": "協",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:17",
+   "value": "辭",
+   "machine": "辭",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:18",
+   "value": "語",
+   "machine": "臨",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:19",
+   "value": "則",
+   "machine": "則",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:3:9:20",
+   "value": "有",
+   "machine": "匣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:1",
+   "value": "味",
+   "machine": "㦧",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:2",
+   "value": "也",
+   "machine": "虵",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:3",
+   "value": "今",
+   "machine": "幹",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:4",
+   "value": "年",
+   "machine": "博",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:5",
+   "value": "稚",
+   "machine": "離",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:6",
+   "value": "子",
+   "machine": "愔",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:7",
+   "value": "同",
+   "machine": "門",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:8",
+   "value": "學",
+   "machine": "懌",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:9",
+   "value": "禮",
+   "machine": "隴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:10",
+   "value": "儀",
+   "machine": "隋",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:11",
+   "value": "周",
+   "machine": "開",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:12",
+   "value": "官",
+   "machine": "陀",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:13",
+   "value": "二",
+   "machine": "巨",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:14",
+   "value": "書",
+   "machine": "階",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:15",
+   "value": "不",
+   "machine": "博",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:17",
+   "value": "講",
+   "machine": "開",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:18",
+   "value": "授",
+   "machine": "悚",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:19",
+   "value": "之",
+   "machine": "陷",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:5:9:20",
+   "value": "煩",
+   "machine": "墮",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:8:1:1",
+   "value": "有",
+   "machine": "桐",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:8:1:2",
+   "value": "不",
+   "machine": "刷",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:8:7:17",
+   "value": "而",
+   "machine": "匣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:9",
+   "value": "第",
+   "machine": "悌",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:10",
+   "value": "五",
+   "machine": "陋",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:12",
+   "value": "蓍",
+   "machine": "闍",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:13",
+   "value": "以",
+   "machine": "阻",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:14",
+   "value": "求",
+   "machine": "悚",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:15",
+   "value": "卦",
+   "machine": "間",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:16",
+   "value": "因",
+   "machine": "困",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:17",
+   "value": "變",
+   "machine": "陵",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:9:9:19",
+   "value": "用",
+   "machine": "闈",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:17:9:20",
+   "value": "亾",
+   "machine": "亾",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:18:1:1",
+   "value": "迄",
+   "machine": "迄",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:18:1:2",
+   "value": "唐",
+   "machine": "唐",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:1",
+   "value": "正",
+   "machine": "匪",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:2",
+   "value": "戊",
+   "machine": "誠",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:3",
+   "value": "子",
+   "machine": "存",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:4",
+   "value": "試",
+   "machine": "賦",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:5",
+   "value": "春",
+   "machine": "略",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:6",
+   "value": "官",
+   "machine": "臨",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:9",
+   "value": "英",
+   "machine": "誤",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:10",
+   "value": "翁",
+   "machine": "闈",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:11",
+   "value": "以",
+   "machine": "憫",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:12",
+   "value": "未",
+   "machine": "悰",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:13",
+   "value": "卒",
+   "machine": "悴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:14",
+   "value": "業",
+   "machine": "慄",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:15",
+   "value": "告",
+   "machine": "皓",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:16",
+   "value": "經",
+   "machine": "臨",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:17",
+   "value": "日",
+   "machine": "關",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:18",
+   "value": "葬",
+   "machine": "隣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:19:9:20",
+   "value": "之",
+   "machine": "匪",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:1",
+   "value": "法",
+   "machine": "瀏",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:2",
+   "value": "以",
+   "machine": "闃",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:3",
+   "value": "勢",
+   "machine": "馴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:11",
+   "value": "又",
+   "machine": "則",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:12",
+   "value": "次",
+   "machine": "剡",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:13",
+   "value": "之",
+   "machine": "劉",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:14",
+   "value": "英",
+   "machine": "荆",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:15",
+   "value": "翁",
+   "machine": "創",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:16",
+   "value": "長",
+   "machine": "則",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:17",
+   "value": "余",
+   "machine": "創",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:18",
+   "value": "一",
+   "machine": "刊",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:20:1:19",
+   "value": "歲",
+   "machine": "翽",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:29:9:11",
+   "value": "智",
+   "machine": "隋",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:29:9:12",
+   "value": "齋",
+   "machine": "隮",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:29:9:13",
+   "value": "公",
+   "machine": "訟",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:29:9:14",
+   "value": "故",
+   "machine": "敶",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:29:9:19",
+   "value": "替",
+   "machine": "㦧",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:29:9:20",
+   "value": "者",
+   "machine": "匣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:31:2:20",
+   "value": "聰",
+   "machine": "膽",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:2",
+   "value": "庵",
+   "machine": "劇",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:3",
+   "value": "門",
+   "machine": "剛",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:4",
+   "value": "人",
+   "machine": "川",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:5",
+   "value": "程",
+   "machine": "劉",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:6",
+   "value": "正",
+   "machine": "回",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:15",
+   "value": "增",
+   "machine": "喻",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:16",
+   "value": "廣",
+   "machine": "劇",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:17",
+   "value": "之",
+   "machine": "割",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:18",
+   "value": "為",
+   "machine": "劉",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:34:1:19",
+   "value": "六",
+   "machine": "刻",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:1",
+   "value": "是",
+   "machine": "隄",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:2",
+   "value": "猶",
+   "machine": "閉",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:3",
+   "value": "有",
+   "machine": "隋",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:4",
+   "value": "智",
+   "machine": "隋",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:6",
+   "value": "用",
+   "machine": "闈",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:7",
+   "value": "之",
+   "machine": "隴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:8",
+   "value": "為",
+   "machine": "罔",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:10",
+   "value": "有",
+   "machine": "陌",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:11",
+   "value": "力",
+   "machine": "防",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:13",
+   "value": "用",
+   "machine": "開",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:14",
+   "value": "之",
+   "machine": "惶",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:15",
+   "value": "為",
+   "machine": "隅",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:16",
+   "value": "盜",
+   "machine": "隘",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:17",
+   "value": "有",
+   "machine": "陌",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:18",
+   "value": "權",
+   "machine": "懼",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:19",
+   "value": "勢",
+   "machine": "慘",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:39:9:20",
+   "value": "而",
+   "machine": "匣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:48:1:1",
+   "value": "吏",
+   "machine": "則",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:48:1:2",
+   "value": "部",
+   "machine": "制",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:1",
+   "value": "至",
+   "machine": "臣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:2",
+   "value": "於",
+   "machine": "協",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:3",
+   "value": "今",
+   "machine": "慘",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:4",
+   "value": "亦",
+   "machine": "跡",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:5",
+   "value": "數",
+   "machine": "敶",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:7",
+   "value": "年",
+   "machine": "忻",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:8",
+   "value": "間",
+   "machine": "隅",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:9",
+   "value": "國",
+   "machine": "固",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:10",
+   "value": "祚",
+   "machine": "同",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:12",
+   "value": "幾",
+   "machine": "磯",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:13",
+   "value": "興",
+   "machine": "愼",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:14",
+   "value": "變",
+   "machine": "陵",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:15",
+   "value": "人",
+   "machine": "臥",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:16",
+   "value": "事",
+   "machine": "陣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:17",
+   "value": "凡",
+   "machine": "隴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:18",
+   "value": "幾",
+   "machine": "磯",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:19",
+   "value": "廢",
+   "machine": "闕",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:51:9:20",
+   "value": "易",
+   "machine": "壘",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:4:7",
+   "value": "孚",
+   "machine": "孚",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:4:9",
+   "value": "寮",
+   "machine": "寮",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:1",
+   "value": "量",
+   "machine": "陞",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:2",
+   "value": "也",
+   "machine": "虵",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:4",
+   "value": "之",
+   "machine": "院",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:8",
+   "value": "留",
+   "machine": "相",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:9",
+   "value": "之",
+   "machine": "隴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:10",
+   "value": "不",
+   "machine": "何",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:11",
+   "value": "可",
+   "machine": "同",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:12",
+   "value": "再",
+   "machine": "隔",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:14",
+   "value": "發",
+   "machine": "除",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:15",
+   "value": "為",
+   "machine": "協",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:16",
+   "value": "文",
+   "machine": "敞",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:17",
+   "value": "辭",
+   "machine": "隔",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:18",
+   "value": "以",
+   "machine": "憫",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:19",
+   "value": "致",
+   "machine": "憬",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:55:9:20",
+   "value": "盛",
+   "machine": "陞",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:2",
+   "value": "升",
+   "machine": "手",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:6",
+   "value": "中",
+   "machine": "叶",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:7",
+   "value": "抱",
+   "machine": "有",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:8",
+   "value": "疾",
+   "machine": "男",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:10",
+   "value": "時",
+   "machine": "邳",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:11",
+   "value": "而",
+   "machine": "冊",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:12",
+   "value": "肺",
+   "machine": "勇",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:13",
+   "value": "病",
+   "machine": "嘉",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:14",
+   "value": "乘",
+   "machine": "司",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:56:1:20",
+   "value": "非",
+   "machine": "卦",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:1",
+   "value": "舊",
+   "machine": "隋",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:2",
+   "value": "友",
+   "machine": "陵",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:3",
+   "value": "張",
+   "machine": "悚",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:4",
+   "value": "君",
+   "machine": "愧",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:5",
+   "value": "魯",
+   "machine": "隔",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:6",
+   "value": "瞻",
+   "machine": "匪",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:7",
+   "value": "儒",
+   "machine": "闈",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:8",
+   "value": "雅",
+   "machine": "雕",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:9",
+   "value": "好",
+   "machine": "慚",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:10",
+   "value": "古",
+   "machine": "陪",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:11",
+   "value": "帖",
+   "machine": "隴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:12",
+   "value": "所",
+   "machine": "斷",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:13",
+   "value": "蓄",
+   "machine": "隴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:14",
+   "value": "東",
+   "machine": "陳",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:15",
+   "value": "坡",
+   "machine": "陂",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:16",
+   "value": "山",
+   "machine": "帥",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:17",
+   "value": "谷",
+   "machine": "洛",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:18",
+   "value": "南",
+   "machine": "雨",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:19",
+   "value": "軒",
+   "machine": "障",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:69:9:20",
+   "value": "眞",
+   "machine": "匣",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:1",
+   "value": "跡",
+   "machine": "馴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:2",
+   "value": "虛",
+   "machine": "劇",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:3",
+   "value": "谷",
+   "machine": "郤",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:4",
+   "value": "弘",
+   "machine": "幽",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:5",
+   "value": "齋",
+   "machine": "劉",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:6",
+   "value": "皆",
+   "machine": "制",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:7",
+   "value": "嘗",
+   "machine": "割",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:8",
+   "value": "為",
+   "machine": "馴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:9",
+   "value": "之",
+   "machine": "刳",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:11",
+   "value": "跋",
+   "machine": "剛",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:12",
+   "value": "時",
+   "machine": "刪",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:13",
+   "value": "為",
+   "machine": "馴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:14",
+   "value": "難",
+   "machine": "𦨴",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:15",
+   "value": "得",
+   "machine": "習",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:16",
+   "value": "之",
+   "machine": "刳",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:70:1:17",
+   "value": "寶",
+   "machine": "竇",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:80:2:6",
+   "value": "尚",
+   "machine": "尚",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  },
+  {
+   "cell": "2:80:2:11",
+   "value": "書",
+   "machine": "書",
+   "basis": "看图(AI,vision)；该格参校缺口，机器字多为候选垃圾"
+  }
+ ],
+ "left_pending": [
+  "2:3:9:16",
+  "2:7:9:20",
+  "2:8:7:18",
+  "2:9:9:11",
+  "2:9:9:20",
+  "2:18:4:8",
+  "2:18:4:9",
+  "2:22:6:17",
+  "2:22:6:18",
+  "2:34:1:1",
+  "2:34:1:20",
+  "2:36:1:1",
+  "2:38:1:20",
+  "2:38:2:6",
+  "2:39:9:9",
+  "2:42:1:1",
+  "2:42:1:2",
+  "2:44:2:13",
+  "2:47:9:20",
+  "2:51:9:11",
+  "2:55:9:3",
+  "2:55:9:7",
+  "2:56:1:1",
+  "2:56:4:3",
+  "2:59:1:1",
+  "2:74:3:2"
+ ]
+}
