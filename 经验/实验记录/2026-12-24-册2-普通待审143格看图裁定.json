@@ -1,0 +1,920 @@
+{
+ "date": "2026-12-24",
+ "book": "98y6h42f41",
+ "vol": 2,
+ "level": "ai",
+ "channel": "vision",
+ "landed": false,
+ "note": "册2 无 u/v0.1，未落库；待首发后走 decision",
+ "ruled": [
+  {
+   "cell": "2:2:1:6",
+   "value": "之",
+   "was": "之>割",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:2:2:11",
+   "value": "著",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:2:3:1",
+   "value": "新",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:2:3:2",
+   "value": "安",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:2:3:8",
+   "value": "淶",
+   "was": "湍",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:2:3:10",
+   "value": "齋",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:2:3:11",
+   "value": "孫",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:3:1:4",
+   "value": "改",
+   "was": "敗",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:4:3:4",
+   "value": "宐",
+   "was": "安>宐",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:4:9:17",
+   "value": "璿",
+   "was": "璫",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:5:1:4",
+   "value": "犁",
+   "was": "犁",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:9:9:5",
+   "value": "陳",
+   "was": "陳>疎",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:9:9:6",
+   "value": "九",
+   "was": "九>沈",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:10:1:11",
+   "value": "蓍",
+   "was": "昔>蓍",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:10:2:7",
+   "value": "圓",
+   "was": "四>圓",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:11:9:1",
+   "value": "僭",
+   "was": "借>僭",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:13:1:4",
+   "value": "豔",
+   "was": "豔",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:13:1:7",
+   "value": "妻",
+   "was": "凄",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:13:1:8",
+   "value": "凉",
+   "was": "凉/涼",
+   "reason": "variant_pair",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:13:5:12",
+   "value": "訏",
+   "was": "許>訏",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:13:5:17",
+   "value": "諛",
+   "was": "諛",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:14:4:2",
+   "value": "束",
+   "was": "求>束",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:15:5:8",
+   "value": "廐",
+   "was": "厯",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:15:9:11",
+   "value": "永",
+   "was": "永>末",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:17:1:2",
+   "value": "廐",
+   "was": "廩",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:17:1:12",
+   "value": "廐",
+   "was": "廩",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:17:2:1",
+   "value": "廐",
+   "was": "廩",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:17:2:14",
+   "value": "廐",
+   "was": "廩",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:17:9:5",
+   "value": "亾",
+   "was": "囚>亾",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:17:9:20",
+   "value": "亾",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:18:1:1",
+   "value": "迄",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:18:1:2",
+   "value": "唐",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:18:1:15",
+   "value": "悝",
+   "was": "惲",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:19:4:20",
+   "value": "派",
+   "was": "派",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:22:6:8",
+   "value": "曲",
+   "was": "而>曲",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:23:2:7",
+   "value": "禮",
+   "was": "稽>禮",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:25:4:8",
+   "value": "敭",
+   "was": "數>敭",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:26:6:13",
+   "value": "夷",
+   "was": "美>夷",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:27:8:15",
+   "value": "閨",
+   "was": "閭>閩",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:28:1:2",
+   "value": "五",
+   "was": "五>渥",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:28:1:3",
+   "value": "行",
+   "was": "行>里",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:28:1:4",
+   "value": "之",
+   "was": "之>窒",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:28:1:13",
+   "value": "者",
+   "was": "若>者",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:28:1:18",
+   "value": "最",
+   "was": "最>朂",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:35:6:10",
+   "value": "四",
+   "was": "四",
+   "reason": "symbol_cell",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:35:7:16",
+   "value": "四",
+   "was": "四",
+   "reason": "symbol_cell",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:36:9:13",
+   "value": "虛",
+   "was": "虛>盧",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:37:1:8",
+   "value": "闔",
+   "was": "閤/闔",
+   "reason": "variant_pair",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:37:2:4",
+   "value": "綰",
+   "was": "縮>綰",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:37:9:9",
+   "value": "者",
+   "was": "考>者",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:38:2:7",
+   "value": "糴",
+   "was": "羅>糴",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:38:3:8",
+   "value": "糴",
+   "was": "羅>糴",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:39:6:13",
+   "value": "糶",
+   "was": "驩",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:39:6:14",
+   "value": "價",
+   "was": "儂",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:39:7:14",
+   "value": "糴",
+   "was": "羅>糴",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:40:5:16",
+   "value": "糴",
+   "was": "羅>糴",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:41:2:11",
+   "value": "宰",
+   "was": "卒>宰",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:41:9:6",
+   "value": "宐",
+   "was": "室>宐",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:42:6:11",
+   "value": "宐",
+   "was": "空>宐",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:42:7:2",
+   "value": "宐",
+   "was": "空>宐",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:45:8:1",
+   "value": "以",
+   "was": "human_unbound:徃>以",
+   "reason": "ruling_conflict",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:45:8:2",
+   "value": "意",
+   "was": "human_unbound:徃>意",
+   "reason": "ruling_conflict",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:48:1:1",
+   "value": "吏",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:48:1:2",
+   "value": "部",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:48:1:19",
+   "value": "黨",
+   "was": "黨",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:48:1:20",
+   "value": "錮",
+   "was": "錮",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:48:3:9",
+   "value": "末",
+   "was": "永>末",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:52:1:11",
+   "value": "盛",
+   "was": "盛>劉",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:52:1:13",
+   "value": "冠",
+   "was": "冠>國",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:52:1:14",
+   "value": "文",
+   "was": "文>刻",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:53:8:10",
+   "value": "茗",
+   "was": "若>茗",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:53:8:13",
+   "value": "兩",
+   "was": "兩>丙",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:54:6:11",
+   "value": "歙",
+   "was": "歛>歙",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:55:4:7",
+   "value": "孚",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:55:4:9",
+   "value": "寮",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:56:4:3",
+   "value": "餞",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:56:9:9",
+   "value": "伋",
+   "was": "徂",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:56:9:10",
+   "value": "伋",
+   "was": "徂",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:58:1:19",
+   "value": "餞",
+   "was": "饑>餞",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:59:9:12",
+   "value": "黟",
+   "was": "縣>黟",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:61:6:8",
+   "value": "懼",
+   "was": "懼>權",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:62:4:4",
+   "value": "倦",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:62:4:7",
+   "value": "欲",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:62:4:10",
+   "value": "於",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:63:9:10",
+   "value": "末",
+   "was": "求>末",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:64:7:5",
+   "value": "廋",
+   "was": "度>廋",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:64:9:2",
+   "value": "伋",
+   "was": "倣>俊",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:65:5:6",
+   "value": "氷",
+   "was": "冰/氷",
+   "reason": "variant_pair",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:70:1:19",
+   "value": "辰",
+   "was": "辰>願",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:70:1:20",
+   "value": "兵",
+   "was": "兵>墨",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:72:9:1",
+   "value": "歉",
+   "was": "歎>歉",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:74:3:2",
+   "value": "末",
+   "was": "",
+   "reason": "ref_gap",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:75:2:16",
+   "value": "躁",
+   "was": "躡>躁",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:77:1:6",
+   "value": "鑑",
+   "was": "鑑>鏗",
+   "reason": "ref_ocr_diff",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:77:5:6",
+   "value": "褧",
+   "was": "裴",
+   "reason": "lib_missing",
+   "basis": "看图+上下文(AI,vision)"
+  },
+  {
+   "cell": "2:79:9:7",
+   "value": "違",
+   "was": "違>逮",
+   "reason": "lib_sparse_dissent",
+   "basis": "看图+上下文(AI,vision)"
+  }
+ ],
+ "left_pending": [
+  {
+   "cell": "2:2:2:3",
+   "reason": "ref_ocr_diff",
+   "detail": "新>卜"
+  },
+  {
+   "cell": "2:2:2:4",
+   "reason": "ref_ocr_diff",
+   "detail": "安>梟"
+  },
+  {
+   "cell": "2:5:1:15",
+   "reason": "lib_sparse_dissent",
+   "detail": "例>河"
+  },
+  {
+   "cell": "2:7:9:20",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:8:1:1",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:8:1:2",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:8:1:4",
+   "reason": "ref_ocr_diff",
+   "detail": "不>祠"
+  },
+  {
+   "cell": "2:8:7:17",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:8:7:18",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:12:7:12",
+   "reason": "lib_missing",
+   "detail": "面"
+  },
+  {
+   "cell": "2:12:7:14",
+   "reason": "lib_sparse_dissent",
+   "detail": "關>闢"
+  },
+  {
+   "cell": "2:18:4:8",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:18:4:9",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:22:6:17",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:22:6:18",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:25:4:20",
+   "reason": "lib_sparse_dissent",
+   "detail": "闈>闊"
+  },
+  {
+   "cell": "2:25:5:10",
+   "reason": "ref_ocr_diff",
+   "detail": "漸>靳"
+  },
+  {
+   "cell": "2:25:9:19",
+   "reason": "lib_missing",
+   "detail": "泯"
+  },
+  {
+   "cell": "2:26:6:6",
+   "reason": "lib_sparse_dissent",
+   "detail": "輒>標"
+  },
+  {
+   "cell": "2:26:7:1",
+   "reason": "variant_pair",
+   "detail": "華/蕐"
+  },
+  {
+   "cell": "2:28:1:20",
+   "reason": "ref_ocr_diff",
+   "detail": "新>菊"
+  },
+  {
+   "cell": "2:31:2:20",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:36:1:1",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:40:1:20",
+   "reason": "ref_ocr_diff",
+   "detail": "者>劉"
+  },
+  {
+   "cell": "2:41:1:6",
+   "reason": "variant_pair",
+   "detail": "華/蕐"
+  },
+  {
+   "cell": "2:41:4:6",
+   "reason": "lib_sparse_dissent",
+   "detail": "惜>情"
+  },
+  {
+   "cell": "2:42:1:20",
+   "reason": "ref_ocr_diff",
+   "detail": "孫>盈"
+  },
+  {
+   "cell": "2:44:2:3",
+   "reason": "ref_ocr_diff",
+   "detail": "新>千"
+  },
+  {
+   "cell": "2:44:2:4",
+   "reason": "ref_ocr_diff",
+   "detail": "安>亨"
+  },
+  {
+   "cell": "2:44:2:13",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:47:9:20",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:48:5:11",
+   "reason": "lib_missing",
+   "detail": "夢"
+  },
+  {
+   "cell": "2:53:9:19",
+   "reason": "ref_ocr_diff",
+   "detail": "若>茗"
+  },
+  {
+   "cell": "2:54:6:14",
+   "reason": "ref_ocr_diff",
+   "detail": "鎮>義"
+  },
+  {
+   "cell": "2:56:1:4",
+   "reason": "symbol_cell",
+   "detail": "日"
+  },
+  {
+   "cell": "2:56:7:20",
+   "reason": "lib_missing",
+   "detail": "轄"
+  },
+  {
+   "cell": "2:57:3:14",
+   "reason": "lib_sparse_dissent",
+   "detail": "爽>吳"
+  },
+  {
+   "cell": "2:57:4:18",
+   "reason": "lib_missing",
+   "detail": "歿"
+  },
+  {
+   "cell": "2:59:1:1",
+   "reason": "ref_gap",
+   "detail": ""
+  },
+  {
+   "cell": "2:64:5:1",
+   "reason": "lib_missing",
+   "detail": "葵"
+  },
+  {
+   "cell": "2:68:9:7",
+   "reason": "lib_sparse_dissent",
+   "detail": "編>偏"
+  },
+  {
+   "cell": "2:71:6:10",
+   "reason": "lib_missing",
+   "detail": "耽"
+  },
+  {
+   "cell": "2:72:8:18",
+   "reason": "lib_missing",
+   "detail": "撙"
+  },
+  {
+   "cell": "2:77:5:13a",
+   "reason": "ref_ocr_diff",
+   "detail": "鮑>戴"
+  },
+  {
+   "cell": "2:77:9:1",
+   "reason": "lib_sparse_dissent",
+   "detail": "允>悅"
+  },
+  {
+   "cell": "2:77:9:2",
+   "reason": "ref_ocr_diff",
+   "detail": "升>慚"
+  },
+  {
+   "cell": "2:79:8:3",
+   "reason": "ref_ocr_diff",
+   "detail": "上>七"
+  }
+ ]
+}
