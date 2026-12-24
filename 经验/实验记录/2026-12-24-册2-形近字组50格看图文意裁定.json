@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-23/24 PST",
+ "book": "98y6h42f41",
+ "vol": 2,
+ "status": "未落库：册2 未出 v0.1，无 u；首发/落 u 后走 decision",
+ "rulings": [
+  {
+   "cell": "2:3:1:7",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "所亾竄政不能【已】今歲受徒於家又成大"
+  },
+  {
+   "cell": "2:5:6:7",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "詁以求旨趣而【已】其先儒之說順附經文"
+  },
+  {
+   "cell": "2:7:3:17",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "傳文周審經意通暢而【已】庶幾文"
+  },
+  {
+   "cell": "2:8:3:12",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "之爲易其本也圖象而【已】文王周公孔子之書"
+  },
+  {
+   "cell": "2:8:5:16",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "不愛道洩諸象數一可【已】二何居作"
+  },
+  {
+   "cell": "2:10:2:19",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "固非直曰七奇八偶而【己】作"
+  },
+  {
+   "cell": "2:12:3:14",
+   "value": "目",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "格夏暑異甚僕居山閣【目】益昏不得徧讀"
+  },
+  {
+   "cell": "2:12:5:15",
+   "value": "曰",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "童爲類凡三十有八一【曰】直致詩以此"
+  },
+  {
+   "cell": "2:13:3:3",
+   "value": "闈",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "也宮【閏】也客旅也發乎其情有"
+  },
+  {
+   "cell": "2:13:5:7",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "歎消遣則盡乎【已】諷諫而不訏頌美而不"
+  },
+  {
+   "cell": "2:14:8:7",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "之始達直流而【已】其出漸遠衆流合焉磯"
+  },
+  {
+   "cell": "2:18:1:16",
+   "value": "法",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "十二起自曹魏分李悝【法】經因法而"
+  },
+  {
+   "cell": "2:20:6:8",
+   "value": "日",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "墨庄主人朱升平【目】事師交友讀書聽語下"
+  },
+  {
+   "cell": "2:21:6:7",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "直以率吾意而【已】雖然知我意者以爲備"
+  },
+  {
+   "cell": "2:22:6:1",
+   "value": "壤",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "【壞】詩今讀擊壞集曲盡情"
+  },
+  {
+   "cell": "2:23:1:12",
+   "value": "出",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "石門陳氏世相傳示派【出】休寧西鄉藤溪藤溪"
+  },
+  {
+   "cell": "2:25:8:3",
+   "value": "己",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "知有【己】是以始也自忘其強仕"
+  },
+  {
+   "cell": "2:27:1:6",
+   "value": "曰",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "歐陽稱嘉禾【曰】秀東坡稱花竹曰秀俯"
+  },
+  {
+   "cell": "2:27:7:2",
+   "value": "目",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "科【目】甚高而難得無敢應者"
+  },
+  {
+   "cell": "2:29:2:2",
+   "value": "戌",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "甲【戍】至泰定丙寅甫五十有"
+  },
+  {
+   "cell": "2:30:9:1",
+   "value": "卿",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "【卿】先達弘齋曹先生居之"
+  },
+  {
+   "cell": "2:31:8:5",
+   "value": "己",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "大學以脩【己】治人爲綱要以致知力"
+  },
+  {
+   "cell": "2:36:2:4",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "之稱而【己】易書之儀之象之卦兩"
+  },
+  {
+   "cell": "2:38:2:6",
+   "value": "遏",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "䟦靜山【遇】糴歌"
+  },
+  {
+   "cell": "2:42:6:17",
+   "value": "曰",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "之為道宐求其似也今【曰】似則不"
+  },
+  {
+   "cell": "2:46:1:12",
+   "value": "闌",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "旁註不足則又表註於【闡】上使教者有所據依"
+  },
+  {
+   "cell": "2:51:8:15",
+   "value": "寇",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "於唐廣明年間避黃巢【冠】自吳門遷歙"
+  },
+  {
+   "cell": "2:56:4:4",
+   "value": "叅",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "餞【叅】府端公行卷序代休尹"
+  },
+  {
+   "cell": "2:64:2:15",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "之可悲也嗚呼宗茂則【已】吾與仲謙之"
+  },
+  {
+   "cell": "2:64:3:5",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "悲何時而【已】耶丁未壯月丙午里友"
+  },
+  {
+   "cell": "2:65:4:7",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "方將進焉而不【已】里之治此而能行者未"
+  },
+  {
+   "cell": "2:71:4:10",
+   "value": "人",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "其適吾豈求知於人而【入】亦莫知吾遊之樂也壯"
+  },
+  {
+   "cell": "2:71:5:8",
+   "value": "目",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "遊乎余老且拙惟【目】送車塵而未獲同遊之"
+  },
+  {
+   "cell": "2:72:4:8",
+   "value": "目",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "問學也則先其節【目】於爲文求得其㫖意程"
+  },
+  {
+   "cell": "2:72:4:20",
+   "value": "已",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "文求得其㫖意程度而【已】"
+  },
+  {
+   "cell": "2:73:5:4",
+   "value": "日",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "異積月【曰】以至於邑丞非二三十"
+  },
+  {
+   "cell": "2:74:7:10",
+   "value": "曰",
+   "basis": "文意+看图（AI，level=ai channel=vision，非人裁）",
+   "ctx": "大尹之筮仕於京師也【曰】念揚名顯親不敢忘也"
+  }
+ ],
+ "left_pending": [
+  "2:10:7:1",
+  "2:11:6:6",
+  "2:11:9:4",
+  "2:14:3:14",
+  "2:19:3:4",
+  "2:30:4:18",
+  "2:36:6:20",
+  "2:51:5:4",
+  "2:54:7:8",
+  "2:62:5:19",
+  "2:65:3:3",
+  "2:67:8:18",
+  "2:70:8:3"
+ ]
+}
