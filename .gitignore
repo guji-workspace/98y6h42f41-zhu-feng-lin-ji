@@ -19,3 +19,9 @@ perf/
 reports/
 perf/
 _packs/
+
+# 本机实验产物（不入库）
+bench-results/
+seg-check/
+seg-pin/
+seg_pins_check_out/
